@@ -1,5 +1,9 @@
-import Endpoints
-import FlatSigns
+module
+
+public import Endpoints
+public import FlatSigns
+
+@[expose] public section
 
 /-! No hypotheses on auxiliary constructions in the final statements. -/
 noncomputable section

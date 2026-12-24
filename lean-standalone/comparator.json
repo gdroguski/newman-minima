@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "NewmanMinima.linear_degree",
+    "NewmanMinima.newman_limit",
+    "NewmanMinima.exact_length",
+    "NewmanMinima.degree_criterion",
+    "NewmanMinima.finite_obstruction",
+    "NewmanMinima.optimal_constant",
+    "NewmanMinima.same_maximum",
+    "NewmanMinima.real_frequency_limit",
+    "NewmanMinima.five_witness",
+    "NewmanMinima.five_maximum",
+    "NewmanMinima.five_real",
+    "NewmanMinima.five_example"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

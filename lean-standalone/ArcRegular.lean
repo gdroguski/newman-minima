@@ -1,4 +1,8 @@
-import ArcLocal
+module
+
+public import ArcLocal
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

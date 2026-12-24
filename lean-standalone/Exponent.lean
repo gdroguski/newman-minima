@@ -1,6 +1,10 @@
-import Growth
-import Nineteen
-import Bound
+module
+
+public import Growth
+public import Nineteen
+public import Bound
+
+@[expose] public section
 
 /-! Growth by number of terms, without a degree restriction. -/
 noncomputable section

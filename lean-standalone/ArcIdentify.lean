@@ -1,5 +1,9 @@
-import ArcCoverage
-import ArcBounds
+module
+
+public import ArcCoverage
+public import ArcBounds
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

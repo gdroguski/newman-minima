@@ -1,4 +1,8 @@
-import Taper
+module
+
+public import Taper
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Complex Real

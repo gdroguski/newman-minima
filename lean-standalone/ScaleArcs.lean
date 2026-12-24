@@ -1,4 +1,8 @@
-import Assembly
+module
+
+public import Assembly
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Real Filter

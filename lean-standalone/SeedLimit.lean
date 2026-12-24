@@ -1,4 +1,8 @@
-import SeedBuild
+module
+
+public import SeedBuild
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Seed
 open Finset Real

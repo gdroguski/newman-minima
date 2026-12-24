@@ -1,4 +1,8 @@
-import Bridge
+module
+
+public import Bridge
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

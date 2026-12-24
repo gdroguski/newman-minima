@@ -1,0 +1,13 @@
+efdf0391e476c00aa9b685594aa321f33942e77a01ed202e2438233ed038bc24 Challenge.lean
+Challenge.lean:25:8: warning: declaration uses `sorry`
+Challenge.lean:31:8: warning: declaration uses `sorry`
+Challenge.lean:39:8: warning: declaration uses `sorry`
+Challenge.lean:45:8: warning: declaration uses `sorry`
+Challenge.lean:52:8: warning: declaration uses `sorry`
+Challenge.lean:59:8: warning: declaration uses `sorry`
+Challenge.lean:65:8: warning: declaration uses `sorry`
+Challenge.lean:73:8: warning: declaration uses `sorry`
+Challenge.lean:81:8: warning: declaration uses `sorry`
+Challenge.lean:87:8: warning: declaration uses `sorry`
+Challenge.lean:93:8: warning: declaration uses `sorry`
+Challenge.lean:99:8: warning: declaration uses `sorry`

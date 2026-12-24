@@ -1,8 +1,12 @@
+module
+
 -- Locally adapted from open-math-agents PR 3834 (commit 22725d2606ffd73f0208ed4d1039dbb8217b7358).
 -- Changes for the Newman proof: use a local sign sum instead of FormalConjectures,
 -- expose Bounds, and give the final theorem an explicit type and a new name.
 -- Split into four modules for bounded memory, with Mathlib 4.35 compatibility edits.
-import FlatCosine
+public import FlatCosine
+
+@[expose] public section
 
 /-! Flat Littlewood polynomials exist, by Balister, Bollobás, Morris, Sahasrabudhe and Tiba.
 Formalization by Boris Alexeev and OpenAI Codex in https://github.com/plby/lean-proofs.

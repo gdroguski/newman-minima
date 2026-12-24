@@ -1,4 +1,8 @@
-import Paint
+module
+
+public import Paint
+
+@[expose] public section
 open scoped BigOperators
 noncomputable section
 namespace NewmanGeneral.FiniteWave

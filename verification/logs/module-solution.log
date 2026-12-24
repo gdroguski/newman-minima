@@ -1,0 +1,13 @@
+eb336ea83428eb512e6fea54d1ea4e67c8a2d535ab3590e440043d20710d8f68 Solution.lean
+'NewmanMinima.linear_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.newman_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.exact_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.degree_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.finite_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.optimal_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.same_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.real_frequency_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.five_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.five_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.five_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.five_example' depends on axioms: [propext, Classical.choice, Quot.sound]

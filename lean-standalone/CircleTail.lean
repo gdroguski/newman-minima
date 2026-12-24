@@ -1,8 +1,12 @@
-import Mathlib.MeasureTheory.Measure.Haar.Unique
-import Mathlib.Analysis.Fourier.AddCircle
-import Mathlib.Analysis.PSeries
-import Mathlib.Analysis.Normed.Group.Tannery
-import Synthesis
+module
+
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.Analysis.Fourier.AddCircle
+public import Mathlib.Analysis.PSeries
+public import Mathlib.Analysis.Normed.Group.Tannery
+public import Synthesis
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Filter Finset Real MeasureTheory

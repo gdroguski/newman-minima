@@ -1,4 +1,8 @@
-import ArcRegular
+module
+
+public import ArcRegular
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

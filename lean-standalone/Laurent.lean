@@ -1,4 +1,8 @@
-import Tails
+module
+
+public import Tails
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Complex Real

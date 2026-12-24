@@ -1,5 +1,9 @@
-import FourTest
-import Algorithm
+module
+
+public import FourTest
+public import Algorithm
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

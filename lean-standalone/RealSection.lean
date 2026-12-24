@@ -1,4 +1,8 @@
-import CircleTail
+module
+
+public import CircleTail
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Filter Finset Real MeasureTheory Complex

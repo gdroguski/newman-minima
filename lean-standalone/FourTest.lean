@@ -1,4 +1,8 @@
-import Moments
+module
+
+public import Moments
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Complex Real
@@ -8,7 +12,7 @@ variable {n D : ℕ} {a : Fin n → ℤ} {C : ℝ}
 private def u := π - π/3
 private def w (i : Fin 4) := E ((i.val:ℝ)*(π/3))
 
-lemma third_root : 1 + E u = E (π/3) := by
+private lemma third_root : 1 + E u = E (π/3) := by
   have e := Complex.add_conj (E (π/3))
   rw [show (E (π/3)).re = 1/2 by rw [E,Complex.exp_ofReal_mul_I_re,Real.cos_pi_div_three],
     show (2:ℝ)*(1/2)=1 by norm_num,ofReal_one] at e

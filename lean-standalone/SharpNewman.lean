@@ -1,5 +1,9 @@
-import ArcOptimum
-import Endpoint
+module
+
+public import ArcOptimum
+public import Endpoint
+
+@[expose] public section
 
 /-! All inputs, including the continuous wave estimate, are discharged. -/
 namespace NewmanGeneral.Sharp

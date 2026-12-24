@@ -1,4 +1,8 @@
-import Width
+module
+
+public import Width
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Filter Finset Seed Real

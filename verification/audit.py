@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import sys
 import tomllib
+from module_port import release_source
 
 base = Path(__file__).resolve().parent
 repo = base.parent
@@ -38,7 +39,13 @@ def proof_record():
     deps = {}
     for i, mod in enumerate(modules):
         src = files[mod].read_text()
-        imports = set(re.findall(r'^import ([\w.]+)$', src, re.M))
+        require(src.startswith('module\n') and len(src.splitlines()) <= 10000 and
+                not files[mod].is_symlink(), ('Lean module', mod))
+        if mod == 'Challenge':
+            require(len(src.encode()) <= 102400 and len(src.splitlines()) <= 1000, 'Challenge size')
+            require(src.count('  sorry\n') == 12, 'statement placeholders')
+            src = src.replace('  sorry\n', '\n')
+        imports = set(re.findall(r'^public import ([\w.]+)$', src, re.M))
         deps[mod] = {m for m in imports if m.split('.')[0] != 'Mathlib'}
         require(deps[mod] <= set(modules[:i]), ('order', mod, deps[mod]))
         require(not re.search(r'\b(sorryAx|sorry|admit|native_decide|run_tac|run_cmd)\b|'
@@ -49,8 +56,21 @@ def proof_record():
     for mod in reversed(modules):
         if mod in reached:
             reached.update(deps[mod])
-    require(reached == set(modules), ('unreachable', set(modules) - reached))
+    require(reached == set(modules) - {'Challenge'}, ('unreachable', set(modules) - reached))
 
+    current = (logs/'module-build.log').read_text().splitlines()
+    require(len(current) == len(files), 'module log size')
+    for line, mod in zip(current, modules, strict=True):
+        digest, path = line.split(' ', 1)
+        require(lean/path == files[mod] and sha(files[mod]) == digest, ('compiled source', mod))
+    print(f'{len(current)} module-system source digests, independent Challenge and Solution closure')
+    config = json.loads((lean/'comparator.json').read_text())
+    require(config['challenge_module'] == 'Challenge' and config['solution_module'] == 'Solution', 'roots')
+    require(set(config['permitted_axioms']) == allowed and not config['definition_names'], 'Comparator configuration')
+    # The earlier Challenge file was renamed to Statements. The new Challenge is separate.
+    old_mods = set(modules) - {'Statements'}
+    release = {m: release_source(m, files['Statements' if m == 'Challenge' else m].read_text())
+               for m in old_mods}
     replayed, found = [], set()
     groups = ['core/'+s for s in (
         'base/replay', 'base/degree', 'finite/algebra', 'finite/allocation',
@@ -68,22 +88,26 @@ def proof_record():
         for digest, path in re.findall(r'^([0-9a-f]{64})  (.+\.lean)$', record, re.M):
             file = Path(path)
             mod = file.with_suffix('').as_posix().replace('/', '.') if path.startswith('Five/') else file.stem
-            require(sha(files[mod]) == digest, ('source digest', mod, name))
+            require(hashlib.sha256(release[mod]).hexdigest() == digest, ('source digest', mod, name))
             found.add(mod)
         replayed.extend(re.findall(r'^replaying ([\w.]+)$', record, re.M))
         for theorem, dep in re.findall(r"^'([^']+)' depends on axioms: \[(.*)\]$", record, re.M):
             items = set(dep.split(', '))
             require(items <= allowed, (theorem, items))
             ax[theorem] = items
-    require(Counter(replayed) == Counter(modules), ('replay coverage', Counter(modules)-Counter(replayed)))
-    require(found == set(modules), ('digest coverage', set(modules)-found))
+    require(Counter(replayed) == Counter(old_mods), ('replay coverage', Counter(old_mods)-Counter(replayed)))
+    require(found == old_mods, ('digest coverage', set(modules)-found))
     targets = (lean/'theorems.txt').read_text().splitlines()
     require(len(targets) == len(set(targets)) == 12, 'public theorem inventory')
+    require(targets == config['theorem_names'], 'Comparator targets')
+    solution_log = (logs/'module-solution.log').read_text()
     for full in targets:
+        require(("'"+full+"' depends on axioms: [propext, Classical.choice, Quot.sound]") in solution_log, full)
         name = full.split('.')[-1]
         require(ax[full] == allowed, (full, ax[full]))
         require(f'example : Challenge.{name} := {name}' in files['Solution'].read_text(), name)
-        require(f'def {name} : Prop' in files['Challenge'].read_text(), name)
+        require(f'def {name} : Prop' in files['Statements'].read_text(), name)
+        require(f'theorem {name}' in files['Challenge'].read_text(), name)
         require(f'lean: {full}\n' in (lean/'formalization.yaml').read_text(), name)
     exp = (logs / 'export.log').read_text()
     for digest, path in re.findall(r'^([0-9a-f]{64})  (.+)$', exp, re.M):
@@ -93,10 +117,18 @@ def proof_record():
     require(set(re.search(r'^Axiom records: (.+)$', exp, re.M).group(1).split(', ')) == allowed, 'export axioms')
     require('Final proof export passed.' in exp, 'export interrupted')
     size = int(re.search(r'con-ron: accepted (\d+) declarations \(--verified\)', exp).group(1))
-    print(f'{len(modules)} modules in import order, {len(found)} matching source hashes, '
+    print(f'v1.0.0 reconstruction, {len(old_mods)} modules in import order, {len(found)} matching source hashes, '
           f'{len(replayed)} leanchecker replays')
     print(f'{len(targets)} public targets, independent statement file, standard Lean axioms only')
-    print(f'Archived export of {len(proofs)} named proofs, {size} declarations accepted by con-ron --verified')
+    print(f'v1.0.0 export of {len(proofs)} named proofs, {size} declarations accepted by con-ron --verified')
+    cmp = (logs / 'comparison.log').read_text()
+    for digest, path in re.findall(r'^([0-9a-f]{64})  (.+)$', cmp, re.M):
+        require(sha(lean/path) == digest, ('comparator input', path))
+    require(set(re.search(r'^Proofs present: (.+)$', cmp, re.M).group(1).split(', ')) == set(targets), 'comparator export')
+    for message in ('con-ron: accepted 56710 declarations (--verified)', 'nanoda kernel accepts the solution',
+                    'Lean default kernel accepts the solution', 'Your solution is okay!', 'Comparison complete.'):
+        require(message in cmp, ('comparison', message))
+    print('Module port comparison passed locally for all 12 results. See the log for the macOS sandbox limitation.')
 
 
 def witness_table():

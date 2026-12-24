@@ -1,4 +1,8 @@
-import RowMoments
+module
+
+public import RowMoments
+
+@[expose] public section
 open scoped BigOperators
 noncomputable section
 namespace NewmanGeneral.FiniteWave

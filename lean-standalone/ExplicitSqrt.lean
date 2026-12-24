@@ -1,4 +1,8 @@
-import SquareRoot
+module
+
+public import SquareRoot
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

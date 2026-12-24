@@ -1,6 +1,10 @@
-import SiteGrid
-import Rates
-import Extract
+module
+
+public import SiteGrid
+public import Rates
+public import Extract
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Finset

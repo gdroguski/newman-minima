@@ -1,4 +1,8 @@
-import Five.Normalized
+module
+
+public import Five.Normalized
+
+@[expose] public section
 
 namespace Newman
 

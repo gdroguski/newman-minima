@@ -1,5 +1,9 @@
-import Five.Integer
-import Mathlib.Topology.Instances.Real.Lemmas
+module
+
+public import Five.Integer
+public import Mathlib.Topology.Instances.Real.Lemmas
+
+@[expose] public section
 
 noncomputable section
 namespace Newman

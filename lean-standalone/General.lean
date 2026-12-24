@@ -1,6 +1,10 @@
-import Structure
-import Compression
-import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+module
+
+public import Structure
+public import Compression
+public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

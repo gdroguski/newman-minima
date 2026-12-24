@@ -1,6 +1,10 @@
-import OptimalRatio
-import VerifiedColor
-import ExplicitSqrt
+module
+
+public import OptimalRatio
+public import VerifiedColor
+public import ExplicitSqrt
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

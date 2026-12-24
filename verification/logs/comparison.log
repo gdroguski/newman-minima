@@ -1,0 +1,27 @@
+UTC start 2026-12-24 12:56:22
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+efdf0391e476c00aa9b685594aa321f33942e77a01ed202e2438233ed038bc24  Challenge.lean
+eb336ea83428eb512e6fea54d1ea4e67c8a2d535ab3590e440043d20710d8f68  Solution.lean
+b95ad62acbc5d67e4b0c10929df9d872cb7784aa44a1fcded6dd9f28a481b985  comparator.json
+91d2af9b695221d9fad5aec8c16310507b8610be2b63509f16ddca181741232f  theorems.txt
+9ce4727da71011505c8443a5ab4a079214bcaf547f5f5c8dd2f005c36c2a0fa2  audit_export.py
+ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  lean-toolchain
+Exporting all twelve Challenge and Solution declarations
+Proofs present: NewmanMinima.degree_criterion, NewmanMinima.exact_length, NewmanMinima.finite_obstruction, NewmanMinima.five_example, NewmanMinima.five_maximum, NewmanMinima.five_real, NewmanMinima.five_witness, NewmanMinima.linear_degree, NewmanMinima.newman_limit, NewmanMinima.optimal_constant, NewmanMinima.real_frequency_limit, NewmanMinima.same_maximum
+Axiom records: Classical.choice, Quot.sound, propext
+Quotient primitives are separate records.
+Records: 8466770 SHA256: 31bc99eecee1810df620553cd477da5e1c315a5ce1e89cc949f9933df8d28c95
+  893989 47503866 challenge.ndjson
+ 8466770 453005334 solution.ndjson
+ 9360759 500509200 total
+Checking Solution
+con-ron: accepted 56710 declarations (--verified)
+Local macOS comparison of trusted project exports without a Linux sandbox
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+UTC end 2026-12-24 12:59:31
+Comparison complete.

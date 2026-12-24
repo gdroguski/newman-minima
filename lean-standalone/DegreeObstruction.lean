@@ -1,4 +1,8 @@
-import OptimalRatio
+module
+
+public import OptimalRatio
+
+@[expose] public section
 namespace NewmanGeneral
 open Finset Filter Real Complex
 noncomputable section

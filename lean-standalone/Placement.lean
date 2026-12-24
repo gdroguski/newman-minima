@@ -1,5 +1,9 @@
-import Allocation
-import Mathlib.Algebra.Order.BigOperators.Expect
+module
+
+public import Allocation
+public import Mathlib.Algebra.Order.BigOperators.Expect
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Filter Finset Real Seed

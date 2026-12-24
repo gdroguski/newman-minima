@@ -1,4 +1,8 @@
-import Placement
+module
+
+public import Placement
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Finset

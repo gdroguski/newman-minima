@@ -1,4 +1,6 @@
-134 modules in import order, 134 matching source hashes, 134 leanchecker replays
+135 module-system source digests, independent Challenge and Solution closure
+v1.0.0 reconstruction, 134 modules in import order, 134 matching source hashes, 134 leanchecker replays
 12 public targets, independent statement file, standard Lean axioms only
-Archived export of 20 named proofs, 56759 declarations accepted by con-ron --verified
+v1.0.0 export of 20 named proofs, 56759 declarations accepted by con-ron --verified
+Module port comparison passed locally for all 12 results. See the log for the macOS sandbox limitation.
 All 23 rows of the manuscript agree with the exact cancellation certificates.

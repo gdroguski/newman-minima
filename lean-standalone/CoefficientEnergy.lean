@@ -1,4 +1,8 @@
-import RoundingLimit
+module
+
+public import RoundingLimit
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

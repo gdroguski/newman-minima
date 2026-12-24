@@ -1,4 +1,8 @@
-import Laurent
+module
+
+public import Laurent
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Complex Real

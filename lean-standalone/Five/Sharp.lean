@@ -1,4 +1,8 @@
-import Five.Geometry
+module
+
+public import Five.Geometry
+
+@[expose] public section
 
 noncomputable section
 namespace Newman

@@ -1,4 +1,8 @@
-import ArcPrimitive
+module
+
+public import ArcPrimitive
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

@@ -1,6 +1,10 @@
-import ArcBounds
-import Packing
-import DegreeEnd
+module
+
+public import ArcBounds
+public import Packing
+public import DegreeEnd
+
+@[expose] public section
 
 namespace NewmanGeneral.FiniteWave
 open Filter Real

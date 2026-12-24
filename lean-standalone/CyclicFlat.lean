@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Fourier.ZMod
-import Synthesis
+module
+
+public import Mathlib.Analysis.Fourier.ZMod
+public import Synthesis
+
+@[expose] public section
 
 /-! Exact quadratic phase expansion, for any odd cyclic order including composite ones. -/
 noncomputable section

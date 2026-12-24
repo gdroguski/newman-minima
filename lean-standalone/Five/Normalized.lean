@@ -1,4 +1,8 @@
-import Five.Finite
+module
+
+public import Five.Finite
+
+@[expose] public section
 namespace Newman
 
 lemma Bad.divide {f a b c d : ℤ} (h : Bad 0 (f*a) (f*b) (f*c) (f*d)) (hf : f ≠ 0) :

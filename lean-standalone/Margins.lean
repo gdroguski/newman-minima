@@ -1,4 +1,8 @@
-import BlocksPaint
+module
+
+public import BlocksPaint
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Finset

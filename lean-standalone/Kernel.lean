@@ -1,5 +1,9 @@
-import Sampling
-import Window
+module
+
+public import Sampling
+public import Window
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

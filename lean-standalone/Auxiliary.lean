@@ -1,4 +1,8 @@
-import OptimalRatio
+module
+
+public import OptimalRatio
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Seed
 open Finset Real

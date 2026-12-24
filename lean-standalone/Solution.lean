@@ -1,6 +1,10 @@
-import Challenge
-import SharpNewman
-import Five.Extras
+module
+
+public import Statements
+public import SharpNewman
+public import Five.Extras
+
+@[expose] public section
 
 /-! Public results. Each type is checked again against the separate statement file. -/
 namespace NewmanMinima

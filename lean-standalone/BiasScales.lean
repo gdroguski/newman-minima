@@ -1,4 +1,8 @@
-import BiasTransfer
+module
+
+public import BiasTransfer
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Filter Real Topology

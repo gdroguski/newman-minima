@@ -1,4 +1,8 @@
-import Five.Cases
+module
+
+public import Five.Cases
+
+@[expose] public section
 
 namespace Newman
 

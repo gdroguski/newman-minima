@@ -1,4 +1,8 @@
-import Powers
+module
+
+public import Powers
+
+@[expose] public section
 
 /-! Integer realizations of all short linear equalities and inequalities. -/
 noncomputable section

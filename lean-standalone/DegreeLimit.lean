@@ -1,5 +1,9 @@
-import LinearTransfer
-import Synthesis
+module
+
+public import LinearTransfer
+public import Synthesis
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

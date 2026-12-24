@@ -1,4 +1,8 @@
-import Prune
+module
+
+public import Prune
+
+@[expose] public section
 open scoped BigOperators
 noncomputable section
 namespace NewmanGeneral.FiniteWave

@@ -1,9 +1,13 @@
-import Mathlib.Data.ZMod.ValMinAbs
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Data.Fintype.Order
+module
+
+public import Mathlib.Data.ZMod.ValMinAbs
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Data.Fintype.Order
+
+@[expose] public section
 
 /-! A finite-difference proof of the exceptional order seven. -/
 namespace Newman

@@ -1,5 +1,9 @@
-import DiscreteLaw
-import FlatSigns
+module
+
+public import DiscreteLaw
+public import FlatSigns
+
+@[expose] public section
 open Finset Real
 open Erdos228.Discrepancy
 namespace NewmanGeneral

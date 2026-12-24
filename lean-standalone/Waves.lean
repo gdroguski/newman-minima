@@ -1,4 +1,8 @@
-import Proportions
+module
+
+public import Proportions
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Seed Finset Filter Real ZMod

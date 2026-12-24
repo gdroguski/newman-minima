@@ -1,4 +1,8 @@
-import Average
+module
+
+public import Average
+
+@[expose] public section
 open scoped BigOperators
 noncomputable section
 namespace NewmanGeneral.FiniteWave

@@ -1,4 +1,8 @@
-import Slots
+module
+
+public import Slots
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Finset Seed

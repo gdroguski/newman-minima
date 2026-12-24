@@ -1,5 +1,9 @@
-import SiteParameters
-import Synthesize
+module
+
+public import SiteParameters
+public import Synthesize
+
+@[expose] public section
 
 /-! No continuous spreading, hypergraph matching or distributional hypothesis. -/
 noncomputable section

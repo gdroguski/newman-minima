@@ -1,4 +1,8 @@
-import CoefficientEnergy
+module
+
+public import CoefficientEnergy
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

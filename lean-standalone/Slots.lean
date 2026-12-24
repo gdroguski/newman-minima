@@ -1,4 +1,8 @@
-import Lifts
+module
+
+public import Lifts
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Finset Seed

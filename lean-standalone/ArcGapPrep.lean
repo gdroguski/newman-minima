@@ -1,4 +1,8 @@
-import ArcConnector
+module
+
+public import ArcConnector
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

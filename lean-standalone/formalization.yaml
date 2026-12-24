@@ -2,11 +2,21 @@ version: "v0.4"
 project:
   name: "Newman polynomials with nearly maximal minimum modulus"
   description: >-
-    The optimal minimum over the whole circle for n distinct nonnegative exponents
-    is asymptotic to sqrt(n). Every fixed lower constant below one works at linear
-    degree for all sufficiently large n. A degree budget permits all such constants
-    exactly when its ratio to n tends to infinity. The real-frequency maximum
-    coincides with the integer maximum. Both maxima equal one at length five.
+    For a nonempty finite set A of nonnegative integers let m(A) be the minimum
+    on the unit circle of the modulus of the sum of z^j over j in A. Let μ(n)
+    be the supremum of m(A) over sets of exactly n elements. This formalization
+    proves that μ(n)/√n tends to one through all integer term counts. More
+    precisely, for every fixed 0 < c < 1 there is an integer C such that every
+    sufficiently large n admits one set A in {0, …, Cn} of exactly n elements
+    satisfying m(A) ≥ c√n. A degree allowance D(n) permits every fixed constant
+    below one eventually exactly when D(n)/n tends to infinity. No monotonicity
+    of D is imposed. The optimum is attained and agrees at each length with the
+    maximum over distinct real frequencies of the infimum over all real phases.
+    For five terms it is one, with a witness at a root of unity where two terms
+    cancel. The construction addresses the pointwise minimum in the problem
+    of Rudolfer and Hayman recorded as Hayman–Lingham 7.33. The paper compares
+    this result with the fixed-constant bound of Zhong and Chen and with earlier
+    work on the mean modulus. No priority claim is required for these statements.
   authors: ["Grzegorz Roguski"]
   license: Apache-2.0
   responsible_maintainers: ["Grzegorz Roguski"]
@@ -74,6 +84,10 @@ status:
     Unconditional statements in Solution. All analytic, arithmetic, combinatorial
     and rounding inputs to the public results have proofs. Some internal
     implications take hypotheses that are discharged downstream.
+    The counts below refer to the complete Solution import closure, which has
+    zero proof holes, custom axioms or native_decide calls. The disjoint
+    Comparator Challenge has twelve intentional statement placeholders,
+    one per target. It is excluded from these proof counts.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Classical.choice, Quot.sound]
@@ -83,7 +97,7 @@ automation:
     - method: agent
       models: ["OpenAI Codex"]
       framework: "Codex"
-      tool_setup: "Lean 4.35.0, Mathlib, leanchecker, leanexport, con-ron, Python, Tectonic and Poppler"
+      tool_setup: "Lean 4.35.0, Mathlib, leanchecker, leanexport, Comparator, nanoda, con-ron, Python and Tectonic"
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -100,13 +114,18 @@ fidelity:
     Lean proves the endpoint claims. Some intermediate arguments differ from
     the manuscript. These include the proof of attainment, the matrix rounding
     estimate and the final potential-based rounding. See Section 10.
+    The proposition file called Challenge.lean in the archived manuscript
+    is now called Statements.lean. Challenge.lean is reserved for Comparator.
+    The mathematical conclusions and quantified types are unchanged.
 review:
   status: agent-reviewed
   reviewers: ["OpenAI Codex"]
   notes: >-
-    The independent statements are propositions importing only Mathlib.
-    Their proofs are type-checked by examples in Solution. The transitive
-    export was checked with con-ron in verified mode. No peer review is claimed.
+    The Mathlib-only Challenge and independent Solution have twelve identically
+    named theorems. Statements.lean also retains the proposition definitions from
+    the v1.0.0 preprint for separate type checks in Solution. The transitive
+    export was checked with con-ron in verified mode. The local comparison uses
+    trusted source without the Linux sandbox. No human peer review is claimed.
 
 alignment:
   namespace: NewmanMinima

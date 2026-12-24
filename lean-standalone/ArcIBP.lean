@@ -1,4 +1,8 @@
-import ArcSymbol
+module
+
+public import ArcSymbol
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

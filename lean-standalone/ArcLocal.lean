@@ -1,5 +1,9 @@
-import ArcFresnel
-import Waves
+module
+
+public import ArcFresnel
+public import Waves
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

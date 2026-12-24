@@ -1,4 +1,8 @@
-import Bridge
+module
+
+public import Bridge
+
+@[expose] public section
 
 /-! Sharpen the four-region argument to an additive error. -/
 noncomputable section

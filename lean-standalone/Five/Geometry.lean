@@ -1,6 +1,10 @@
-import Five.Cyclic
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Five.Cyclic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 noncomputable section
 namespace Newman

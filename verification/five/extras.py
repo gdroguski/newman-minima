@@ -82,7 +82,7 @@ def generate():
     q = ' +\n      '.join(f'({poly(row)})*z^{j}' for j,row in enumerate(Q))
     octic = ' +\n      '.join(f'{t}*({poly(v)})^2' for t,v in OCT)
     six = ' +\n      '.join(f'({t.numerator}/{t.denominator})*({poly(v)})^2' for t,v in forms[:-1])
-    out = ['import Five.Newman','', 'noncomputable section','namespace Newman','open Complex',
+    out = ['module', '', 'public import Five.Newman', '', '@[expose] public section','', 'noncomputable section','namespace Newman','open Complex',
            '-- Produced by extras.py. All identities and strict inequalities are checked below.',
            'theorem octic_squares (x : ℝ) : 24*octic x =',
            '      '+octic+' := by','  unfold octic; ring','',

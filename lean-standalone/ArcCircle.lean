@@ -1,5 +1,9 @@
-import ArcPath
-import RealSection
+module
+
+public import ArcPath
+public import RealSection
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

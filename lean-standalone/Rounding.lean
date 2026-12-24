@@ -1,4 +1,8 @@
-import Growth
+module
+
+public import Growth
+
+@[expose] public section
 
 /-! Deterministic simultaneous rounding via conditional exponential potentials. -/
 noncomputable section

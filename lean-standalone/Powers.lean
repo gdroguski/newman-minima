@@ -1,7 +1,11 @@
-import Character
-import Mathlib.Data.Int.Interval
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+module
+
+public import Character
+public import Mathlib.Data.Int.Interval
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

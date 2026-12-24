@@ -1,7 +1,11 @@
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
-import Mathlib.Analysis.SpecificLimits.Normed
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
+public import Mathlib.Analysis.SpecificLimits.Normed
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-! A coefficient estimate for finite exponential sums with real frequencies.
 Only two-point averages are used. -/

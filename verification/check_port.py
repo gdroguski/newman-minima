@@ -46,6 +46,7 @@ for i,(l,r) in enumerate(zip(bounds,bounds[1:])):
  out+=body
  if i<3:out+='\nend Erdos228\n'
  path = Path(__file__).resolve().parents[1] / 'lean-standalone' / (names[i]+'.lean')
- if path.read_text()!=out:
+ from module_port import to_module
+ if path.read_text()!=to_module(path.stem, out):
      raise ValueError('unexpected changes in '+path.name)
  print(path.name,'matches the documented adaptation')

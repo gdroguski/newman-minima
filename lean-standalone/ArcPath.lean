@@ -1,4 +1,8 @@
-import ArcIBP
+module
+
+public import ArcIBP
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

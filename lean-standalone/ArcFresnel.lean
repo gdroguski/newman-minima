@@ -1,5 +1,9 @@
-import ArcOsc
-import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+module
+
+public import ArcOsc
+public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral.Osc

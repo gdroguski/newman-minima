@@ -1,5 +1,9 @@
-import Rounding
-import Exponent
+module
+
+public import Rounding
+public import Exponent
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Filter Real Topology

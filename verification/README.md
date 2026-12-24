@@ -1,10 +1,20 @@
 # Verification record
 
-[Public statements](../lean-standalone/Challenge.lean) · [Proofs](../lean-standalone/Solution.lean) · [Axiom lists](logs/solution.log) · [Export](logs/export.log) · [PDF checks](logs/pdf.log)
+[Public statements](../lean-standalone/Challenge.lean) · [Proofs](../lean-standalone/Solution.lean) · [Axiom lists](logs/module-solution.log) · [Local Comparator](logs/comparison.log) · [PDF checks](logs/pdf.log)
 
-## Evidence in this edition
+## Current module-system edition
 
-The [toolchain and Lake configuration check](logs/toolchain.log) records Lean 4.35.0, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`, with Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`. The public package has 134 Lean modules. [The audit](logs/audit.log) checks the source digests, local imports, replay coverage and the public theorem names in the combined export. It also checks the manuscript table against all 23 exact certificates.
+The [independent Challenge](../lean-standalone/Challenge.lean) is a statement file for [Comparator](../lean-standalone/comparator.json). It contains twelve deliberate placeholders, one per question. [Solution](../lean-standalone/Solution.lean) does not import it. Solution and its transitive project imports have no proof holes. The original proposition checks remain in [Statements](../lean-standalone/Statements.lean) and Solution.
+
+All 135 modules compiled on Lean 4.35.0. The [source inventory](logs/module-build.log) collects the SHA-256 lines from the per-module compilation logs in dependency order. [Solution axiom reports](logs/module-solution.log) and [Challenge warnings](logs/module-challenge.log) are separate. [The source audit](audit.py) checks imports, module headers, file bounds, targets and digests. It reverses the documented [visibility changes](module_port.py) to compare the original sources to the v1.0.0 replay transcripts.
+
+The [local comparison](logs/comparison.log) checks the twelve public results in the module-system edition. The transitive export for this selection contained 56,710 declarations. It passed `con-ron --verified` and Comparator with NanoDa and the Lean kernel. The local run used trusted project sources on macOS, where the Linux sandbox was disabled. The warning is preserved verbatim. This local result is distinct from any official registry verification.
+
+## Archived v1.0.0 release
+
+The following records refer to the [published release](https://github.com/gdroguski/newman-minima/tree/v1.0.0). Their original path names refer to that snapshot.
+
+The [toolchain and Lake configuration check](logs/toolchain.log) records Lean 4.35.0, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`, with Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`. The release contains 134 Lean modules. [The audit](logs/audit.log) checks the source digests, local imports, replay coverage and the public theorem names in the combined export. It also checks the manuscript table against all 23 exact certificates.
 
 | Evidence | What it covers |
 |---|---|
@@ -14,7 +24,7 @@ The [toolchain and Lake configuration check](logs/toolchain.log) records Lean 4.
 | [Combined export](logs/export.log) | Fresh export of 20 named proofs, including all 12 public results, and their transitive dependencies |
 | [Source and record audit](audit.py) | Checks the stored evidence offline. This is separate from performing a new Lean build. |
 
-The combined run reused the compiled core modules built from the matching sources. There was no second single uninterrupted rebuild of all 134 files. Earlier transcripts preserve some historical script names and intermediate conditional results. In [one early batch](logs/core/finite/fourier-first.log), `Endpoint` hit a 5,000 MB limit after three successful module replays. The [successful retry](logs/core/finite/endpoint.log) used a higher cap. This failure is retained to make the accounting transparent. The four upstream `Flat` modules have compatibility or style warnings. The local proof modules use warnings as errors in the sequential script.
+The release run reused the compiled core modules built from the matching sources. There was no second single uninterrupted rebuild of all 134 files. Earlier transcripts preserve some historical script names and intermediate conditional results. In [one early batch](logs/core/finite/fourier-first.log), `Endpoint` hit a 5,000 MB limit after three successful module replays. The [successful retry](logs/core/finite/endpoint.log) used a higher cap. This failure is retained to make the accounting transparent. The four upstream `Flat` modules have compatibility or style warnings. The local proof modules use warnings as errors in the sequential script.
 
 ### Axioms and proof export
 
@@ -46,7 +56,7 @@ bash verify.sh
 
 The script checks the toolchain and verifies the Mathlib revision when Git metadata is available. It builds project modules in a fresh temporary directory, prints that directory, and calls `leanchecker --verbose` for each module before running the combined export. The compiler uses at most two threads per invocation and a 6,200 MB Lean memory setting. The memory flag applies to the compiler, and the independent checker is a separate process. The script reads package build products and leaves the new project build directory available for inspection.
 
-After an ordinary Lake build one may instead repeat only the final export with `lake env bash check-export.sh` from `lean-standalone`.
+The present sequential script includes the standalone Challenge, for which the expected placeholder warnings are allowed. Its final export uses Solution. To compare the independent statement and solution on a trusted local machine run `bash compare-local.sh --trusted-local` in `lean-standalone`. After an ordinary Lake build one may instead repeat only the final export with `lake env bash check-export.sh` from `lean-standalone`.
 
 ## Arithmetic and examples
 
@@ -73,4 +83,4 @@ A successful formal check applies to the Lean statements. It gives no independen
 
 ## Snapshot integrity
 
-[SHA256SUMS](../SHA256SUMS) covers all files in this snapshot except itself and local Git internals. Verify with `shasum -a 256 -c SHA256SUMS` from the repository root. Rebuilding the document with different TeX resources can change its digest. The local manual workflow definition runs only the quick checks and checksums when invoked. It does not submit to a registry.
+[SHA256SUMS](../SHA256SUMS) covers all files in this snapshot except itself and local Git internals. Verify with `shasum -a 256 -c SHA256SUMS` from the repository root. Rebuilding the document with different TeX resources can change its digest. The [quick workflow](../.github/workflows/checks.yml) verifies the package records. The [optional Palomar workflow](../.github/workflows/palomar-preflight.yml) invokes the pinned mechanical preflight separately. Official submission uses the Palomar portal.

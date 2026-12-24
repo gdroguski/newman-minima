@@ -1,4 +1,8 @@
-import NetBound
+module
+
+public import NetBound
+
+@[expose] public section
 
 /-! No rate assumption on the defect is needed. -/
 noncomputable section

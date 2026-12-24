@@ -1,4 +1,8 @@
-import General
+module
+
+public import General
+
+@[expose] public section
 
 /-! A purely integer finite minimax quantity bounding the sharp real value.
 The size is deliberately secondary to explicit termination and correctness. -/

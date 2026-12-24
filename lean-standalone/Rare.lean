@@ -1,4 +1,8 @@
-import DiscreteLaw
+module
+
+public import DiscreteLaw
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Real Finset Filter

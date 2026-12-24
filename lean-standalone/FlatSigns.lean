@@ -1,8 +1,12 @@
+module
+
 -- Locally adapted from open-math-agents PR 3834 (commit 22725d2606ffd73f0208ed4d1039dbb8217b7358).
 -- Changes for the Newman proof: use a local sign sum instead of FormalConjectures,
 -- expose Bounds, and give the final theorem an explicit type and a new name.
 -- Split into four modules for bounded memory, with Mathlib 4.35 compatibility edits.
-import FlatKernel
+public import FlatKernel
+
+@[expose] public section
 
 /-! Flat Littlewood polynomials exist, by Balister, Bollobás, Morris, Sahasrabudhe and Tiba.
 Formalization by Boris Alexeev and OpenAI Codex in https://github.com/plby/lean-proofs.
@@ -81,23 +85,23 @@ def normalizedTarget {n : ℕ} (F : IntervalFamily n)
     (α : ↥F.base → ℝ) (θ : ℝ) : ℝ :=
   targetSine F α θ / (K * sqrt n)
 
-private def clippedMagnitude (dangerous : Prop) [Decidable dangerous]
+def clippedMagnitude (dangerous : Prop) [Decidable dangerous]
     (a : ℝ) : ℝ :=
   min 4 (max (if dangerous then 4 / 3 else 0) a)
 
-private lemma clippedMagnitude_nonneg (dangerous : Prop) [Decidable dangerous]
+lemma clippedMagnitude_nonneg (dangerous : Prop) [Decidable dangerous]
     {a : ℝ} (ha : 0 ≤ a) :
     0 ≤ clippedMagnitude dangerous a := by
   unfold clippedMagnitude
   apply le_min (by norm_num)
   exact le_max_of_le_right ha
 
-private lemma clippedMagnitude_le_four (dangerous : Prop) [Decidable dangerous]
+lemma clippedMagnitude_le_four (dangerous : Prop) [Decidable dangerous]
     (a : ℝ) :
     clippedMagnitude dangerous a ≤ 4 :=
   min_le_left _ _
 
-private lemma four_thirds_le_clippedMagnitude {dangerous : Prop}
+lemma four_thirds_le_clippedMagnitude {dangerous : Prop}
     [Decidable dangerous] {a : ℝ} (hdangerous : dangerous) :
     4 / 3 ≤ clippedMagnitude dangerous a := by
   unfold clippedMagnitude
@@ -105,7 +109,7 @@ private lemma four_thirds_le_clippedMagnitude {dangerous : Prop}
   apply le_min (by norm_num)
   exact le_max_left _ _
 
-private lemma abs_sub_clippedMagnitude_le {dangerous : Prop}
+lemma abs_sub_clippedMagnitude_le {dangerous : Prop}
     [Decidable dangerous] {a : ℝ} (ha : 0 ≤ a)
     (haUpper : a ≤ 14 / 3)
     (haLower : dangerous → 2 / 3 ≤ a) :
@@ -137,17 +141,17 @@ private lemma abs_sub_clippedMagnitude_le {dangerous : Prop}
         abs_of_nonneg (sub_nonneg.2 (le_of_not_ge ha4))]
       linarith
 
-private def clippedMain {n : ℕ} (F : IntervalFamily n)
+def clippedMain {n : ℕ} (F : IntervalFamily n)
     (α : ↥F.base → ℝ) (θ : ℝ) : ℝ :=
   let m := clippedMagnitude (IsDangerous F θ)
     |normalizedTarget F α θ|
   if 0 ≤ normalizedTarget F α θ then m else -m
 
-private def clippedError {n : ℕ} (F : IntervalFamily n)
+def clippedError {n : ℕ} (F : IntervalFamily n)
     (α : ↥F.base → ℝ) (θ : ℝ) : ℝ :=
   normalizedTarget F α θ - clippedMain F α θ
 
-private lemma abs_clippedMain {n : ℕ} (F : IntervalFamily n)
+lemma abs_clippedMain {n : ℕ} (F : IntervalFamily n)
     (α : ↥F.base → ℝ) (θ : ℝ) :
     |clippedMain F α θ| =
       clippedMagnitude (IsDangerous F θ)
@@ -160,7 +164,7 @@ private lemma abs_clippedMain {n : ℕ} (F : IntervalFamily n)
   · rw [ite_eq_right hv, abs_neg,
       abs_of_nonneg (clippedMagnitude_nonneg _ (abs_nonneg _))]
 
-private lemma abs_clippedError {n : ℕ} (F : IntervalFamily n)
+lemma abs_clippedError {n : ℕ} (F : IntervalFamily n)
     (α : ↥F.base → ℝ) (θ : ℝ) :
     |clippedError F α θ| =
       |(|normalizedTarget F α θ| -
@@ -2499,7 +2503,7 @@ private theorem evenC_union_evenS {n t : ℕ}
     · exact Or.inl ⟨j, hjC, rfl⟩
     · exact Or.inr ⟨j, (mem_evenSPrime n t j).mpr ⟨hjpos, hjn, hjC⟩, rfl⟩
 
-private theorem evenOdd_cover {n t : ℕ}
+theorem evenOdd_cover {n t : ℕ}
     (hblock : 2 * evenT t + 2 ^ t ≤ n + 1) :
     evenC t ∪ evenS n t ∪ oddS n = Finset.Icc 1 (2 * n) := by
   classical
@@ -2518,7 +2522,7 @@ private theorem evenOdd_cover {n t : ℕ}
     · right
       exact ⟨j, by omega, hj⟩
 
-private theorem evenC_disjoint_oddS (n t : ℕ) :
+theorem evenC_disjoint_oddS (n t : ℕ) :
     Disjoint (evenC t) (oddS n) := by
   rw [Finset.disjoint_left]
   intro k hkC hkO
@@ -2528,7 +2532,7 @@ private theorem evenC_disjoint_oddS (n t : ℕ) :
   obtain ⟨b, hb, hab⟩ := hkO
   omega
 
-private theorem evenS_disjoint_oddS (n t : ℕ) :
+theorem evenS_disjoint_oddS (n t : ℕ) :
     Disjoint (evenS n t) (oddS n) := by
   rw [Finset.disjoint_left]
   intro k hkE hkO
@@ -2547,7 +2551,7 @@ def evenSineCoefficient (n t u k : ℕ) : ℝ :=
 def oddSineCoefficient (eps : ℕ → ℝ) (k : ℕ) : ℝ :=
   eps (k / 2)
 
-private theorem evenCosineCoefficient_isSign {t k : ℕ} (hk : k ∈ evenC t) :
+theorem evenCosineCoefficient_isSign {t k : ℕ} (hk : k ∈ evenC t) :
     evenCosineCoefficient t k = 1 ∨ evenCosineCoefficient t k = -1 := by
   rw [mem_evenC] at hk
   obtain ⟨j, hj, rfl⟩ := hk
@@ -2562,7 +2566,7 @@ private theorem evenCosineCoefficient_isSign {t k : ℕ} (hk : k ∈ evenC t) :
     rcases coeff_rudinShapiroQ_eq_one_or_neg_one ha with h | h <;>
       simp [h]
 
-private theorem evenSineCoefficient_isSign {n t u k : ℕ}
+theorem evenSineCoefficient_isSign {n t u k : ℕ}
     (hprefix : n + 1 ≤ 2 ^ u) (hk : k ∈ evenS n t) :
     evenSineCoefficient n t u k = 1 ∨ evenSineCoefficient n t u k = -1 := by
   rw [mem_evenS] at hk
@@ -2572,7 +2576,7 @@ private theorem evenSineCoefficient_isSign {n t u k : ℕ}
   rcases coeff_evenRemainder_sign_of_mem_evenSPrime hprefix hj with h | h <;>
     simp [h]
 
-private theorem oddSineCoefficient_isSign {n k : ℕ} {eps : ℕ → ℝ}
+theorem oddSineCoefficient_isSign {n k : ℕ} {eps : ℕ → ℝ}
     (heps : ∀ j, eps j = 1 ∨ eps j = -1) (hk : k ∈ oddS n) :
     oddSineCoefficient eps k = 1 ∨ oddSineCoefficient eps k = -1 := by
   rw [mem_oddS] at hk

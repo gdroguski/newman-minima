@@ -1,4 +1,8 @@
-import BiasGeometry
+module
+
+public import BiasGeometry
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

@@ -1,4 +1,8 @@
-import Amplify
+module
+
+public import Amplify
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Finset

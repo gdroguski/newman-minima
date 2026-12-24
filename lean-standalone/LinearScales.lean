@@ -1,4 +1,8 @@
-import BiasScales
+module
+
+public import BiasScales
+
+@[expose] public section
 namespace NewmanGeneral
 open Real
 noncomputable section

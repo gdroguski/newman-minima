@@ -1,4 +1,8 @@
-import SeedEnergy
+module
+
+public import SeedEnergy
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Seed
 open Finset Real

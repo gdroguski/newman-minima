@@ -1,4 +1,8 @@
-import ArcGap
+module
+
+public import ArcGap
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

@@ -1,4 +1,8 @@
-import Charts
+module
+
+public import Charts
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Finset

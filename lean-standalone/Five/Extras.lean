@@ -1,4 +1,8 @@
-import Five.Newman
+module
+
+public import Five.Newman
+
+@[expose] public section
 
 noncomputable section
 namespace Newman

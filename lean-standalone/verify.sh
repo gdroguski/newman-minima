@@ -28,6 +28,7 @@ while IFS= read -r m; do
   echo "Building $m"
   shasum -a 256 "$f.lean"
   case "$m" in
+    Challenge) opts=(-j1 -M 6200) ;;
     Flat*) opts=(-j2 -M 6200 -DmaxHeartbeats=6000000) ;;
     SquareRoot|ExplicitSqrt|VerifiedColor|Normalized|Constant|Degree*|Linear*|Endpoint|ArcOptimum|SharpNewman|Solution)
       opts=(-j1 -M 6200 -DwarningAsError=true) ;;

@@ -1,7 +1,11 @@
-import Seeds
-import Algorithm
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Seeds
+public import Algorithm
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

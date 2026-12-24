@@ -1,4 +1,8 @@
-import Sampling
+module
+
+public import Sampling
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Complex Real

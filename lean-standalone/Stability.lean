@@ -1,4 +1,8 @@
-import Powers
+module
+
+public import Powers
+
+@[expose] public section
 
 /-! Explicit modulus in terms of short, homogeneous integer relations. -/
 noncomputable section

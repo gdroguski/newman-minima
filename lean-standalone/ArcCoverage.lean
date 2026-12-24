@@ -1,4 +1,8 @@
-import ArcSpacing
+module
+
+public import ArcSpacing
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

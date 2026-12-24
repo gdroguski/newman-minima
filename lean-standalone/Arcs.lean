@@ -1,5 +1,9 @@
-import Coefficients
-import Variation
+module
+
+public import Coefficients
+public import Variation
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

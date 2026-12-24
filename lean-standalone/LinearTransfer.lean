@@ -1,5 +1,9 @@
-import LinearScales
-import DegreeObstruction
+module
+
+public import LinearScales
+public import DegreeObstruction
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Filter Real Complex

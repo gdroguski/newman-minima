@@ -1,5 +1,9 @@
-import ArcChain
-import ArcCircle
+module
+
+public import ArcChain
+public import ArcCircle
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

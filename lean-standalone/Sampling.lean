@@ -1,5 +1,9 @@
-import General
-import Mathlib.Data.Finset.Sort
+module
+
+public import General
+public import Mathlib.Data.Finset.Sort
+
+@[expose] public section
 
 /-! Rotated root averages for the nonnegative gap polynomial. -/
 noncomputable section

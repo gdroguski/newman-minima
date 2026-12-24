@@ -1,4 +1,8 @@
-import CyclicFlat
+module
+
+public import CyclicFlat
+
+@[expose] public section
 
 /-! A common quadratic phase for the rows. No primality of the cycle lengths is required. -/
 noncomputable section

@@ -1,5 +1,9 @@
-import Blocks
-import Mathlib.Data.Nat.Log
+module
+
+public import Blocks
+public import Mathlib.Data.Nat.Log
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Complex

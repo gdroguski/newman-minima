@@ -1,4 +1,8 @@
-import General
+module
+
+public import General
+
+@[expose] public section
 
 /-! A mixed-radix construction. Auxiliary polynomials need only be
 small relative to a shorter product. No bound on their degree is assumed. -/

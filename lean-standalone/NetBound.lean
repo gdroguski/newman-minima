@@ -1,5 +1,9 @@
-import Rare
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import Rare
+public import Mathlib.Analysis.Complex.ExponentialBounds
+
+@[expose] public section
 
 namespace NewmanGeneral
 open Finset Real Filter Complex

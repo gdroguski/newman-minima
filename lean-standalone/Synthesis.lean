@@ -1,4 +1,8 @@
-import SeedLimit
+module
+
+public import SeedLimit
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Filter Real Complex

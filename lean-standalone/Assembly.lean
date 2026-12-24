@@ -1,4 +1,8 @@
-import Arcs
+module
+
+public import Arcs
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

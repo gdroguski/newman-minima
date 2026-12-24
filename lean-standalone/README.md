@@ -6,7 +6,9 @@
 
 The public namespace is `NewmanMinima`. The 12 declarations in [theorems.txt](theorems.txt) include an eventual **linear degree bound** for every fixed constant below one. In `linear_degree` the support is chosen after the length and before the circle point. The proof of `degree_criterion` allows an arbitrary function on natural numbers. The proof of `same_maximum` gives a greatest element in both formulations for every length.
 
-[Challenge.lean](Challenge.lean) imports only `Mathlib.Analysis.SpecialFunctions.Complex.Arg`. It uses proposition definitions rather than unproved theorem stubs. Each public theorem in [Solution.lean](Solution.lean) has a type written out in ordinary Mathlib notation. An adjacent `example` checks it against the separately defined proposition. The file prints the axioms of every public theorem. No external comparator result is claimed.
+[Challenge.lean](Challenge.lean) imports only `Mathlib.Analysis.SpecialFunctions.Complex.Arg`. It is the independent set of questions for [Comparator](comparator.json). It contains a deliberate placeholder for each of the 12 targets. The [solution](Solution.lean) has an entirely separate import closure. It uses no proof placeholders or nonstandard axioms. The [original proposition definitions](Statements.lean) from the preprint are also checked separately using `example` declarations in Solution.
+
+The v1.0.0 sources and their evidence are preserved at the [tag](https://github.com/gdroguski/newman-minima/tree/v1.0.0/lean-standalone). The current module port adds visibility declarations, renames the original Challenge file to Statements, and introduces the independent Comparator challenge. See [the reversible mapping](../verification/module_port.py). The archived preprint's description of the original file names applies to that tag.
 
 ## Dependency map
 
@@ -28,7 +30,7 @@ Some internal files state implications. For example, [Endpoint](Endpoint.lean) t
 
 ## Building
 
-This directory contains a Lake package pinned to Lean 4.35.0 and Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`. In a new checkout with Elan and Git available, prepare the dependencies with `lake exe cache get`. To build the public library with Lake use `lake build Solution`. The memory-conscious verification route is [verify.sh](verify.sh), which uses the installed dependencies and a separate output directory. The supplied run record uses the latter style of direct Lean invocation, in batches.
+This directory contains a Lake package pinned to Lean 4.35.0 and Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`. In a new checkout with Elan and Git available, prepare the dependencies with `lake exe cache get`. To build the public library with Lake use `lake build Challenge Solution`. The memory-conscious verification route is [verify.sh](verify.sh), which uses the installed dependencies and a separate output directory. The supplied run record uses the latter style of direct Lean invocation, in batches.
 
 ```sh
 # From lean-standalone, after the dependencies are present
@@ -38,3 +40,7 @@ bash verify.sh /path/to/.lake/packages
 ```
 
 The replay needs `leanchecker`, `leanexport` and `con-ron` from the Lean toolchain, Python 3 and `shasum`. See the [verification notes](../verification/README.md) for what the independent proof export covers.
+
+## Comparator
+
+After preparing the pinned packages, `bash compare-local.sh --trusted-local` performs a local comparison on these trusted sources. It uses the official tools distributed with the Lean toolchain. On macOS this diagnostic explicitly disables the Linux sandbox. It should only be used on code you trust. [The transcript](../verification/logs/comparison.log) is local evidence and is separate from the remote verification workflow.

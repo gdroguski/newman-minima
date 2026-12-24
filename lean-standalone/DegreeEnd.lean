@@ -1,5 +1,9 @@
-import DegreeLimit
-import Constant
+module
+
+public import DegreeLimit
+public import Constant
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

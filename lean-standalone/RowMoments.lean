@@ -1,4 +1,8 @@
-import Collision
+module
+
+public import Collision
+
+@[expose] public section
 open scoped BigOperators
 noncomputable section
 namespace NewmanGeneral.FiniteWave

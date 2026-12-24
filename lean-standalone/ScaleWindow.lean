@@ -1,4 +1,8 @@
-import ScaleArcs
+module
+
+public import ScaleArcs
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

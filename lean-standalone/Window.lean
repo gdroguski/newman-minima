@@ -1,4 +1,8 @@
-import Mesh
+module
+
+public import Mesh
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

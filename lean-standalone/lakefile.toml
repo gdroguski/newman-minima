@@ -1,6 +1,6 @@
 name = "newman-minima"
 version = "1.0.0"
-defaultTargets = ["Solution"]
+defaultTargets = ["Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -39,6 +39,9 @@ roots = [
   "Five.Finite", "Five.Normalized", "Five.Integer", "Five.Sharp", "Five.Transfer",
   "Five.Newman", "Five.Extras",
 ]
+
+[[lean_lib]]
+name = "Statements"
 
 [[lean_lib]]
 name = "Challenge"

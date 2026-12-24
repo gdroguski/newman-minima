@@ -1,4 +1,8 @@
-import Waves
+module
+
+public import Waves
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Seed Filter Finset Real ZMod

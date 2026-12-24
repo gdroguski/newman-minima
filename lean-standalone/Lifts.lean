@@ -1,4 +1,8 @@
-import Congruences
+module
+
+public import Congruences
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Finset Seed

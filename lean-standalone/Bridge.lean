@@ -1,4 +1,8 @@
-import ScaleWindow
+module
+
+public import ScaleWindow
+
+@[expose] public section
 
 /-! No approximation hypotheses beyond the published sign theorem remain. -/
 noncomputable section

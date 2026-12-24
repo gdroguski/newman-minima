@@ -1,4 +1,8 @@
-import Stability
+module
+
+public import Stability
+
+@[expose] public section
 
 noncomputable section
 namespace NewmanGeneral

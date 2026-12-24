@@ -1,5 +1,9 @@
-import ArcStationary
-import ArcRealize
+module
+
+public import ArcStationary
+public import ArcRealize
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.Osc
 open MeasureTheory Set Real Filter intervalIntegral FiniteWave

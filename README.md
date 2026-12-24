@@ -4,7 +4,7 @@
 
 **Grzegorz Roguski** · [ORCID 0009-0005-8544-3373](https://orcid.org/0009-0005-8544-3373) · [Email](mailto:g.d.roguski@gmail.com)
 
-[Read the paper](paper/newman_minima.pdf) · [Release v1.0.0](https://github.com/gdroguski/newman-minima/releases/tag/v1.0.0) · [Zenodo PDF edition](https://doi.org/10.5281/zenodo.25601684) · [LaTeX](paper/newman_minima.tex) · [Lean statements](lean-standalone/Challenge.lean) · [Lean proofs](lean-standalone/Solution.lean) · [Verification](verification/README.md)
+[Read the paper](paper/newman_minima.pdf) · [Release v1.0.0](https://github.com/gdroguski/newman-minima/releases/tag/v1.0.0) · [Zenodo PDF edition](https://doi.org/10.5281/zenodo.25601684) · [LaTeX](paper/newman_minima.tex) · [Challenge](lean-standalone/Challenge.lean) · [Lean proofs](lean-standalone/Solution.lean) · [Verification](verification/README.md)
 
 **Preprint · December 24, 2026.** The main conclusion is $\mu(n)/\sqrt n\to1$ through all integer term counts. There is also an exact characterization of the admissible degree budgets and a separate proof that $\mu(5)=1$.
 
@@ -43,14 +43,17 @@ The multiplier $C_c$ may depend on the requested accuracy. In fact the finite ob
 
 ## Verification
 
-The [independent statement file](lean-standalone/Challenge.lean) imports only Mathlib. [Solution.lean](lean-standalone/Solution.lean) proves each result and checks its type against the corresponding proposition. The [module guide](lean-standalone/README.md) explains the dependencies. All 12 results have unconditional proofs.
+The [Comparator Challenge](lean-standalone/Challenge.lean) contains twelve theorem statements using only Lean and Mathlib vocabulary. Its twelve intentional `sorry` placeholders are confined to that file. [Solution.lean](lean-standalone/Solution.lean) proves each theorem independently and does not import the Challenge. **The complete Solution dependency tree has zero proof holes, zero custom axioms and no `native_decide`.**
 
-| Check | Local evidence |
+The [v1.0.0 preprint](https://doi.org/10.5281/zenodo.25601684) describes the proposition definitions then named `Challenge.lean`. These are preserved in [Statements.lean](lean-standalone/Statements.lean). The subsequent conversion to the Lean module system added the separate Comparator challenge. [The module guide](lean-standalone/README.md) maps the proof files to the paper.
+
+| Check | Evidence |
 |---|---|
 | Lean 4.35.0 and Mathlib `56a0058` | [Pinned dependencies](lean-standalone/lake-manifest.json) |
-| 134 source digests matched to 134 module replays, in batches | [Source audit](verification/logs/audit.log) |
-| Only `propext`, `Classical.choice` and `Quot.sound` for all 12 results | [Axiom reports](verification/logs/solution.log) |
-| 20 selected proofs and their transitive dependencies, 56,759 declarations accepted by `con-ron --verified` | [Combined export](verification/logs/export.log) |
+| Module conversion and match to the archived v1.0.0 proofs | [Source audit](verification/logs/audit.log) |
+| Only `propext`, `Classical.choice` and `Quot.sound` for all 12 results | [Axiom reports](verification/logs/module-solution.log) |
+| Local Comparator, Lean kernel, NanoDa and `con-ron --verified` on the twelve public results | [Local comparison](verification/logs/comparison.log) · [Scope](verification/README.md) |
+| Earlier v1.0.0 export of 20 selected proofs and their dependencies | [Release export](verification/logs/export.log) |
 | All 23 manuscript witnesses checked against exact arithmetic | [Witness data](verification/logs/five.log) |
 | PDF layout, fonts, destinations and references | [PDF report](verification/logs/pdf.log) |
 

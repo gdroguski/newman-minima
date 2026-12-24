@@ -1,7 +1,11 @@
-import Taper
-import Mathlib.Analysis.Complex.AbsMax
-import Mathlib.Analysis.Complex.Liouville
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Taper
+public import Mathlib.Analysis.Complex.AbsMax
+public import Mathlib.Analysis.Complex.Liouville
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Metric Complex Real

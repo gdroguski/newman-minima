@@ -1,4 +1,8 @@
-import Scores
+module
+
+public import Scores
+
+@[expose] public section
 
 namespace NewmanGeneral
 open Finset Filter

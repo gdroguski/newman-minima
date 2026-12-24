@@ -1,4 +1,8 @@
-import Margins
+module
+
+public import Margins
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Finset Seed

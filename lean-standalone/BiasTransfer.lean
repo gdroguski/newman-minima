@@ -1,4 +1,8 @@
-import BiasLaw
+module
+
+public import BiasLaw
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral
 open Finset Complex Real

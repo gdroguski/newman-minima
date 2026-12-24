@@ -1,4 +1,8 @@
-import Allocation
+module
+
+public import Allocation
+
+@[expose] public section
 noncomputable section
 namespace NewmanGeneral.FiniteWave
 open Seed Filter Finset Real ZMod

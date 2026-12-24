@@ -1,6 +1,10 @@
-import Five.Transfer
-import Five.Sharp
-import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+module
+
+public import Five.Transfer
+public import Five.Sharp
+public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+
+@[expose] public section
 
 noncomputable section
 namespace Newman
