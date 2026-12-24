@@ -1,12 +1,14 @@
 # Newman polynomials with nearly maximal minimum modulus
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Lean](https://img.shields.io/badge/Lean-4.35.0-355070)](lean-standalone/Solution.lean)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25601626-007ec6)](https://doi.org/10.5281/zenodo.25601626) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Lean](https://img.shields.io/badge/Lean-4.35.0-355070)](lean-standalone/Solution.lean)
 
 **Grzegorz Roguski** · [ORCID 0009-0005-8544-3373](https://orcid.org/0009-0005-8544-3373) · [Email](mailto:g.d.roguski@gmail.com)
 
-[Read the paper](paper/newman_minima.pdf) · [Release v1.0.0](https://github.com/gdroguski/newman-minima/releases/tag/v1.0.0) · [LaTeX](paper/newman_minima.tex) · [Lean statements](lean-standalone/Challenge.lean) · [Lean proofs](lean-standalone/Solution.lean) · [Verification](verification/README.md)
+[Read the paper](paper/newman_minima.pdf) · [Release v1.0.0](https://github.com/gdroguski/newman-minima/releases/tag/v1.0.0) · [Zenodo PDF edition](https://doi.org/10.5281/zenodo.25601684) · [LaTeX](paper/newman_minima.tex) · [Lean statements](lean-standalone/Challenge.lean) · [Lean proofs](lean-standalone/Solution.lean) · [Verification](verification/README.md)
 
 **Preprint · December 24, 2026.** The main conclusion is $\mu(n)/\sqrt n\to1$ through all integer term counts. There is also an exact characterization of the admissible degree budgets and a separate proof that $\mu(5)=1$.
+
+**Cite the paper** with the [PDF edition DOI](https://doi.org/10.5281/zenodo.25601684). The [concept DOI](https://doi.org/10.5281/zenodo.25601626) tracks all versions. The [GitHub deposit](https://doi.org/10.5281/zenodo.25601627) archives the v1.0.0 source.
 
 ## The question
 

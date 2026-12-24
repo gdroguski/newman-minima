@@ -19,7 +19,7 @@ sources:
   - title: "Newman polynomials with nearly maximal minimum modulus"
     authors: ["Grzegorz Roguski"]
     type: paper
-    id: "https://github.com/gdroguski/newman-minima/blob/v1.0.0/paper/newman_minima.pdf"
+    id: "https://doi.org/10.5281/zenodo.25601684"
     location: "Theorems 1.1 and 1.3, Corollary 1.2 and Proposition 2.1"
     relationship: formalizes
     license: Apache-2.0

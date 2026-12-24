@@ -5,13 +5,20 @@ type: software
 version: "v1.0.0"
 date-released: "2026-12-24"
 repository-code: "https://github.com/gdroguski/newman-minima"
-url: "https://github.com/gdroguski/newman-minima/blob/v1.0.0/paper/newman_minima.pdf"
+url: "https://doi.org/10.5281/zenodo.25601626"
 authors:
   - family-names: Roguski
     given-names: Grzegorz
     orcid: "https://orcid.org/0009-0005-8544-3373"
     email: g.d.roguski@gmail.com
 license: Apache-2.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25601626"
+    description: "Zenodo concept DOI for all versions"
+  - type: doi
+    value: "10.5281/zenodo.25601684"
+    description: "Zenodo v1.0.0 PDF edition with the source archive"
 keywords:
   - Newman polynomials
   - minimum modulus
