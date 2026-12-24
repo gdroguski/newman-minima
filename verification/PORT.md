@@ -1,6 +1,10 @@
-# Formalization of the earlier signed theorem
+# Provenance of the Signed-Polynomial Formalization
 
-## Provenance of the signed-polynomial formalization
+[Repository overview](../README.md) · [Verification record](README.md) · [License](../LICENSE) · [Attribution](../NOTICE)
+
+---
+
+## Upstream Sources
 
 The public record [Left to Solve, Green84.green_84.variants.bbmst](https://lefttosolve.com/p/Green84.green_84.variants.bbmst) led to [open-math-agents PR 3834](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/3834). The version here is based on [the single-file proof at merge commit 22725d2](https://github.com/GuillaumeBAUD-coder/open-math-agents/blob/22725d2606ffd73f0208ed4d1039dbb8217b7358/proofs/Green84.green_84.variants.bbmst.lean).
 
@@ -10,6 +14,6 @@ The original file has Git blob identifier `d7b93d0a4816dabbb16bc7539825bbc70a7bb
 
 The local port drops the FormalConjectures dependency, defines the sign sum directly, exposes the bounds definition and spells out the type of the theorem called `OMA.bbmst`. It uses current names for several Lean 4.35 lemmas and splits the file across [FlatCore](../lean-standalone/FlatCore.lean), [FlatCosine](../lean-standalone/FlatCosine.lean), [FlatKernel](../lean-standalone/FlatKernel.lean) and [FlatSigns](../lean-standalone/FlatSigns.lean) to bound peak memory. Some declarations now have module-visible names. No theorem about the Newman construction is assumed in this dependency. The public Lean development for [OpenAI's Littlewood maximum theorem](https://github.com/openai/math/blob/main/lean/docs/076.md) was not used. Its documented maximum and finite-exponent conclusions alone do not provide the pointwise lower bound used here.
 
-## Lean module conversion for Comparator
+## Lean Module Conversion for Comparator
 
 The v1.0.0 release preserves the original adapted sources. In the subsequent module conversion, all imports are public and each file exposes the definitions used by its clients. In FlatSigns, fifteen formerly private helper declarations used by exposed definitions are made visible. The exact names are in [module_port.py](module_port.py). The same script records the change of visibility of the local `third_root` helper in FourTest. The mathematical expressions and proof bodies are unchanged. The source audit reconstructs the earlier text and compares its digest with each archived replay.
