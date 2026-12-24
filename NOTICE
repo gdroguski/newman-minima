@@ -1,0 +1,18 @@
+Newman polynomials with nearly maximal minimum modulus
+Grzegorz Roguski, 2026
+
+This project includes an adaptation of the formalization of the signed-polynomial
+theorem of Balister, Bollobás, Morris, Sahasrabudhe and Tiba. The adapted
+modules are FlatCore, FlatCosine, FlatKernel and FlatSigns in lean-standalone.
+
+Copyright (c) 2026 Boris Alexeev. All rights reserved.
+Released under the Apache License, Version 2.0.
+
+The upstream formalization credits Boris Alexeev and OpenAI Codex. The local
+adaptation uses the single-file assembly in open-math-agents at commit
+22725d2606ffd73f0208ed4d1039dbb8217b7358. Source notices are retained.
+See verification/PORT.md for the precise source, credits and modifications.
+
+OpenAI Codex assisted in developing the mathematics, writing this manuscript,
+and creating and checking the proof sources. Bibliographic credits appear in
+the manuscript. Lean and Mathlib are external dependencies.

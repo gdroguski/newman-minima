@@ -1,0 +1,26 @@
+Building ArcProfile
+468e189fcfde09b700a0bef8117081600fb1a195786ebf7dd2379fd65dc24716  ArcProfile.lean
+'NewmanGeneral.Osc.poly_shift_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcProfile
+replaying ArcProfile
+Building ArcShape
+a0ca1eef188352b5b7e5754ff2f86f65760f27539b1c8dd79a582ae440118d3f  ArcShape.lean
+'NewmanGeneral.Osc.profile_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcShape
+replaying ArcShape
+Building ArcSweep
+4754491d436c5c94befaa705ea6b4b2490621f4bc292252d7696b600f4603b24  ArcSweep.lean
+'NewmanGeneral.Osc.target_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcSweep
+replaying ArcSweep
+Building ArcCell
+0b4c02c352c2e4512734e38d8ae3a5ba5eadb18e5b04fc3c40ab4c07830791d4  ArcCell.lean
+'NewmanGeneral.Osc.one_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcCell
+replaying ArcCell
+Building ArcTile
+824fc18c7d4448b7c2eebd282800c8a9bf161929ebe415c74ed18d6e24c0f1af  ArcTile.lean
+'NewmanGeneral.Osc.tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcTile
+replaying ArcTile
+Passed profile.

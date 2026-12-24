@@ -1,0 +1,53 @@
+UTC start 2026-12-24 10:07:49
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+999f69d9da376d4aa6dd1822b03d03dcd05f9bf8addcba167612218399a64a2a  ../finish.sh
+9ce4727da71011505c8443a5ab4a079214bcaf547f5f5c8dd2f005c36c2a0fa2  ../audit_export.py
+7a746a04d4a93f52d6a3498ac01a5ff55af952bbbdf4a354e0e08bb8a161407e  env.sh
+ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  lean-toolchain
+Building ArcOptimum
+1c3715afad812f569265a01396aa4b8476aa16559ae9260a54ce51e9e91b94c5  ArcOptimum.lean
+'NewmanGeneral.Osc.natural_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ArcOptimum
+Building SharpNewman
+e84a9d76ecd9ff211f0bd5401889d6f86cccbdf51e5592e3d2c72f4cdba78c30  SharpNewman.lean
+NewmanGeneral.Osc.arc_bounds : FiniteWave.ArcBounds
+NewmanGeneral.Osc.natural_optimum (n : ℕ) : sSup {r | ∃ S, S.card = n ∧ ⨅ z, ‖∑ j ∈ S, ↑z ^ j‖ = r} = mu n
+NewmanGeneral.Sharp.normalized_limit : Tendsto (fun n => mu n / √↑n) atTop (𝓝 1)
+NewmanGeneral.Sharp.newman_limit :
+  Tendsto (fun n => sSup {r | ∃ S, S.card = n ∧ ⨅ z, ‖∑ j ∈ S, ↑z ^ j‖ = r} / √↑n) atTop (𝓝 1)
+NewmanGeneral.Sharp.exact_length (ε : ℝ) (he : 0 < ε) :
+  ∃ N, ∀ (n : ℕ), N ≤ n → ∃ A, A.card = n ∧ ∀ (z : ℂ), ‖z‖ = 1 → (1 - ε) * √↑n ≤ ‖∑ j ∈ A, z ^ j‖
+NewmanGeneral.Sharp.optimal_constant (c : ℝ) : (∀ᶠ (n : ℕ) in atTop, c * √↑n ≤ mu n) ↔ c < 1
+NewmanGeneral.Sharp.real_frequency_limit :
+  Tendsto (fun n => sSup {r | ∃ a, Function.Injective a ∧ ⨅ t, ‖∑ j, Complex.exp (Complex.I * ↑(a j) * ↑t)‖ = r} / √↑n)
+    atTop (𝓝 1)
+NewmanGeneral.Sharp.degree_criterion (D : ℕ → ℕ) :
+  (∀ c < 1,
+      ∀ᶠ (n : ℕ) in atTop, ∃ S, S.card = n ∧ (∀ j ∈ S, j ≤ D n) ∧ ∀ (z : ℂ), ‖z‖ = 1 → c * √↑n ≤ ‖∑ j ∈ S, z ^ j‖) ↔
+    Tendsto (fun n => ↑(D n) / ↑n) atTop atTop
+'NewmanGeneral.Osc.arc_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.Sharp.normalized_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.Sharp.newman_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.Sharp.exact_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.Sharp.optimal_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.Sharp.real_frequency_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.Sharp.degree_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SharpNewman
+Kernel replay passed.
+Starting con-ron --verified --jobs=1
+Proofs present: NewmanGeneral.FiniteWave.allocation, NewmanGeneral.FiniteWave.finite_projection, NewmanGeneral.FiniteWave.join_of_bounds, NewmanGeneral.FiniteWave.synthesis, NewmanGeneral.Osc.Curve.inverse, NewmanGeneral.Osc.Curve.realize, NewmanGeneral.Osc.Outer.regular, NewmanGeneral.Osc.Path.join, NewmanGeneral.Osc.Path.mirror, NewmanGeneral.Osc.apart, NewmanGeneral.Osc.arc_bounds, NewmanGeneral.Osc.chain, NewmanGeneral.Osc.circle_of_layout, NewmanGeneral.Osc.connector, NewmanGeneral.Osc.coverage, NewmanGeneral.Osc.edge, NewmanGeneral.Osc.exterior_param, NewmanGeneral.Osc.fill, NewmanGeneral.Osc.first, NewmanGeneral.Osc.folded, NewmanGeneral.Osc.frozen_main, NewmanGeneral.Osc.gt_boundary, NewmanGeneral.Osc.interpolate, NewmanGeneral.Osc.leading, NewmanGeneral.Osc.middle_cost, NewmanGeneral.Osc.natural_optimum, NewmanGeneral.Osc.near_center, NewmanGeneral.Osc.normal_size, NewmanGeneral.Osc.one_block, NewmanGeneral.Osc.phase_err, NewmanGeneral.Osc.poly_shift_der, NewmanGeneral.Osc.primitive_bound, NewmanGeneral.Osc.profile_exists, NewmanGeneral.Osc.realize_all, NewmanGeneral.Osc.smooth.inv, NewmanGeneral.Osc.stationary, NewmanGeneral.Osc.target_hit, NewmanGeneral.Osc.tile, NewmanGeneral.Seed.biased_seed, NewmanGeneral.Sharp.degree_criterion, NewmanGeneral.Sharp.exact_length, NewmanGeneral.Sharp.newman_limit, NewmanGeneral.Sharp.normalized_limit, NewmanGeneral.Sharp.optimal_constant, NewmanGeneral.Sharp.real_frequency_limit, NewmanGeneral.colorLaw, NewmanGeneral.ratio_of_waves, NewmanGeneral.strict_upper, NewmanGeneral.wave_bias
+Axiom records: Classical.choice, Quot.sound, propext
+Quotient primitives are separate records.
+Records: 7845424 SHA256: 76b7f92e1fd3b4064bdf454406162a0623e314ca972e78c56e9961104d070d32
+con-ron: parse done: 56268 fold records — the file's 56268, 0 built-in prelude records synthesised; store 7429148 expression, 2565 level, 357452 name nodes t=84.104s (parse 84.104s)
+con-ron: install 0/56268 inductive Eq t=84.123s
+con-ron: install 25000/56268 theorem Lean.Grind.CommRing.Expr.toPolyC.go.match_4.congr_eq_7 t=84.727s
+con-ron: install 50000/56268 theorem nhdsSet_empty t=85.367s
+con-ron: install done: 56268/56268 declarations installed, 55223 checks pending; store 7903713 expression (7903713 persistent), 3543 level, 359394 name nodes t=85.531s (install 1.427s)
+con-ron: check 25000/55223 definition LinearIndependent t=88.800s
+con-ron: check 50000/55223 theorem lp.single_add t=96.588s
+con-ron: check done: 55223/55223 t=99.642s (check 14.111s)
+con-ron: done: parse 84.104s, install 1.427s, check 14.111s, 1 worker t=99.642s
+con-ron: accepted 56268 declarations (--verified)
+UTC end 2026-12-24 10:12:31
+Final proof export passed.

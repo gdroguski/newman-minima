@@ -1,0 +1,30 @@
+cff-version: "1.2.0"
+title: "Newman polynomials with nearly maximal minimum modulus"
+message: "Please cite this project and specify the release or commit you used."
+type: software
+version: "v1.0.0"
+date-released: "2026-12-24"
+repository-code: "https://github.com/gdroguski/newman-minima"
+url: "https://github.com/gdroguski/newman-minima/blob/v1.0.0/paper/newman_minima.pdf"
+authors:
+  - family-names: Roguski
+    given-names: Grzegorz
+    orcid: "https://orcid.org/0009-0005-8544-3373"
+    email: g.d.roguski@gmail.com
+license: Apache-2.0
+keywords:
+  - Newman polynomials
+  - minimum modulus
+  - exponential sums
+  - discrepancy
+  - Complex analysis
+  - Harmonic analysis
+  - Lean 4
+  - Formal verification
+abstract: >-
+  The largest unit-circle minimum of a polynomial with exactly n nonzero
+  coefficients, each equal to one, is asymptotic to sqrt(n). Every fixed
+  lower constant below one works at linear degree for all sufficiently large n.
+  The manuscript and Lean proofs also establish the exact degree criterion,
+  the real-frequency version and the sharp five-term maximum.
+  The project involved substantial AI assistance as described in the manuscript.

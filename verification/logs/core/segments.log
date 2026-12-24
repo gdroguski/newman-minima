@@ -1,0 +1,26 @@
+Building ArcSpan
+6c3c95593ca32b5ab1a9b5819d02023284a1cc9446b499d4c5b1f86ccb7d0182  ArcSpan.lean
+'NewmanGeneral.Osc.Curve.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcSpan
+replaying ArcSpan
+Building ArcRealize
+37b0d43ec3a9c34813d0c64c76329e3545fd4334b8b9c35876226c478e16e4d1  ArcRealize.lean
+'NewmanGeneral.Osc.Curve.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcRealize
+replaying ArcRealize
+Building ArcPrimitive
+4603d94e35a621c59d14f887c66d43b6c917f633a2a0785ac0e847db66fae9d1  ArcPrimitive.lean
+'NewmanGeneral.Osc.primitive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcPrimitive
+replaying ArcPrimitive
+Building ArcRamp
+b42e92850b6beaee4cd34b5d2c23c233dc3ef1507ba5fe08792f0a19442fef2c  ArcRamp.lean
+'NewmanGeneral.Osc.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcRamp
+replaying ArcRamp
+Building ArcConnector
+8ba86994d247d611ffa75804c6e7a87d7919b79a9e4b0744a87e2dea0aeef936  ArcConnector.lean
+'NewmanGeneral.Osc.connector' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcConnector
+replaying ArcConnector
+Passed segments.

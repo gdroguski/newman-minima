@@ -1,0 +1,825 @@
+UTC start 2026-12-23 22:15:43
+Hare–Jankauskas support (0, 4, 6, 7, 8, 10, 11, 12, 15, 16, 17, 22, 24, 25, 26, 29, 32, 35, 38)
+Exact uniform lower bound 20181 / 10000
+Weighted squares 40 smallest residual diagonal 1999999747075625221937366062465286798
+Nineteen.lean matches generated proof source.
+0df27d719116bb1e3f1e5130fe9e156cff738c20a3164d68abe8357c65cc011c  nineteen.py
+9ce4727da71011505c8443a5ab4a079214bcaf547f5f5c8dd2f005c36c2a0fa2  audit_export.py
+e33756cb36460eaaa3f5b9ed4eb527c4b2dc98600118308b0e7344c827e31669  verify.sh
+5305f70e39fcafd765a61de76b873ff3adc65a0e3494b5dbc95951674decd8bd  lean/Algorithm.lean
+780c4757219735307ec4929506837d545b6cee4a9754eb5d0c96a1725fc1a0fb  lean/Arcs.lean
+8125c9f1438dd1d56749c74a3d17066ef75e54bf0a0cfc87d076275c79cbeb6b  lean/Assembly.lean
+938349f2bc3de4e1aa1f666af6197a0780ac8308de17888684fc23bd40205a66  lean/Auxiliary.lean
+41dbf8e38b0637dd72f848dc1dbfcc4639d78ab68770a2b8a8abc40e1e9817b5  lean/BiasGeometry.lean
+a6d289e9bfa96bbb7e835abe6ca90ac1ffeb98efae2366af28b39e0ae1b32eb2  lean/BiasLaw.lean
+eef9ec59eb1ffd15409bc77066435187cabc8ddd88716b4fa9e5b9b53af99121  lean/BiasScales.lean
+09ee6fb4594e86cd6a7f9fec6132fb998d26fd02dbd083b14e9eedc4cd9d64fd  lean/BiasTransfer.lean
+37667f787200ee33309b9eb626918cc47f7b35d96356f57fb063d5ddfdadb1e2  lean/Blocks.lean
+5fa5321474fc6e2e54ea00dea5a6230823a651ffee9e6c1b2069008f7c6db15d  lean/Bound.lean
+464f2c2b6ee3c585c90f0b6a987ec3562259a1d0ab3f0ac6d2e2b61464887ba8  lean/Bridge.lean
+67745b6febb05613f38781e4bb19159be945eb2269ffb735e3139e0fd45963f4  lean/Character.lean
+bff407915f0085aead75e4beb0baae6cfaab8f862fab783d9858f6c69addd0ad  lean/CoefficientEnergy.lean
+da9c8399d840a8390348ac23bc0ef00af726631e5a1d6e78bd36259e4f9dc866  lean/Coefficients.lean
+bac07b11362381dd5b974fe6f4f5c979405e89ef86c1a0c2b04d5fc2390669c2  lean/Compression.lean
+d0acd8a69ef95f55cb8883e1234230de497497d75abd9316fc3c7cfafc3e6c63  lean/Constant.lean
+518132a841758ca08935752fa7df5451b961c24aad910f83ae9720c200dc9aaf  lean/DiscreteLaw.lean
+6497cd6d8f68af1cd6312efab21430982594bb569d6342fb3c53917e5ec2202e  lean/Endpoints.lean
+7d06ab8d15c0f53028fc2b69ccbd7863597672736fe1762f16e78e44ee53553c  lean/ExplicitSqrt.lean
+316044a8cdcf9e6beb6c8a95d87464506288468319140a55a05cb7cc38536641  lean/Exponent.lean
+2e2b65426fa933fdf675b2139f9de2efbac69d5c562d32a7e03363e5dfc0fbc3  lean/FlatCore.lean
+8311e5a2877682f4a23da452177f5c76473d3471f6ec90f8928fa65ef1ebe86a  lean/FlatCosine.lean
+8efa73ab5ea744b0ca93f96fff6c802444aebf69fddedce70fdad22cea0dfe32  lean/FlatKernel.lean
+8d19e4bb9a324abfa20ea0dda1aad69af61eb45deeb40decd5d8c3c7bedbde72  lean/FlatSigns.lean
+11d42e73ce8671f25acea5df74aca5aae968d1a7b05f1a2a7cb562fa6d45979e  lean/FourTest.lean
+fa42ef356a0e07c293a5b7d0faa118def02564369cc56747233e1d915f5169db  lean/General.lean
+9ec1fbfd96a491c3805fb3e1fe03fe074e2fe84c1c129181a96a436447d6359f  lean/Growth.lean
+03c0f6f25e3a3a06545fa269d10dd4e443781d6f4f2608aa428932f09d9e512c  lean/Kernel.lean
+bb6c096214a986f681273f4f7bdd250bcf2c557ef72fcffbb9d6073d348c6429  lean/Laurent.lean
+bb8a7dd3e2f765c4a16a40981975358432166636767caf13770eb965fbdfde67  lean/Mesh.lean
+7edf81088715f5f3d38dc49c2246b1f8d5506ab744196a85acea43518dcf302b  lean/Moments.lean
+75ccd2f2dc403a4e679a0fb35be906c448b16a790872f965aaee941356bc40ed  lean/NetBound.lean
+c8fa81762af088f4c0d3b502387a81bf8e8246b552e63b69e4bf6e33920e13eb  lean/Nineteen.lean
+023e3ea857604dd9d2068b8667ef3292f51fa5272ba4f8041bb208584bcac0b9  lean/Normalized.lean
+e3a06f22073609a77e7ec7606b49aec579675b7f28effc94410ba6f057db9bc1  lean/OptimalRatio.lean
+ad7ffa1dd7ff9d4a5022275d94217b89710e4b9cbc844ccfb6c70b98b5c70001  lean/Powers.lean
+ead3e041ff88b58523cf00c3f309dbb26018f8a263df2e0c4507bd42ee1ce5aa  lean/Rare.lean
+120ebe683fda3d3dde224ea2b0947c29ee1cdeceb9ca2d1cd0d5df5e96924323  lean/Rounding.lean
+fe1281727e086221e754c0ae4da341b7781f6170e06bc98d36e7021530d24db3  lean/RoundingLimit.lean
+15d659680a139a218929d7ffeb4b26c65d675a781927a528a308099bcce14857  lean/Sampling.lean
+263269caf7efa1d3aa7d86f0cd663c2b79ebec1fb4cebc0ca90efc141db2f4ab  lean/ScaleArcs.lean
+53415b72197a8601efe5ccbb83ac8cdfcc8eac7d78a1a8d5c9838ff25977a472  lean/ScaleWindow.lean
+43a161e361781c287e596c624e286264c4e313f1f6e506675e281e73c51c6143  lean/Scores.lean
+8e4fcf339ca0322df38f52f976e5092baafd789979ed27248376f2e2be494fb5  lean/SeedBuild.lean
+9990829f43e0585cdc02b93174ae92fa49cbede7ff235d9d9ed805eafbaa9c7f  lean/SeedEnergy.lean
+2912571f48efb7090d9e6449d3ab2dea3181b925c7ebf9494c530e625f7e4b73  lean/SeedLimit.lean
+7705a9a42ffc4647a5b7d57519a5cea26158bb2ae47c2b08d5384fa369a70aa7  lean/Seeds.lean
+26867ddc8cae9ba74792543b0163d87a16d771cbd3ddcf8f2b7a6a1410da21a6  lean/SquareRoot.lean
+51916614b948497dd70816e2d2f1ff9ad0dca2bb3dbcfef297c72e49c7a6ee2b  lean/Stability.lean
+078f334636a6fd0f5b8092d4a327c71c45558f0179a292dcbdef49015ec8290d  lean/Structure.lean
+10fac6dfdafc96531004399d556355b2d96518a6283f74f0dc1a5484e2234478  lean/Synthesis.lean
+6c6a854d5ebb57a9d5e427281f0cba9cfaf85493820ddfbb28583aad109df955  lean/Tails.lean
+23dd6f9d8462cd59c9658f0a4f06d19c9985123b6d6b3e86a904b3ccc5f83a51  lean/Taper.lean
+736544f77570e0c6b44a5b9e448357ff818c4dd13646b080198c22ee52428faa  lean/Variation.lean
+7687c5dad9005ac3a4ce22a67afb7e51e736c521e81e5cc8bb700e45ce413f73  lean/VerifiedColor.lean
+07138115cbd6a61e948b82cb848bacc433f2cc67690451cc8bff6eee3baaae71  lean/Window.lean
+ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  lean/lean-toolchain
+7a746a04d4a93f52d6a3498ac01a5ff55af952bbbdf4a354e0e08bb8a161407e  lean/env.sh
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Mathlib HEAD 56a005855ea17e0b0958f73ec801ae140b0a1679
+Building Character at 22:15:43
+'NewmanGeneral.merge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Powers at 22:15:47
+'NewmanGeneral.pow_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Stability at 22:15:51
+'NewmanGeneral.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Structure at 22:15:56
+'NewmanGeneral.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.greatest_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.no_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Compression at 22:16:00
+'NewmanGeneral.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building General at 22:16:05
+'NewmanGeneral.circle_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.integer_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.finite_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+NewmanGeneral.universal (n : ℕ) :
+  ∃ g M,
+    Function.Injective g ∧
+      IsLeast (circleValues g) M ∧
+        IsGreatest {m | ∃ a, Function.Injective a ∧ IsLeast (circleValues a) m} M ∧
+          IsGreatest {m | ∃ a, Function.Injective a ∧ ⨅ t, ‖∑ j, cexp (I * ↑(a j) * ↑t)‖ = m} M
+Building Scores at 22:16:09
+'NewmanGeneral.score_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.score_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Algorithm at 22:16:14
+'NewmanGeneral.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.test_terminates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+NewmanGeneral.certified {n p q : ℕ} {M : ℝ} (hm : Optimal n M) (hq : 0 < q) (test : powerTest n q p) :
+  |↑(answer n p q) / ↑q - M| ≤ 1 / ↑q
+Building Sampling at 22:16:19
+'NewmanGeneral.moment_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Moments at 22:16:24
+'NewmanGeneral.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.positive_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FourTest at 22:16:28
+'NewmanGeneral.four_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Bound at 22:16:33
+'NewmanGeneral.integer_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.real_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.optimum_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+NewmanGeneral.real_ceiling {n : ℕ} (hn : 5 ≤ n) (a : Fin n → ℝ) (ha : Function.Injective a) :
+  (⨅ t, ‖∑ j, cexp (I * ↑(a j) * ↑t)‖) ^ 2 ≤ ↑n - 3
+Building Blocks at 22:16:38
+'NewmanGeneral.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Seeds at 22:16:43
+'NewmanGeneral.common_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.round_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Growth at 22:16:47
+'NewmanGeneral.mu_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.growth_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.full_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+NewmanGeneral.full_power {q : ℕ} (hq : 1 < q) {P : Support} (size : #P = q) {ρ : ℝ} (hp : Lower P ρ) (hr : 1 < ρ) :
+  ∃ c, 0 < c ∧ ∀ᶠ (n : ℕ) in atTop, c * ↑n ^ (log ρ / log ↑q) ≤ mu n
+Building Nineteen at 22:16:52
+'NewmanGeneral.base_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Exponent at 22:17:07
+'NewmanGeneral.alpha_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.exponent_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.exponent_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.eventual_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+NewmanGeneral.alpha_power : ∃ c, 0 < c ∧ ∀ᶠ (n : ℕ) in atTop, c * ↑n ^ alpha ≤ mu n
+NewmanGeneral.divergence : Tendsto mu atTop atTop
+NewmanGeneral.exponent_limit : Tendsto (fun n => log (mu n) / log ↑n) atTop (𝓝 exponent)
+NewmanGeneral.exponent_bounds : log (20181 / 10000) / log 19 ≤ exponent ∧ exponent ≤ 1 / 2
+Building Rounding at 22:17:12
+'NewmanGeneral.finite_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.exact_length_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Mesh at 22:17:17
+'NewmanGeneral.from_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Window at 22:17:21
+'NewmanGeneral.safe_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.sqrt_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.sharp_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+NewmanGeneral.sqrt_order (hw : Windows) : ∃ c, 0 < c ∧ ∀ᶠ (n : ℕ) in atTop, c * √↑n ≤ mu n ∧ mu n ≤ √↑n
+NewmanGeneral.sharp_exponent (hw : Windows) : exponent = 1 / 2
+Building Kernel at 22:17:26
+'NewmanGeneral.mass_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.mass_tail_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.signal_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.signal_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.probability_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Tails at 22:17:31
+'NewmanGeneral.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.wing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Laurent at 22:17:37
+'NewmanGeneral.vc_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Taper at 22:17:43
+'NewmanGeneral.taper_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.taper_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.flat_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Variation at 22:17:49
+'NewmanGeneral.center_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Coefficients at 22:18:02
+'NewmanGeneral.prob_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.Margins.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Arcs at 22:18:16
+'NewmanGeneral.arc_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Assembly at 22:18:49
+'NewmanGeneral.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ScaleArcs at 22:18:56
+'NewmanGeneral.scaled_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ScaleWindow at 22:19:03
+'NewmanGeneral.size_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Bridge at 22:19:11
+'NewmanGeneral.construct_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.littlewood_to_newman' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Endpoints at 22:19:17
+Building FlatCore at 22:19:23
+FlatCore.lean:1159:42: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatCore.lean:1232:47: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatCore.lean:1430:12: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [norm_pow, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCore.lean:1501:12: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [norm_pow, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCore.lean:2473:0: warning: automatically included section variable(s) unused in theorem `Erdos228.Discrepancy.partialParameter_nonneg`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatCore.lean:2479:0: warning: automatically included section variable(s) unused in theorem `Erdos228.Discrepancy.partialParameter_exponent`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatCore.lean:2610:0: warning: automatically included section variable(s) unused in theorem `Erdos228.Discrepancy.nearestSign_isSign`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatCore.lean:2615:0: warning: automatically included section variable(s) unused in theorem `Erdos228.Discrepancy.abs_nearestSign_sub_le_one`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatCore.lean:2647:0: warning: automatically included section variable(s) unused in theorem `Erdos228.Discrepancy.hasFullColoring_of_card_le_900`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Building FlatCosine at 22:21:58
+FlatCosine.lean:288:51: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [scaledDerivP, scaledDerivQ, pow_zero, Function.iterate_zero_apply, norm_one, norm_mul,
+    Complex.norm_real, norm_eq_abs, abs_of_pos (rsNormalization_pos t)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCosine.lean:382:4: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [normalizedH, scaledDerivP, scaledDerivQ, pow_zero, mul_one, Function.iterate_zero_apply, hdiv,
+    hphase₁, hphase₂, rsNormalization]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCosine.lean:395:21: warning: This simp argument is unused:
+  Complex.inv_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_re, ofReal_re, ofReal_im, Complex.normSq_ofReal, zero_mul, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCosine.lean:396:4: warning: This simp argument is unused:
+  Complex.normSq_ofReal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_re, Complex.inv_re, ofReal_re, ofReal_im, zero_mul, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCosine.lean:644:15: warning: This simp argument is unused:
+  gridCell
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gridPoint] at hθL hθR
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCosine.lean:647:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+FlatCosine.lean:647:46: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FlatCosine.lean:767:6: warning: Unused tactic linter: `norm_num [Nat.cast_add] at hmul` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FlatCosine.lean:1686:6: warning: This simp argument is unused:
+  Nat.cast_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gridPoint, Nat.cast_add, Nat.cast_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCosine.lean:2058:43: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hn0] at hb
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+FlatCosine.lean:2101:5: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatCosine.lean:2901:15: warning: This simp argument is unused:
+  abs_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [abs_one, mul_one, abs_of_pos hscale]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCosine.lean:2901:24: warning: This simp argument is unused:
+  abs_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [abs_mul, mul_one, abs_of_pos hscale]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCosine.lean:2907:15: warning: This simp argument is unused:
+  abs_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [abs_one, mul_one, abs_of_pos hscale]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatCosine.lean:2907:24: warning: This simp argument is unused:
+  abs_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [abs_mul, mul_one, abs_of_pos hscale]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Building FlatKernel at 22:24:01
+FlatKernel.lean:786:5: warning: Variable name `hxpi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hxpi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+FlatKernel.lean:895:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+FlatKernel.lean:895:27: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+FlatKernel.lean:1225:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+FlatKernel.lean:1225:25: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FlatKernel.lean:1279:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+FlatKernel.lean:1279:25: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+FlatKernel.lean:1745:12: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [t]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+FlatKernel.lean:2501:12: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [t]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+FlatKernel.lean:2708:5: warning: Variable name `hbranch` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hbranch
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatKernel.lean:2727:5: warning: Variable name `hbranch` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hbranch
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatKernel.lean:2883:5: warning: Variable name `hθ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatKernel.lean:3120:12: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [t]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Building FlatSigns at 22:24:34
+FlatSigns.lean:832:13: warning: This simp argument is unused:
+  PiLp.toLp_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [norm_eq_abs, sq_abs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatSigns.lean:837:4: warning: This simp argument is unused:
+  RCLike.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dot, toWalk, EuclideanSpace.inner_eq_star_dotProduct, dotProduct, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatSigns.lean:837:33: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dot, toWalk, EuclideanSpace.inner_eq_star_dotProduct, RCLike.star_def, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatSigns.lean:922:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [projectedCoefficients, EuclideanSpace.norm_sq_eq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+FlatSigns.lean:954:8: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+FlatSigns.lean:980:6: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+FlatSigns.lean:1025:71: warning: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.pow_apply, id_eq, integral_id_rademacherMeasure]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatSigns.lean:1148:0: warning: automatically included section variable(s) unused in theorem `Erdos228.EdgeWalk.norm_sampleVector_sq_of_signs`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatSigns.lean:1198:0: warning: automatically included section variable(s) unused in theorem `Erdos228.EdgeWalk.discrepancyPotential_zero`:
+  [DecidableEq I]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatSigns.lean:1275:6: warning: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FlatSigns.lean:1348:8: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+FlatSigns.lean:1367:0: warning: automatically included section variable(s) unused in theorem `Erdos228.EdgeWalk.integrable_inner_starProjection_sample`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatSigns.lean:1380:8: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+FlatSigns.lean:1375:0: warning: automatically included section variable(s) unused in theorem `Erdos228.EdgeWalk.integrable_norm_sq_starProjection`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatSigns.lean:1384:10: warning: Unused tactic linter: `congr 1` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FlatSigns.lean:1395:4: warning: This simp argument is unused:
+  starRingEnd_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [norm_smul, norm_eq_abs, inner_smul_right, star_trivial]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatSigns.lean:1395:23: warning: This simp argument is unused:
+  star_trivial
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [norm_smul, norm_eq_abs, inner_smul_right, starRingEnd_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatSigns.lean:1435:17: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatSigns.lean:1483:14: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+FlatSigns.lean:1480:0: warning: automatically included section variable(s) unused in theorem `Erdos228.EdgeWalk.measure_not_signs_eq_zero`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatSigns.lean:1504:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+FlatSigns.lean:1575:0: warning: automatically included section variable(s) unused in theorem `Erdos228.EdgeWalk.abs_apply_le_norm_walkSpace`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+FlatSigns.lean:1762:18: warning: Variable name `hδ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hδ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatSigns.lean:1883:0: warning: automatically included section variable(s) unused in theorem `Erdos228.EdgeWalk.card_activeDiscrepancies_le_potential`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatSigns.lean:1908:0: warning: automatically included section variable(s) unused in theorem `Erdos228.EdgeWalk.norm_sq_le_card_of_inCube`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatSigns.lean:2015:0: warning: automatically included section variable(s) unused in theorem `Erdos228.EdgeWalk.exists_walk_parameters`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FlatSigns.lean:2111:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'OMA.bbmst' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building SquareRoot at 22:25:06
+'OMA.bbmst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.sign_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.windows_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.newman_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.newman_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.newman_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.exact_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.hayman_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+NewmanGeneral.exact_length :
+  ∃ c, 0 < c ∧ ∃ N, ∀ (n : ℕ), N ≤ n → ∃ a, Function.Injective a ∧ ∀ (z : ℂ), ‖z‖ = 1 → c * √↑n ≤ ‖∑ j, z ^ a j‖
+NewmanGeneral.newman_sqrt : ∃ c, 0 < c ∧ ∀ᶠ (n : ℕ) in atTop, c * √↑n ≤ mu n ∧ mu n ≤ √↑n
+NewmanGeneral.newman_limit : Tendsto (fun n => log (mu n) / log ↑n) atTop (𝓝 (1 / 2))
+NewmanGeneral.hayman_square_root :
+  ∃ c,
+    0 < c ∧
+      ∃ N,
+        ∀ (n : ℕ),
+          N ≤ n →
+            (∃ a, Function.Injective a ∧ ∀ (z : ℂ), ‖z‖ = 1 → c * √↑n ≤ ‖∑ j, z ^ a j‖) ∧
+              (∀ (a : Fin n → ℝ),
+                  Function.Injective a → (⨅ t, ‖∑ j, Complex.exp (Complex.I * ↑(a j) * ↑t)‖) ^ 2 ≤ ↑n - 3) ∧
+                IsGreatest {m | ∃ a, Function.Injective a ∧ ⨅ t, ‖∑ j, Complex.exp (Complex.I * ↑(a j) * ↑t)‖ = m}
+                    (mu n) ∧
+                  c * √↑n ≤ mu n ∧ mu n ≤ √↑n
+def NewmanGeneral.mu : ℕ → ℝ :=
+fun n => Classical.choose ⋯
+def NewmanGeneral.Optimal : ℕ → ℝ → Prop :=
+fun n M => IsGreatest {m | ∃ a, Function.Injective a ∧ floorVal a = m} M
+def NewmanGeneral.floorVal : {ι : Type} → [Fintype ι] → (ι → ℝ) → ℝ :=
+fun {ι} [Fintype ι] a => ⨅ t, height a t
+def NewmanGeneral.height : {ι : Type} → [Fintype ι] → (ι → ℝ) → ℝ → ℝ :=
+fun {ι} [Fintype ι] a t => ‖∑ i, E (a i * t)‖
+def NewmanGeneral.E : ℝ → ℂ :=
+fun x => Complex.exp (↑x * Complex.I)
+Building ExplicitSqrt at 22:25:31
+'NewmanGeneral.explicit_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.explicit_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+NewmanGeneral.explicit_sqrt : ∀ᶠ (n : ℕ) in atTop, √↑n / 2 ^ 167 ≤ mu n
+NewmanGeneral.explicit_polynomial :
+  ∃ N, ∀ (n : ℕ), N ≤ n → ∃ a, Function.Injective a ∧ ∀ (z : ℂ), ‖z‖ = 1 → √↑n / 2 ^ 167 ≤ ‖∑ j, z ^ a j‖
+Building BiasGeometry at 22:27:50
+'NewmanGeneral.lossless_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building BiasLaw at 22:27:57
+'NewmanGeneral.BiasBox.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building BiasTransfer at 22:28:04
+'NewmanGeneral.transfer_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building BiasScales at 22:28:11
+'NewmanGeneral.near_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building DiscreteLaw at 22:28:18
+Building Rare at 22:28:24
+'NewmanGeneral.rare_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building NetBound at 22:28:32
+'NewmanGeneral.near_integer_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RoundingLimit at 22:28:39
+'NewmanGeneral.round_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building CoefficientEnergy at 22:28:46
+'NewmanGeneral.energy_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OptimalRatio at 22:28:52
+'NewmanGeneral.wave_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.ratio_of_waves' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Auxiliary at 22:29:00
+'NewmanGeneral.Seed.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building SeedEnergy at 22:29:06
+Building SeedBuild at 22:29:12
+'NewmanGeneral.Seed.increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building SeedLimit at 22:29:19
+'NewmanGeneral.Seed.biased_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Synthesis at 22:29:25
+'NewmanGeneral.projected_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building VerifiedColor at 22:29:31
+'NewmanGeneral.colorLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Normalized at 22:31:44
+'NewmanGeneral.colorLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.unconditional_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.limit_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.exact_length_near_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NewmanGeneral.Wave : ℕ → Prop :=
+fun q =>
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∀ᶠ (m : ℕ) in atTop,
+        ∃ f,
+          (∀ i ∈ Finset.range m, -1 ≤ f i ∧ f i ≤ 2 * ↑q - 1) ∧
+            ∀ (z : ℂ),
+              ‖z‖ = 1 →
+                (√(2 * ↑q - 1) - ε) * √↑m ≤ ‖meanPoly f (Finset.range m) z‖ ∧
+                  ‖meanPoly f (Finset.range m) z‖ ≤ (√(2 * ↑q - 1) + 1) * √↑m
+def NewmanGeneral.SparseWaves : Prop :=
+∀ (Q : ℕ), ∃ q, Q < q ∧ Wave q
+NewmanGeneral.limit_plain (h : SparseWaves) :
+  Tendsto (fun n => sSup {r | ∃ a, Function.Injective a ∧ ⨅ t, ‖∑ j, Complex.exp (Complex.I * ↑(a j) * ↑t)‖ = r} / √↑n)
+    atTop (𝓝 1)
+NewmanGeneral.exact_length_near_one (h : SparseWaves) {ε : ℝ} (he : 0 < ε) :
+  ∃ N, ∀ (n : ℕ), N ≤ n → ∃ A, A.card = n ∧ ∀ (z : ℂ), ‖z‖ = 1 → (1 - ε) * √↑n ≤ ‖∑ j ∈ A, z ^ j‖
+NewmanGeneral.unconditional_lower {x : ℝ} (h : x < √2 / 2 ^ 164) : ∀ᶠ (n : ℕ) in atTop, x < mu n / √↑n
+Building Constant at 22:34:23
+def NewmanGeneral.OrientedSynthesis : Prop :=
+∀ (a b : ℝ),
+  0 < a →
+    1 ≤ b →
+      a * b = 1 →
+        Seed.Good a b →
+          ∀ (δ : ℝ),
+            0 < δ →
+              ∀ᶠ (m : ℕ) in atTop,
+                ∃ f,
+                  (∀ i ∈ Finset.range m, ∃ r y, 0 ≤ r ∧ r ≤ 1 ∧ -a ≤ y ∧ y ≤ b ∧ |f i - r * y| ≤ δ) ∧
+                    ∀ (z : ℂ),
+                      ‖z‖ = 1 → ∃ w, 1 ≤ ‖w‖ ∧ ‖w‖ ≤ 1 + δ ∧ ‖meanPoly f (Finset.range m) z - ↑√↑m * w‖ ≤ δ * √↑m
+def NewmanGeneral.Seed.Good : ℝ → ℝ → Prop :=
+fun a b => ∀ (δ : ℝ), 0 < δ → ∃ E, Seed.Feasible a b E ∧ 1 - δ ≤ E ∧ E ≤ 1
+NewmanGeneral.leading_constant (h : OrientedSynthesis) : Tendsto (fun n => mu n / √↑n) atTop (𝓝 1)
+NewmanGeneral.real_constant (h : OrientedSynthesis) :
+  Tendsto (fun n => sSup {r | ∃ a, Function.Injective a ∧ ⨅ t, ‖∑ j, Complex.exp (Complex.I * ↑(a j) * ↑t)‖ = r} / √↑n)
+    atTop (𝓝 1)
+NewmanGeneral.exact_cardinality (h : OrientedSynthesis) (ε : ℝ) (he : 0 < ε) :
+  ∃ N, ∀ (n : ℕ), N ≤ n → ∃ A, A.card = n ∧ ∀ (z : ℂ), ‖z‖ = 1 → (1 - ε) * √↑n ≤ ‖∑ j ∈ A, z ^ j‖
+NewmanGeneral.optimal_iff (h : OrientedSynthesis) (c : ℝ) : (∀ᶠ (n : ℕ) in atTop, c * √↑n ≤ mu n) ↔ c < 1
+NewmanGeneral.unconditional_lower {x : ℝ} (h : x < √2 / 2 ^ 164) : ∀ᶠ (n : ℕ) in atTop, x < mu n / √↑n
+NewmanGeneral.strict_upper {n : ℕ} (hn : 5 ≤ n) : mu n < √↑n
+'NewmanGeneral.leading_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.real_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.exact_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.strict_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compilation passed.
+replaying Character
+replaying Powers
+replaying Stability
+replaying Structure
+replaying Compression
+replaying General
+replaying Scores
+replaying Algorithm
+replaying Sampling
+replaying Moments
+replaying FourTest
+replaying Bound
+replaying Blocks
+replaying Seeds
+replaying Growth
+replaying Nineteen
+replaying Exponent
+replaying Rounding
+replaying Mesh
+replaying Window
+replaying Kernel
+replaying Tails
+replaying Laurent
+replaying Taper
+replaying Variation
+replaying Coefficients
+replaying Arcs
+replaying Assembly
+replaying ScaleArcs
+replaying ScaleWindow
+replaying Bridge
+replaying Endpoints
+replaying FlatCore
+replaying FlatCosine
+replaying FlatKernel
+replaying FlatSigns
+replaying SquareRoot
+replaying ExplicitSqrt
+replaying BiasGeometry
+replaying BiasLaw
+replaying BiasTransfer
+replaying BiasScales
+replaying DiscreteLaw
+replaying Rare
+replaying NetBound
+replaying RoundingLimit
+replaying CoefficientEnergy
+replaying OptimalRatio
+replaying Auxiliary
+replaying SeedEnergy
+replaying SeedBuild
+replaying SeedLimit
+replaying Synthesis
+replaying VerifiedColor
+replaying Normalized
+replaying Constant
+leanchecker passed for all local modules.
+Starting con-ron --verified --jobs=1
+Proofs present: NewmanGeneral.BiasBox.variance, NewmanGeneral.Seed.biased_seed, NewmanGeneral.Seed.energy_cap, NewmanGeneral.Seed.increase, NewmanGeneral.Seed.raw, NewmanGeneral.colorLaw, NewmanGeneral.discrete_parseval, NewmanGeneral.energy_defect, NewmanGeneral.exact_cardinality, NewmanGeneral.leading_constant, NewmanGeneral.limit_given_sparse_waves, NewmanGeneral.lossless_arcs, NewmanGeneral.near_bias, NewmanGeneral.near_integer_round, NewmanGeneral.optimal_iff, NewmanGeneral.projected_wave, NewmanGeneral.rare_round, NewmanGeneral.ratio_of_waves, NewmanGeneral.real_constant, NewmanGeneral.round_interval, NewmanGeneral.strict_upper, NewmanGeneral.transfer_once, NewmanGeneral.unconditional_lower, NewmanGeneral.wave_bias
+Axiom records: Classical.choice, Quot.sound, propext
+Quotient primitives are separate records.
+Records: 10310815 SHA256: 16c28663208ff92bf864bb039c4f87cf21a398f6a40155eff0926b1dec01e5bb
+con-ron: parse done: 65164 fold records — the file's 65164, 0 built-in prelude records synthesised; store 9822300 expression, 3792 level, 419568 name nodes t=43.876s (parse 43.876s)
+con-ron: install 0/65164 inductive Eq t=43.892s
+con-ron: install 25000/65164 theorem _private.Mathlib.Data.List.Find.0.List.find?_eq_find?_of_perm._proof_1_6 t=44.486s
+con-ron: install 50000/65164 theorem HasFTaylorSeriesUpToOn.prodMk t=45.057s
+con-ron: install done: 65164/65164 declarations installed, 64070 checks pending; store 10387519 expression (10387519 persistent), 4862 level, 421594 name nodes t=45.648s (install 1.772s)
+con-ron: check 25000/64070 theorem Filter.HasBasis.iInf t=49.376s
+con-ron: check 50000/64070 theorem PreOpposite.op'.inj t=57.301s
+con-ron: check done: 64070/64070 t=65.806s (check 20.158s)
+con-ron: done: parse 43.876s, install 1.772s, check 20.158s, 1 worker t=65.807s
+con-ron: accepted 65164 declarations (--verified)
+con-ron passed.
+UTC end 2026-12-23 22:56:08
+All requested checks passed.

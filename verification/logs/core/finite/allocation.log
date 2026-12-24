@@ -1,0 +1,51 @@
+UTC start 2026-12-24 08:23:21
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Batch allocation
+85f8bd714fbb7e9983b668944f85db7832de0e8627a4d8fc04763f7286e641d8  Paint.lean
+Building Paint
+'NewmanGeneral.FiniteWave.product_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Paint
+95fdd2add3713e078f6a35be6a7e0b186b20ebc8b8ca5e071e01701675b97549  Collision.lean
+Building Collision
+'NewmanGeneral.FiniteWave.controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Collision
+5b3e7aa1a06b404ed9add09ab813ed8cf301333e810132c369bb6c349488548c  RowMoments.lean
+Building RowMoments
+'NewmanGeneral.FiniteWave.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RowMoments
+f4a414af0af3660e9eff43b5e0c5cefeaaa9049784af8e45061c23348d9d6991  Prune.lean
+Building Prune
+'NewmanGeneral.FiniteWave.survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Prune
+0ebbe4d7420ef700b6cb5706401fd451eab955c6c3042f70bde290c5e9aa2294  Extract.lean
+Building Extract
+'NewmanGeneral.FiniteWave.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Extract
+0bb6cf5a19b776ee23c2ee9f5b20931eecc816ad8d3f7070277c3ef040e8f175  Rates.lean
+Building Rates
+'NewmanGeneral.FiniteWave.color_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rates
+852e7c881db587d26161888c15036c22e79b9ef1b680b3e4a6e3aa91e29ce003  SiteGrid.lean
+Building SiteGrid
+'NewmanGeneral.FiniteWave.residue_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SiteGrid
+45dae502e2dbcfaf4f1e419f41622b271cfea9b7736fe9c0e089909fe9dad626  BlocksPaint.lean
+Building BlocksPaint
+'NewmanGeneral.FiniteWave.discipline' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BlocksPaint
+894641ca94a5bb04e68441cd5ec3ceffbbb47f1ee62fc44635bd0e45d418f83b  Margins.lean
+Building Margins
+'NewmanGeneral.FiniteWave.small_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Margins
+53430375b4b11b76ec3f1f60c31af911b747fe8c17ee3c74a0589f8c6fe97d02  SiteParameters.lean
+Building SiteParameters
+'NewmanGeneral.FiniteWave.budget_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SiteParameters
+68300d24df39f433d878b063525d59d026e8db4bf23b7524af6f87fe4e2933d4  Packing.lean
+Building Packing
+'NewmanGeneral.FiniteWave.finite_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.from_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Packing
+UTC end 2026-12-24 08:26:51
+Batch allocation passed.

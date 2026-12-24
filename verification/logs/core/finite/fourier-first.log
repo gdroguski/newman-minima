@@ -1,0 +1,22 @@
+UTC start 2026-12-24 08:27:44
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Batch fourier
+5c804adc7e9b077cd1622226663684cc16e09ab333724e24dff11893eb8ef2cd  CircleTail.lean
+Building CircleTail
+'NewmanGeneral.FiniteWave.env_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.real_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CircleTail
+58ac720bc7cfd8129ca76a62f3c8fffe2319aad19d0a92b09b0ba9d1198e4eca  RealSection.lean
+Building RealSection
+'NewmanGeneral.FiniteWave.finite_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RealSection
+0b97e58fbbbd64a69697a22f685fa56596a10e06bf95d7eeecf662afea705fa8  ArcBounds.lean
+Building ArcBounds
+'NewmanGeneral.FiniteWave.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.join_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ArcBounds
+9682c6e488816ded573d5bab7ae7da280581a9631aa1e0cf5502bd576d9278f8  Endpoint.lean
+Building Endpoint
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+batch.sh: line 14: 43711 Abort trap: 6           lean -j2 -M 5000 -DwarningAsError=true -o "$target/$m.olean" "$m.lean"

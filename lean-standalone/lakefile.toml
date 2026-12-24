@@ -1,0 +1,47 @@
+name = "newman-minima"
+version = "1.0.0"
+defaultTargets = ["Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "NewmanProofs"
+moreLeanArgs = ["-DmaxHeartbeats=6000000"]
+roots = [
+  "ArcOsc", "ArcFresnel", "Character", "Powers", "Stability",
+  "Structure", "Compression", "General", "Sampling", "Blocks",
+  "Seeds", "Scores", "Algorithm", "Growth", "Rounding",
+  "Nineteen", "Moments", "FourTest", "Bound", "Exponent",
+  "Mesh", "Window", "Kernel", "Tails", "Laurent",
+  "Taper", "Coefficients", "Variation", "Arcs", "Assembly",
+  "ScaleArcs", "ScaleWindow", "Bridge", "BiasGeometry", "BiasLaw",
+  "BiasTransfer", "BiasScales", "DiscreteLaw", "Rare", "NetBound",
+  "RoundingLimit", "CoefficientEnergy", "OptimalRatio", "Auxiliary", "SeedEnergy",
+  "SeedBuild", "SeedLimit", "Synthesis", "CyclicFlat", "Congruences",
+  "Lifts", "Slots", "Width", "Proportions", "Waves",
+  "ArcLocal", "ArcScale", "ArcCenter", "ArcEdge", "ArcStationary",
+  "ArcRegular", "ArcSymbol", "ArcIBP", "ArcPath", "ArcSpan",
+  "ArcRealize", "ArcPrimitive", "ArcProfile", "ArcShape", "ArcRamp",
+  "ArcConnector", "ArcGapPrep", "ArcGap", "ArcChain", "CircleTail",
+  "RealSection", "ArcCircle", "ArcWhole", "ArcSweep", "ArcCell",
+  "ArcTile", "ArcSpacing", "ArcCoverage", "ArcBounds", "ArcIdentify",
+  "ArcClose", "ArcOptimum", "Allocation", "Placement", "SiteGrid",
+  "Amplify", "Rates", "Charts", "Average", "Paint",
+  "Collision", "RowMoments", "Prune", "Extract", "BlocksPaint",
+  "Margins", "SiteParameters", "Synthesize", "Packing", "LinearScales",
+  "DegreeObstruction", "LinearTransfer", "DegreeLimit", "FlatCore", "FlatCosine",
+  "FlatKernel", "FlatSigns", "VerifiedColor", "Endpoints", "SquareRoot",
+  "ExplicitSqrt", "Normalized", "Constant", "DegreeEnd", "Endpoint",
+  "SharpNewman", "Five.Cyclic", "Five.Geometry", "Five.Reduction", "Five.Cases",
+  "Five.Finite", "Five.Normalized", "Five.Integer", "Five.Sharp", "Five.Transfer",
+  "Five.Newman", "Five.Extras",
+]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

@@ -1,0 +1,21 @@
+Building ArcSpacing
+8ccacf62c80c3bb50dfe7622be810a2c51c5ff645faaf03fd0304865aae145ae  ArcSpacing.lean
+'NewmanGeneral.Osc.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcSpacing
+replaying ArcSpacing
+Building ArcCoverage
+680b88574fe47d96a9a5708229056a7cdbf890cdbed8cdca78f070a916d61f05  ArcCoverage.lean
+'NewmanGeneral.Osc.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcCoverage
+replaying ArcCoverage
+Building ArcIdentify
+8d47c756541448f85d5012b5a2a5967aed68a2c0b4dc74a0170dd68800b29a0c  ArcIdentify.lean
+'NewmanGeneral.Osc.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcIdentify
+replaying ArcIdentify
+Building ArcClose
+95a4b5cbe6f45426b61037d670c00e8841a7b34d156c56717820af113705566c  ArcClose.lean
+'NewmanGeneral.Osc.arc_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcClose
+replaying ArcClose
+Passed closure.

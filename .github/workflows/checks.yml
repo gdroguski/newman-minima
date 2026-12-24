@@ -1,0 +1,20 @@
+name: Check proof records and exact certificates
+
+"on":
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  records:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the recorded source hashes and arithmetic
+        run: bash verification/check.sh
+      - name: Verify the packaged checksums
+        run: sha256sum --check SHA256SUMS

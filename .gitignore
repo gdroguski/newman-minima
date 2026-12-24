@@ -1,0 +1,34 @@
+# Local compilers and caches
+.lake/
+.lean/
+build/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.ir.sig
+*.trace
+*.ndjson
+__pycache__/
+*.pyc
+.venv/
+
+# Keep the typeset paper and the curated verification logs.
+*.log
+!verification/logs/**/*.log
+!verification/logs/*.log
+*.aux
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.xdv
+*.dvi
+
+# Editors and desktop metadata
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,1447 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[margin=1.1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,microtype}
+\usepackage{unicode-math}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=OliveGreen,urlcolor=RoyalBlue,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Newman polynomials with nearly maximal minimum modulus},
+pdfauthor={Grzegorz Roguski},pdfsubject={Hayman--Lingham Problem 7.33. Sharp growth, degree bounds and the five-term maximum.},
+pdfkeywords={Newman polynomials, minimum modulus, exponential sums, discrepancy, Lean}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\Real}{\operatorname{Re}}
+\newcommand{\Imag}{\operatorname{Im}}
+\newcommand{\norm}[1]{\lVert #1\rVert_\infty}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\lean}[1]{\texttt{\small #1}}
+\setcounter{tocdepth}{1}
+\allowdisplaybreaks[1]
+\emergencystretch=1.5em
+\raggedbottom
+\widowpenalty=9000
+\clubpenalty=9000
+
+\title[Newman polynomials with nearly maximal minimum modulus]{Newman polynomials with\\ nearly maximal minimum modulus}
+\author{Grzegorz Roguski}
+\email{g.d.roguski@gmail.com}
+\date{December 24, 2026}
+\subjclass[2020]{Primary 30C10, 42A05}
+\keywords{Newman polynomials, minimum modulus, discrepancy, stationary phase}
+\begin{document}
+\begin{abstract}
+Let $\mu(n)$ be the largest minimum modulus on the unit circle of a polynomial
+with exactly $n$ nonzero coefficients, all equal to one. We prove that
+$\mu(n)/\sqrt n\to1$. For each fixed $0<c<1$ and every sufficiently large
+$n$, a polynomial of degree at most $C_c n$ has minimum at least $c\sqrt n$.
+Consequently a degree allowance $D(n)$ permits asymptotic equality in the
+mean-square bound exactly when $D(n)/n\to\infty$.
+The construction combines a finite quadratic Fourier expansion with
+stationary phase on disjoint arcs. Two rounding steps preserve the lower
+bound while imposing the coefficient alphabet and the exact term count.
+We also prove that $\mu(5)=1$ by finding a point where two terms cancel.
+The same extrema hold for distinct real frequencies.
+\end{abstract}
+\maketitle
+
+\section{Introduction and results}\label{sec:intro}
+
+For a finite set $A\subset\Z_{\ge0}$ write
+\[
+ P_A(z)=\sum_{j\in A}z^j,\qquad
+ m(A)=\min_{|z|=1}|P_A(z)|,\qquad
+ \mu(n)=\sup_{|A|=n}m(A).
+\]
+We call $P_A$ a Newman polynomial of length $|A|$. Translating the support
+to include zero preserves $m(A)$. Orthogonality gives
+$\int_0^1|P_A(\ee(t))|^2\dd t=n$, where $\ee(t)=\exp(2\pi\ii t)$.
+Hence $\mu(n)\le\sqrt n$. The question is how much of this root mean
+square can be maintained at \emph{every} point of the circle.
+
+\begin{theorem}\label{th:main}
+For every $0<c<1$ there are positive integers $C_c$ and $n_c$ such that
+for every integer $n\ge n_c$ there is an $n$-element subset
+$A\subset\{0,\ldots,C_c n\}$ with
+\begin{equation}\label{eq:goal}
+ |P_A(z)|\ge c\sqrt n\qquad (|z|=1).
+\end{equation}
+In particular $\displaystyle\lim_{n\to\infty}\mu(n)/\sqrt n=1$.
+\end{theorem}
+
+A single choice of $A$ works simultaneously for the whole circle.
+The multiplier $C_c$ must grow without bound as $c$ tends to one.
+The following formulation allows even nonmonotone budgets.
+
+\begin{corollary}\label{th:degree}
+Let $D\colon\N\to\Z_{\ge0}$. Then $D(n)/n\to\infty$ if and only if
+for every $0<c<1$ and every sufficiently large $n$ there is an $n$-element
+set $A\subseteq\{0,\ldots,D(n)\}$ satisfying \eqref{eq:goal}.
+\end{corollary}
+
+\begin{proof}
+Sufficiency follows by taking $D(n)\ge C_c n$ eventually.
+For necessity let $d\ge\max A$, $n>0$. Orthogonality at the $(d+1)$st
+roots of unity and $P_A(1)=n$ give
+\[
+ (d+1)n=\sum_{\zeta^{d+1}=1}|P_A(\zeta)|^2
+       \ge n^2+d c^2 n,\qquad n-1\le d(1-c^2).
+\]
+With $d=D(n)$, take the lower limit after dividing by $n$, then let
+$c\uparrow1$. This finite obstruction also rules out $c=1$ for each
+individual polynomial with $n>1$.
+\end{proof}
+
+The real-frequency version of the problem of Rudolfer and Hayman
+\cite[Problem 7.33]{HL} uses the extremum
+\begin{equation}\label{eq:real}
+ \mu_{\R}(n)=
+ \sup_{\substack{\lambda_1,\ldots,\lambda_n\in\R\\\lambda_i\ne\lambda_j\ (i\ne j)}}
+ \ \inf_{t\in\R}\left|\sum_{j=1}^n\ee(\lambda_j t)\right|.
+\end{equation}
+Section~\ref{sec:real} proves that both suprema are maxima and coincide.
+The optimal limiting constant is therefore $1$ even for arbitrary real frequencies.
+At small lengths the ceiling can be far from sharp.
+
+\begin{theorem}\label{th:five}
+For any five distinct nonnegative integers $a_1,\ldots,a_5$, there are
+indices $i,j$ with $a_i>a_j$ and a point $z$ on the unit circle such that
+\[
+ z^{a_i-a_j}=-1,\qquad \left|\sum_{\nu=1}^5z^{a_\nu}\right|\le1.
+\]
+The polynomial $1+z+z^2+z^6+z^9$ has minimum one, attained only at $-1$.
+Consequently $\mu(5)=\mu_{\R}(5)=1$.
+\end{theorem}
+
+\subsection*{Related work}
+Campbell, Ferguson and Forcade \cite{CFF} connected the two frequency
+settings. Smyth \cite{Smyth}, Boyd \cite{Boyd}, Goddard \cite{Goddard} and
+Mercer \cite{Mercer} give earlier constructions and bounds. It matters
+whether one fixes the degree or the number of terms.
+Goddard \cite[\S5]{Goddard} attributes the five-term example also to Boyd.
+Mercer \cite[Theorem 1.2 and \S6]{Mercer} obtained $\mu(5)\le1+\pi/6$
+and discussed the conjectured value one. Toledo's online study \cite{Toledo}
+reports an improved estimate $1+\pi/20$. Section~\ref{sec:five} proves
+the unrestricted bound by reducing a hypothetical failure of cancellation
+to an identity in an odd cyclic group.
+
+Zhong and Chen \cite[Theorems 1.1 and 1.2]{ZC} give a square-root lower
+bound with a fixed positive constant at all large lengths and a separate
+strict lower bound of one for $n\ge6$. Their degree bound in the former
+construction is $2n+O(n^{0.9})$. They also record the finite obstruction
+above \cite[Corollary 3.1]{ZC}. The necessity of vanishing density appears
+earlier in \cite[Corollary 5.2]{EN}. Our objective in
+Theorem~\ref{th:main} is to make the lower constant arbitrarily close to
+one at every large length, allowing the linear degree multiplier to
+depend on the desired accuracy.
+
+For the average modulus the analogous sharp limit is in the draft
+curated by Ivanisvili \cite[Theorem 1.1]{IV}. Its Lemma~4.1 gives the
+same asymmetric cosine recursion used below, after an affine change
+of variables. An average bound allows a small exceptional set on which
+the polynomial can be small. The main analytic difficulty here is to
+control all points, including the junctions between arcs.
+
+The phase construction is indebted to the Littlewood polynomial
+preprints \cite{AMM,UL,LM}, particularly the coordinated derivatives,
+reflections, endpoint profiles and gaps in \cite{UL} and the signed
+placement in \cite{LM}. We give the arguments used here in full.
+A common integer quadratic phase spreads the seed coefficients exactly
+at all required Fourier indices. The same periods allow repeated use of
+a site, which reduces placement to an averaged second-moment estimate.
+Our rounding argument uses the partial coloring method of discrepancy
+theory, as in the work of Balister et al.\ \cite{BBMST}.
+
+\subsection*{Organization}
+Section~\ref{sec:real} is independent of the construction.
+Sections~\ref{sec:seed}--\ref{sec:arcs} produce real coefficients in a
+prescribed asymmetric interval. Section~\ref{sec:round} moves them to
+its endpoints. Section~\ref{sec:count} changes the alphabet to $\{0,1\}$
+and fixes the number of ones. Section~\ref{sec:five} is a separate proof.
+Section~\ref{sec:formal} describes the accompanying Lean verification.
+
+\newpage
+\section{Real frequencies and attainment}\label{sec:real}
+
+\begin{proposition}\label{prop:attain}
+For every $n\ge1$ both outer suprema in Section~\ref{sec:intro} are attained
+and $\mu_{\R}(n)=\mu(n)$.
+\end{proposition}
+
+\begin{proof}
+First take distinct real $\lambda_j$ and any $\delta>0$.
+There are a positive integer $T$ and distinct integers $b_j$ such that
+$|T\lambda_j-b_j|<\delta$ for every $j$.
+Indeed, decrease $\delta$ so that $2\delta$ is smaller than every pairwise
+distance. Two vectors of fractional parts of $k(\lambda_1,\ldots,\lambda_n)$
+for distinct positive integers $k$ lie in the same box of side less than
+$\delta$ in a finite partition of the unit cube. Subtract, taking $T$ to
+be the positive difference of the indices. The separation ensures distinctness.
+For $0\le u\le1$ the sums at $T u$ for $\lambda$ and at $u$ for $b$ differ
+by at most $2\pi n\delta$. Translate the integers into $\Z_{\ge0}$ and
+minimize over $u$. Letting $\delta$ decrease to zero gives
+$\mu_{\R}(n)\le\mu(n)$. The reverse inequality follows by taking integer
+frequencies.
+
+For attainment take a sequence of integer exponent vectors $a^{(l)}$
+with minima tending to $\mu(n)$. By diagonal extraction assume that
+for each $h\in\Z^n$ the assertion $h\cdot a^{(l)}=0$ is eventually constant.
+Let $\Lambda$ consist of the eventual relations and put
+\[
+ X=\{x\in\T^n:h\cdot x=0\text{ in }\T\text{ for all }h\in\Lambda\},
+ \qquad \T=\R/\Z .
+\]
+The subgroup $\Lambda$ of $\Z^n$ is finitely generated. For example,
+project onto the first coordinate, lift a generator of the image and
+apply induction to the kernel. Hence the circles $t a^{(l)}$ lie in $X$
+for all sufficiently large $l$.
+
+Every neighborhood of every $x\in X$ meets all sufficiently late circles.
+To see this, for an integer $r\ge1$ use
+\[
+ K_r(y)=\prod_{j=1}^n\left(\frac{1+\cos(2\pi y_j)}2\right)^r .
+\]
+Its Fourier coefficients are nonnegative and its constant coefficient is
+$[4^{-r}\binom{2r}{r}]^n\ge(2r+1)^{-n}$ by the binomial theorem.
+For fixed $r$ the integral of $K_r(t a^{(l)}-x)$ over $0\le t\le1$ is
+eventually the sum of its coefficients indexed by $\Lambda$, since only
+finitely many frequencies occur and $\ee(-h\cdot x)=1$ on $\Lambda$.
+Outside the chosen neighborhood the translated kernel is at most
+$\theta^r$ for some $\theta<1$ by compactness. Choose $r$ so large that
+$\theta^r<(2r+1)^{-n}$, proving the assertion.
+
+Apply this to a minimizer on $X$ of $|\sum_j\ee(x_j)|$. The limiting
+minimum is the minimum on $X$. Each sufficiently late circle lies in
+$X$, so its minimum is at least this limit and at most $\mu(n)$.
+Thus it attains $\mu(n)$, as does the same real tuple.
+\end{proof}
+
+It follows also that $\mu(n)<\sqrt n$ for $n>1$, by applying the finite
+obstruction to an attaining polynomial. The inner operation in
+\eqref{eq:real} remains an infimum for arbitrary real tuples.
+
+\section{The coefficient interval and the cosine seed}\label{sec:seed}
+
+There are two reasons to start with a real coefficient interval.
+First, a continuous waveform can prescribe the modulus of its Fourier
+series very accurately. Second, if the waveform uses almost all the
+available energy, the coefficients will already be close to the two
+endpoints, which leaves little work for rounding.
+
+To see why we need an \emph{asymmetric} interval, fix an integer $q\ge1$.
+Two values $-1$ and $2q-1$ in proportions $1-1/(2q)$ and $1/(2q)$ have
+mean zero and mean square $2q-1$. An almost flat polynomial of length
+$m\sim 2qn$ at this scale would have modulus about $\sqrt{(2q-1)m}$.
+Dividing by $2q$ puts the two coefficients one unit apart, leaving
+modulus about
+\[
+  \sqrt{\frac{(2q-1)m}{4q^2}}\ \sim\
+  \sqrt{1-\frac{1}{2q}}\,\sqrt n .
+\]
+This explains the choice of alphabet and why increasing $q$ is useful.
+Shifting both coefficient values to reach zero and one is delicate.
+Section~\ref{sec:count} performs that shift while preserving the lower bound.
+
+\begin{proposition}\label{prop:frac}
+Let $0<a\le1\le b$, $ab=1$. Given $\delta>0$, for every sufficiently
+large integer $m$ there are real $u_0,\ldots,u_{m-1}$ such that
+\begin{equation}\label{eq:fractional}
+ -a-\delta\le u_k\le b+\delta,\qquad
+ 1-\delta\le \frac1{\sqrt m}\left|\sum_{k<m}u_k z^k\right|\le 1+2\delta
+ \quad (|z|=1).
+\end{equation}
+\end{proposition}
+
+We prove the proposition in Section~\ref{sec:arcs}. The idea is to
+prescribe an almost unimodular function $F$ and take
+$u_k=\sqrt m\,\widehat F(k)$. A common trigonometric expression will
+control the individual coefficients, while $|F|$ itself gives the
+pointwise bound. The following lemma supplies that expression.
+
+\begin{lemma}\label{lem:seed}
+Given $0<\epsilon<1$ there are a dimension $d$, a finite nonempty index
+set $I$, nonzero real $c_i$ and nonzero pairwise nonproportional integer
+rows $a_i\in\Z^d$ such that
+\[
+ p(x)=\sum_{i\in I}c_i\cos(2\pi a_i\cdot x)\in[-a,b]\quad(x\in\T^d),
+ \qquad 1-\epsilon\le E=\tfrac12\sum_i c_i^2\le1 .
+\]
+\end{lemma}
+
+\begin{proof}
+Start with the zero function. Given its current value $v$, adjoin an
+independent uniform circle variable $t$ and replace $v$ by
+\[
+ v+\frac{(v+a)(b-v)}{a+b}\cos(2\pi t).
+\]
+The multiplier lies between zero and the distance to the nearer endpoint.
+Thus the interval is preserved, as is the mean zero. The mean square
+$E$ is at most $ab=1$ by averaging $(v+a)(b-v)\ge0$. Its increment is
+\[
+ \frac{\E[(v+a)^2(b-v)^2]}{2(a+b)^2}
+ \ \ge\ \frac{(1-E)^2}{2(a+b)^2}.
+\]
+After finitely many steps $E\ge1-\epsilon$. Each new frequency has
+last coordinate $1$ or $-1$ and the old ones have last coordinate zero.
+The functions are real and invariant under simultaneous negation of
+all variables. Combining opposite frequencies into cosines and deleting
+zero coefficients preserves nonproportionality by induction.
+Orthogonality gives the displayed formula for $E$. In the coordinates
+$U=(v+a)/(a+b)$ the multiplier in the recursion for $U$ is $U(1-U)$,
+as in \cite[Lemma 4.1]{IV}.
+\end{proof}
+
+\subsection*{Choice of scales}
+Fix $0<\tau\le1/4$, to be taken small in terms of $\delta$ only.
+Take $\epsilon=\min(\tau/16,1/100)$ in Lemma~\ref{lem:seed}.
+Choose $g\in\Z^d$ with $r_i=|a_i\cdot g|>0$ for every $i$.
+For each $j$ choose $v_j\in\Z^d$ satisfying
+\[
+ a_j\cdot v_j=0,\qquad a_i\cdot v_j\ne0 \quad(i\ne j).
+\]
+For a single inequality on this kernel a nonzero two-column minor
+gives a vector supported on those columns. To impose the inequalities
+successively add a multiple of the corresponding vector, avoiding
+finitely many forbidden integers. The same argument gives $g$.
+
+Choose a large positive integer $K$ and distinct positive integers $b_i$
+with
+\begin{equation}\label{eq:proportions}
+ \frac{4Kr_i}{(1-2\epsilon)c_i^2}< b_i < b_i+1
+ <\frac{4Kr_i}{(1-6\epsilon)c_i^2}.
+\end{equation}
+The intervals grow linearly in $K$, so one can avoid all previous choices.
+In particular
+\[
+ S=\sum_i\frac{r_i}{b_i}\quad\text{satisfies}\quad
+ 2KS<(1-2\epsilon)E<1 .
+\]
+Here $K,b_i,r_i$ are fixed before the placement. In the next two sections
+the inequality $2KS<1$ is the available space on the circle, counting
+reflections.
+
+\section{Placement with repeated sites}\label{sec:place}
+
+The rows of the seed must all be evaluated at the same vector. We need
+many vectors whose simultaneous projections occupy separated sites.
+An individual site may be used repeatedly. This flexibility lets us
+discard the small proportion of projections whose loads are too large.
+
+\begin{lemma}\label{lem:place}
+For any positive integer $B$ there are positive integers $P,L,H$ with
+$B\mid L$ and $H>PKL$, and a list $Y_0,\ldots,Y_{H-1}\in\Z^d$,
+with the following properties. Let $\sigma_{ih}$ be the centered
+representative of $a_i\cdot Y_h$ modulo $P$. For every $\eta\in\{1,-1\}$
+and $z\in\Z$,
+\begin{equation}\label{eq:site}
+ 2|\sigma_{ih}-\eta\sigma_{jk}-Pz|<r_i+r_j
+ \ \Longrightarrow\
+ \eta=1,\quad i=j,\quad \sigma_{ih}=\sigma_{jk},\quad z=0 .
+\end{equation}
+For each row $i$ and each site, at most $1+Lb_i$ indices $h$ use that site.
+\end{lemma}
+
+\begin{proof}
+Let $P$ tend to infinity through odd primes. Avoid prime divisors of
+one nonzero entry per row and of one nonzero two-column minor per pair.
+For uniform $y\in\mathbb F_P^d$ the forms $X_i(y)=a_i\cdot y$ are
+uniform and any two are jointly uniform, by solving for one or two
+coordinates with the others fixed.
+
+\smallskip\noindent\emph{The sites.}
+Fold each residue to the absolute value of its centered representative.
+Partition $1,\ldots,(P-1)/2$ into consecutive blocks of
+$R=\lfloor\sqrt P\rfloor$ sites, shortening the last one if necessary.
+Discard zero and the first and last $M=\max_i r_i$ sites of each
+block, taking the entire block if too short. The fraction discarded is
+$O(M/R+1/P)$ for fixed data.
+
+Independently in each block choose a type $i$ with probability
+$r_i/(b_i S)$, a uniform sign, and a uniform offset modulo $r_i$.
+Accept the interior positions in that residue class with the chosen
+sign and type. Reserve their reflections as well. If $C_i(s)$ indicates
+acceptance of the \emph{signed} residue $s$ for row $i$, then on each
+interior position
+\[
+ f_i=\E C_i(s)=\frac{1}{2b_i S}.
+\]
+Within a block the spacing is at least $r_i$ and there is only one
+chosen orientation. Different blocks are separated by the two margins.
+The margins also separate opposite halves at zero and at $P/2$.
+These facts give \eqref{eq:site} for accepted residues, including the
+case of a site and its own reflection.
+
+\smallskip\noindent\emph{The loads.}
+Write $F_0=\prod_i f_i$, $u_i=\prod_{j\ne i}f_j=2b_i S F_0$ and set
+\[
+ A(y)=\prod_j C_j(X_j(y)),\qquad
+ Z_i(s)=P^{1-d}\sum_{y:X_i(y)=s}\ \prod_{j\ne i}C_j(X_j(y)).
+\]
+Averaging over the block choices gives
+\begin{equation}\label{eq:moments}
+ \E P^{-d}\sum_y A(y)=F_0+o(1),\qquad
+ \E P^{-1}\sum_s (Z_i(s)-u_i)^2=o(1).
+\end{equation}
+In fact, for any fixed list of pairwise independent uniform residues,
+all are interior and in different folded blocks with probability
+$1-o(1)$. Two such residues meet the same block with probability at
+most $2R/P$. Apply the union bound and then independence of the block
+choices for a good list. The contribution from bad lists is bounded by
+their probability. This proves the first assertion and, on omitting row
+$i$, the corresponding first moment for $Z_i$.
+
+For the second moment sample $s$ uniformly and $y,y'$ independently on
+the fiber $X_i=s$. Each vector separately is uniform after averaging over
+$s$. Thus within either vector the remaining forms are pairwise
+independent. Across the two vectors, $X_j(y)$ and $X_l(y')$, for
+$j,l\ne i$, are independent uniform even conditional on $s$, since
+each is uniform on the fiber. This includes $j=l$.
+The combined list therefore satisfies the same collision estimate.
+The averaged second moment is $u_i^2+o(1)$, proving \eqref{eq:moments}.
+
+\smallskip\noindent\emph{Deletion and repetition.}
+Choose $0<\alpha<1$ so that
+$(1-\alpha)/((1+\alpha)2S)>K$. Keep only vectors with $A(y)=1$ and
+$Z_i(X_i(y))\le(1+\alpha)u_i$ for every $i$. The additional fraction
+of the whole space deleted by the load conditions is at most
+\[
+ \sum_i\frac{P^{-1}\sum_s(Z_i(s)-u_i)^2}{\alpha^2u_i^2}
+\]
+because each fiber has $P^{d-1}$ elements. By \eqref{eq:moments} its
+expectation tends to zero. Fix a sufficiently large $P$ and a realization
+with at least $(1-\alpha)F_0P^d$ survivors. Each site of type $i$
+now carries at most $(1+\alpha)u_iP^{d-1}$ survivors.
+
+For a large multiple $L$ of $B$ repeat each survivor
+\[
+ \left\lfloor\frac{L}{(1+\alpha)2SF_0P^{d-1}}\right\rfloor
+\]
+times, lifting to integer representatives. The load is at most $Lb_i$,
+and the resulting list has length $H$ with
+\[
+ \frac H{PL}\ge\frac{1-\alpha}{(1+\alpha)2S}
+              -\frac{(1-\alpha)F_0P^{d-1}}{L}>K
+\]
+for large $L$. This proves both properties.
+\end{proof}
+
+\section{A common quadratic phase}\label{sec:spread}
+
+We turn repeated sites into disjoint families of arcs. Each family
+has a period chosen so that a finite Fourier transform both distributes
+the energy correctly and recovers the original cosine sum.
+
+Choose $B$ divisible by $2$, all $r_i$, every nonzero $a_i\cdot v_j$
+and all nonzero $b_i-b_j$. Use Lemma~\ref{lem:place} and put
+\[
+ p_i=1+Lb_i,\qquad Q=\prod_i p_i,\qquad N_i=Q/p_i,\qquad D=KL .
+\]
+The $p_i$ are odd and pairwise coprime. A common prime factor of two
+would divide $L(b_i-b_j)$, hence $L$, which is impossible. Each $p_i$
+is also coprime to every divisor of $B$.
+
+Write $a_i\cdot Y_h=\sigma_{ih}+Pt_{ih}$. At each site in each row
+give its occurrences distinct labels $d_{ih}\in\{0,\ldots,p_i-1\}$.
+For every $h$ take an integer vector $V_h$ satisfying
+\[
+ a_i\cdot V_h\equiv d_{ih}-t_{ih}\pmod{p_i}\quad(i\in I).
+\]
+A scalar multiple of $g$ works by the Chinese remainder theorem since
+$a_i\cdot g$ is invertible modulo $p_i$. Set
+\[
+ Z_h=Y_h+PV_h,\quad T_{ih}=\frac{a_i\cdot Z_h}{PQ},\qquad
+ s_i=\frac{(a_i\cdot g)D}{Q},\quad w_i=|s_i|.
+\]
+
+\begin{lemma}\label{lem:spacing}
+The closed arcs of length $w_i/H$ about the centers
+$-(T_{ih}+\ell/N_i)$ in $\T$, for $0\le h<H$ and $0\le\ell<N_i$,
+together with all their reflections, are pairwise disjoint.
+\end{lemma}
+\begin{proof}
+Before negation and in units of $1/(PQ)$ the centers are
+$C_{ih\ell}=a_i\cdot Z_h+Pp_i\ell$.
+If $2|C_{ih\ell}-\eta C_{jku}-PQz|<r_i+r_j$, reduce to the signed
+representatives in \eqref{eq:site}. We obtain $\eta=1$, $i=j$, equal
+sites and exact equality $C_{ih\ell}-C_{iku}-PQz=0$.
+Divide by $P$ after canceling the equal site representatives and reduce
+modulo $p_i$. This gives $d_{ih}=d_{ik}$, hence $h=k$.
+Then $N_i\mid\ell-u$, so $\ell=u$. The half lengths for distinct
+signed arcs sum to
+\[
+ \frac{w_i+w_j}{2H}=\frac{(r_i+r_j)KL}{2QH}
+ <\frac{r_i+r_j}{2PQ},
+\]
+which is less than or equal to their center separation.
+\end{proof}
+
+\begin{lemma}\label{lem:spread}
+There are complex numbers $A_{i\ell}$ such that
+\begin{equation}\label{eq:mass}
+ 1-\tau\le 2\sum_i N_i w_i<1,\qquad
+ \sqrt{w_i}\le |A_{i\ell}|\le(1+\tau)\sqrt{w_i}
+\end{equation}
+and, for every integer $k$, every $0\le h<H$ and every real $y$,
+\begin{equation}\label{eq:row}
+ \mathcal S(k,h,y):=\sum_i 2\Real\sum_{\ell=0}^{N_i-1} A_{i\ell}
+  \ee\big(k(T_{ih}+\ell/N_i)+s_i y\big)\in[-a,b].
+\end{equation}
+\end{lemma}
+\begin{proof}
+Set $U=\sum_jN_jv_j$. Since $a_i\cdot v_i=0$ we have
+\[
+ a_i\cdot U=p_i R_i,\qquad
+ R_i=\sum_{j\ne i}(a_i\cdot v_j)\prod_{s\ne i,j}p_s,\qquad
+ \gcd(2R_i,N_i)=1 .
+\]
+Indeed, modulo $p_j$ for $j\ne i$ only the $j$th term survives and
+it is invertible. This also covers $N_i=1$ by the empty product rule.
+Define
+\[
+ d_{i\ell}=\frac1{N_i}\sum_{x\bmod N_i}
+    \ee\big((R_i x^2-\ell x)/N_i\big),\qquad A_{i\ell}=\tfrac12 c_i d_{i\ell}.
+\]
+Finite Fourier inversion and orthogonality give
+\[
+ \sum_\ell d_{i\ell}\ee(k\ell/N_i)=\ee(R_i k^2/N_i),
+ \qquad |d_{i\ell}|^2=1/N_i .
+\]
+For the latter identity expand the square of the unnormalized sum and
+put $x=x'+u$. The inner sum in $x'$ vanishes unless $N_i\mid 2R_i u$.
+Only $u=0$ survives, contributing $N_i$.
+
+By \eqref{eq:proportions}, $N_iw_i=Kr_i/(b_i+1/L)$ satisfies
+\[
+ (1-6\epsilon)c_i^2\le4N_iw_i\le(1-2\epsilon)c_i^2.
+\]
+Thus $2\sum_iN_iw_i$ lies between $(1-6\epsilon)E\ge1-7\epsilon$
+and $(1-2\epsilon)E<1$. Also
+$1\le |A_{i\ell}|/\sqrt{w_i}\le(1-6\epsilon)^{-1/2}\le1+16\epsilon$,
+where the last estimate follows by squaring for $\epsilon\le1/100$.
+This proves \eqref{eq:mass}. Finally inversion gives the exact identity
+\begin{equation}\label{eq:seed-eval}
+ \mathcal S(k,h,y)
+   =p\left(\frac{kZ_h}{PQ}+\frac{k^2 U}{Q}+\frac{Dg y}{Q}\right).
+\end{equation}
+Every row sees the same argument of $p$, including rows of negative
+slope. Lemma~\ref{lem:seed} now gives \eqref{eq:row}.
+\end{proof}
+
+\section{Waves on the circle}\label{sec:arcs}
+
+We use turns throughout this section, with the convention
+$\widehat F(k)=\int_{\T}F(t)\ee(-kt)\dd t$. All placement data are now
+fixed. We shall construct a continuous $F=F_m$ with
+\begin{align}
+ F(-t)&=\overline{F(t)},\qquad 1\le |F(t)|\le 1+\tau,\label{eq:mod}\\
+ |\widehat F(k)|&\le C(m+|k|)^{-2}\qquad (k<0\text{ or }k\ge m).
+ \label{eq:tail}
+\end{align}
+For every $0\le k<m$ we shall find $h,y$ and $0\le r\le1$ with
+\begin{equation}\label{eq:approx}
+ \left|\sqrt m\,\widehat F(k)-r\mathcal S(k,h,y)\right|
+ \le4\tau+256\sqrt\tau .
+\end{equation}
+The sign of the multiplier $r$ matters because the range in
+\eqref{eq:row} can be highly asymmetric. We first give the local
+oscillatory estimate, then fit the waves together and control the
+exterior frequencies.
+
+\subsection{Uniform stationary phase at both ends}
+The integration variable below will be the leading phase derivative of
+the physical wave. In this coordinate the same profile controls the
+Jacobian and the curvature.
+
+\begin{lemma}\label{lem:stationary}
+Fix $0\ne v\in\R$ and $\xi>0$. There is $\eta>0$ with the
+following property. Let $p_0$ be a fixed continuous function on $[a_0,b_0]$
+with $0<p_0\le1$ and both endpoint values at most $\eta$.
+If $f'(t)=m v(t-x)p_0(t)$, then for all sufficiently large $m$,
+uniformly in $x\in\R$ and such real phases $f$,
+\begin{equation}\label{eq:stationary}
+ \left|\sqrt m\int_{a_0}^{b_0}p_0(t)\ee(f(t))\dd t-
+ \ind_{[a_0,b_0]}(x)\ee(f(x))\sqrt{p_0(x)}\,Z_v\right|\le\xi,
+ \qquad Z_v=\frac{\ee(\operatorname{sgn}(v)/8)}{\sqrt{|v|}} .
+\end{equation}
+The indicated term is zero when $x$ is outside the interval.
+\end{lemma}
+
+\begin{proof}
+If $G'=w(t-x)p_0(t)G$ and $|G|\le1$, then on any interval $I$ at
+distance at least $d>0$ from $x$,
+\begin{equation}\label{eq:outer}
+ |w|\left|\int_I p_0G\right|\le4/d .
+\end{equation}
+Differentiate $G/(t-x)$. The two endpoints cost at most $2/d$ and the
+integral of $(t-x)^{-2}$ costs at most $2/d$. In \eqref{eq:stationary}
+take $w=2\pi\ii m v$. The part on each side farther than $R/\sqrt m$
+from $x$ therefore costs at most $2/(\pi|v|R)$ after scaling.
+
+For completeness the normalization follows by Gaussian damping.
+For $\Real z>0$, analytic continuation of the real Gaussian integral
+gives $\int_{\R}\exp(-zt^2)\dd t=(\pi/z)^{1/2}$ with the branch positive
+for real $z>0$. Applying \eqref{eq:outer} on both tails with $w=-2z$,
+$x=0$ and $p_0=1$, then passing to the improper integral, gives
+\[
+ |z|\left|\int_{-R}^{R}\exp(-zt^2)\dd t-(\pi/z)^{1/2}\right|\le4/R .
+\]
+Let $z$ approach $-\pi\ii v$ from the right half-plane. The integral on
+the finite interval and the chosen square root are continuous there.
+Thus the error for $\int_{-R}^{R}\ee(vt^2/2)\dd t$ relative to $Z_v$
+is at most $4/(\pi|v|R)$.
+
+Suppose the window of radius $R/\sqrt m$ about $x$ lies inside the
+interval. Put $P_0=p_0(x)$. For fixed $R,\eta$ we have
+$|p_0(t)-P_0|\le\eta$ throughout the window for large $m$, uniformly
+in $x$. Replacing $f(t)$ by $f(x)+mvP_0(t-x)^2/2$ costs at most
+$|v|R^2\eta$ in phase by integrating the derivative difference.
+Since $\ee$ is $2\pi$-Lipschitz, freezing both factors costs at most
+$2R(1+2\pi|v|R^2)\eta$ in the scaled integral.
+The substitution $u=\sqrt{mP_0}(t-x)$ gives the quadratic integral of
+radius $R\sqrt{P_0}$ times $\sqrt{P_0}\ee(f(x))$. The prefactor cancels
+the reciprocal square root in the error. Including both tails gives
+\[
+ 2R(1+2\pi|v|R^2)\eta+8/(\pi|v|R).
+\]
+
+Otherwise the intersection of the window with the interval, if nonempty,
+lies within $2R/\sqrt m$ of an endpoint. There $p_0\le2\eta$ for large
+$m$, by uniform continuity. The scaled integral over the intersection
+costs at most $4R\eta$, and any main term has modulus at most
+$\sqrt{2\eta}|Z_v|$. Including the tails gives
+$4R\eta+4/(\pi|v|R)+\sqrt{2\eta}|Z_v|$.
+Choose $R$ large and then $\eta$ small so both bounds are below $\xi$.
+Only the threshold for $m$ depends on the fixed profile.
+\end{proof}
+
+\subsection{A boundary term that cancels}
+On one physical segment write $t=T(x)$ with $x$ varying in a compact
+subinterval $[a_0,b_0]\subset(0,1)$, in either direction. Let $w=T'$
+be continuously differentiable and nowhere zero. Suppose
+\[
+ F(T(x))=A_m(x)\ee(m\psi(x)),\qquad \psi'(x)=xw(x),
+\]
+where $A_m$ and its first two derivatives are uniformly bounded for
+this fixed segment. Thus the leading derivative in physical coordinates
+is $x$. For $k<0$ or $k\ge m$ set
+\[
+ D_k=m+|k|,\quad V(x)=2\pi\ii(mx-k)/D_k,\quad
+ G(x)=\ee(m\psi(x)-kT(x)).
+\]
+Then $G'=D_kVwG$ and $|V|\ge2\pi\min(a_0,(1-b_0)/2)$.
+Indeed $mx+|k|\ge a_0D_k$ for $k<0$, and $k-mx\ge k(1-b_0)$,
+$D_k\le2k$ for $k\ge m$.
+For the integral $I$ of $F(t)\ee(-kt)$ in increasing physical order,
+substitution and integration by parts give, with the corresponding
+oriented limits,
+\[
+ D_k I=\left[\frac{A_mG}{V}\right]_{\rm start}^{\rm end}
+       -\int (A_m/V)'G\dd x .
+\]
+Multiply the last integral by $D_k$ and integrate
+$[(A_m/V)'/(Vw)]G'$ once more. Both the bracket and its derivative
+are bounded independently of $m,k$. This proves
+\begin{equation}\label{eq:ibp}
+ I=\left[\frac{F(t)\ee(-kt)}{2\pi\ii(mx-k)}\right]_{\rm start}^{\rm end}
+   +O(D_k^{-2}).
+\end{equation}
+The displayed term depends only on the physical point, the value and
+the leading derivative. It cancels at every join sharing these data.
+We will have finitely many fixed segments, so the implied constants may
+depend on the placement.
+
+\subsection{The main arcs}
+Use the disjoint slope intervals
+\[
+ J_h=[x_h-d_0,x_h+d_0],\qquad x_h=\frac{2h+1}{2H},\quad
+ d_0=\frac{1-\tau/2}{2H}.
+\]
+All lie strictly inside $(0,1)$. Choose $0<\rho\le1$ small as specified
+below and an integer $J>2/\tau$. On $J_h$ set
+\[
+ p_h(x)=1-(1-\rho)\left(\frac{x-x_h}{d_0}\right)^{2J},\qquad
+ B_h(x)=\int_{x_h}^{x}p_h(u)\dd u,\quad
+ \Phi_h(x)=\int_{x_h}^{x}B_h(u)\dd u .
+\]
+Then $\rho\le p_h\le1$, with value $\rho$ at both ends, and $B_h$ takes
+endpoint values $\pm D_0$ where
+\[
+ D_0=d_0\left(1-\frac{1-\rho}{2J+1}\right),\qquad 1-\tau\le2HD_0<1 .
+\]
+Fix a triple $(i,h,\ell)$. Write $c_0$ for the representative of
+$-(T_{ih}+\ell/N_i)$ in $[-1/2,1/2)$ and put $v=-s_i$, $A=A_{i\ell}$.
+On $J_h$ prescribe
+\begin{equation}\label{eq:arc}
+ \begin{aligned}
+ T(x)&=c_0+v B_h(x), &\psi(x)&=v\big(xB_h(x)-\Phi_h(x)\big),\\
+ F(T(x))&=\frac{A}{|v|Z_v}\ee(m\psi(x)), &\psi'(x)&=xT'(x).
+ \end{aligned}
+\end{equation}
+The modulus is $|A|/\sqrt{w_i}\in[1,1+\tau]$ by \eqref{eq:mass}.
+The radius $w_iD_0$ is strictly less than the reserved radius $w_i/(2H)$.
+Lemma~\ref{lem:spacing} separates the images and their reflections, so
+none crosses zero or the seam $1/2$. Whenever an image lies in the negative
+half, move it to the positive half by conjugate reflection. This conjugates
+its Fourier integral, preserving the real part and the leading derivative
+at corresponding points.
+
+Before that reflection, substitution in increasing physical order gives
+the Fourier integral
+\[
+ \frac{A}{Z_v}\int_{J_h}p_h(x)\ee(f(x))\dd x,\quad
+ f(x)=m\psi(x)-kT(x),\quad f'(x)=mv(x-k/m)p_h(x).
+\]
+Here the Jacobian in absolute value is $|v|p_h$, for either sign of $v$.
+At $x=k/m$ the phase is $-kc_0-mv\Phi_h(x)$. Since $k$ is integral,
+Lemma~\ref{lem:stationary} gives the scaled leading term
+\begin{equation}\label{eq:leading}
+ \ind_{J_h}(k/m) A\sqrt{p_h(k/m)}
+ \,\ee\big(k(T_{ih}+\ell/N_i)+m s_i\Phi_h(k/m)\big).
+\end{equation}
+In particular the phase of $Z_v$ cancels. At most one $h$ is active.
+After doubling real parts, the sum of \eqref{eq:leading} over all images
+is exactly $r\mathcal S(k,h,y)$ with $r=\sqrt{p_h(k/m)}$ and
+$y=m\Phi_h(k/m)$ for the active $h$. If none is active take $r=0$.
+
+There are $M_0=H\sum_i N_i$ images before reflection. For each apply
+Lemma~\ref{lem:stationary} with
+$\xi=\tau/((M_0+1)(1+|A/Z_v|))$. Choose $\rho$ below all the resulting
+positive tolerances, then fix the profiles and take $m$ above all their
+thresholds. After doubling real parts the total scaled error is at most
+$2\tau$. On $[0,1/2]$ these images occupy length
+$2HD_0\sum_iN_iw_i\ge(1-\tau)^2/2$, leaving gaps of total length at most
+$\tau$.
+
+\subsection{Filling the gaps}
+The number of gaps may be very large compared with $\tau^{-1}$.
+We must therefore bound their total error independently of this number.
+We separate their possible large contributions in the variable $k/m$.
+
+Consider first a segment of length $L$ whose leading derivative varies
+linearly between distinct values $u,v\in(0,1)$. In the slope coordinate
+its Jacobian has constant absolute value $s=L/|v-u|$. Take
+$\psi'=xT'$ and prescribe any two endpoint values of modulus in
+$[1,1+\tau]$. After removing $\ee(m\psi)$ at the two ends, interpolate
+the two moduli linearly and independently interpolate arguments chosen
+in $[-\pi,\pi]$. This defines $A_m$ as in \eqref{eq:ibp}, with two
+uniformly bounded derivatives on the fixed segment. In fact
+$|A_m|\le2$ and $\int |A_m'|\le\tau+2\pi(1+\tau)\le14$.
+
+On any subinterval the bare phase integral, including the Jacobian and
+scaled by $\sqrt m$, costs at most $4\sqrt s$. Indeed, apply
+\eqref{eq:outer} with $p_0=1$, $|w|=2\pi m s$ outside the window of
+radius $1/\sqrt{ms}$ about $k/m$. The center costs at most $2\sqrt s$
+and the two tails at most $4\sqrt s/\pi$.
+If $k/m$ is at distance at least $d_1>0$ from the slope interval,
+\eqref{eq:outer} alone gives a bound $2/(d_1\sqrt m)$.
+Integrating the primitive against $A_m$ costs a factor of at most
+$2+14$. The resulting bounds are $64\sqrt s$ and
+$32/(d_1\sqrt m)$, respectively.
+
+Set the endpoint values at $0,1/2$ equal to one, and their leading
+derivatives to $1/8$. To each gap of length $\ell_0$ assign an open
+interval $(p_*,q_*)\subset(1/4,3/4)$ of length $\ell_0/(3\tau)$,
+with all assigned intervals disjoint. They fit since the total required
+length is at most $1/3$. Choose $x<y$ inside the assigned interval with
+$y-x=\ell_0/(4\tau)$, avoiding equality of $x$ with the prescribed
+left derivative and of $y$ with the prescribed right derivative. The
+positive slack allows both exclusions.
+
+Fill the gap by three successive segments. The first takes the left
+derivative to $x$, the middle takes $x$ to $y$, and the last takes $y$
+to the right derivative. Give both new junctions the value one.
+Choose the outside lengths strictly positive and short enough that
+each costs at most $\ell_0/4$ in the scaled integral.
+The middle segment has $s\le4\tau$ and costs at most $128\sqrt\tau$.
+For $k/m\notin(p_*,q_*)$ it costs at most $\ell_0/2$ for all large
+$m$, since $[x,y]$ is a fixed positive distance from the complement.
+The total cost in this gap is at most
+\[
+ \ell_0+128\sqrt\tau\,\ind_{(p_*,q_*)}(k/m).
+\]
+Only one indicator can contribute. All the gaps together cost at most
+$\tau+128\sqrt\tau$ on the positive half-circle.
+
+\begin{proof}[Completion of the proof of Proposition~\ref{prop:frac}]
+Extend by conjugate reflection. The values and leading derivatives
+agree at all junctions, at zero and at the seam. This gives
+\eqref{eq:mod}, and summing \eqref{eq:ibp} gives \eqref{eq:tail},
+since $k$ is integral. Doubling real parts and adding the main-arc error
+gives \eqref{eq:approx}. All Fourier coefficients are real by symmetry.
+For each large $m$ the Fourier series is absolutely convergent and
+recovers $F$ everywhere, by uniqueness for continuous functions.
+The sum of the exterior absolute values in \eqref{eq:tail} is $O(1/m)$.
+Thus with $u_k=\sqrt m\,\widehat F(k)$, $0\le k<m$, we have
+\[
+ \sup_{t\in\T}\left|m^{-1/2}\sum_{k<m}u_k\ee(kt)-F(t)\right|=O(1/m).
+\]
+Choose $\tau$ so small that $\tau\le\delta$ and
+$4\tau+256\sqrt\tau\le\delta$. Since $0\in[-a,b]$ and $0\le r\le1$,
+\eqref{eq:row} and \eqref{eq:approx} give the required coefficient
+bounds. The uniform error above gives the modulus bounds for large $m$.
+\end{proof}
+
+\section{Rounding to two coefficient values}\label{sec:round}
+
+Fix an integer $q\ge1$ and put $B=2q-1$, $b=\sqrt B$, $a=1/b$.
+We now need the endpoints of $[-1,B]$ themselves. Rounding independently
+at this stage could lose a growing factor when controlling many circle
+points. We first give a matrix estimate with a logarithm depending only
+on the ratio of the two dimensions.
+
+\begin{lemma}\label{lem:discrepancy}
+Let $1\le s\le R$ and let $M$ be an $R$ by $s$ real matrix with entries
+of modulus at most one. For every $x\in[0,1]^s$ there is $y\in\{0,1\}^s$
+such that
+\[
+ \max_j |(M(y-x))_j|\le C\sqrt{s\log(4R/s)}
+\]
+for an absolute constant $C$.
+\end{lemma}
+
+\begin{proof}
+We include the entropy argument for partial coloring.
+For independent uniform signs $\varepsilon_i$ and a row sum
+$X=\sum M_{ji}\varepsilon_i$, the bound $\cosh t\le e^{t^2/2}$
+gives $\E e^{tX}\le e^{st^2/2}$ and hence
+$\Pr(|X|\ge u)\le2e^{-u^2/(2s)}$ by taking $t=u/s$ for each tail.
+Round $X/\Delta$ to the nearest integer, using a fixed tie rule, where
+$\Delta=K\sqrt{s\log(4R/s)}$. For each nonzero integer $l$ the probability
+$p_l$ of that value satisfies
+\[
+ p_l\le2\exp\big(-(|l|-1/2)^2\Delta^2/(2s)\big).
+\]
+The entropy of the rounded variable in bits is at most $C_1\exp(-\Delta^2/(16s))$ for $K\ge 4$.
+Indeed $-p_0\log_2 p_0\le(1-p_0)/\log 2$ and
+$-p_l\log_2p_l\le C_2\sqrt{p_l}$ otherwise. The sum of the resulting
+Gaussian bounds is at most a constant times its first term by a
+geometric series. Here zero probabilities contribute zero.
+
+For $K$ large this makes the joint entropy at most $s/10$ by
+subadditivity. To recall the two facts being used, for a joint law $p$
+and the product $q_0$ of its marginals, summing
+$\log(q_0/p)\le q_0/p-1$ against $p$ gives subadditivity.
+Also entropy is at least the negative binary logarithm of the largest
+atom. Hence some common list of rounded values occurs on at least
+$2^{9s/10}$ sign vectors. A Hamming ball of radius $\lfloor s/4\rfloor$
+contains at most $3^{s/4}(4/3)^s<2^{9s/10}$ vectors, by weighting the
+binomial sum by $(1/3)^j$. Two vectors in the list therefore differ in
+more than $s/4$ places. Their half difference assigns signs to those
+places, zero elsewhere, with row errors at most $\Delta/2$.
+
+Repeat on unassigned places. At step $j$ at most $s(3/4)^j$ remain.
+The function $u\log(4R/u)$ is increasing on $(0,R]$, so the sum of the
+bounds is at most a constant times
+\[\sqrt{s\log(4R/s)}\sum_{j\ge0}(3/4)^{j/2}\sqrt{1+j}.\]
+This gives a full sign assignment on any subset of columns with the
+stated order of error.
+
+For dyadic $x$ with denominator $2^h$, round odd numerators up or down
+by one using these signs, then halve all numerators and the denominator.
+Each step stays in $[0,1]$ and costs the sign bound times the reciprocal
+current denominator. These factors sum to less than one.
+For arbitrary $x$ approximate by dyadics and pass to a subsequence with
+the same output vector, possible since the outputs form a finite set.
+\end{proof}
+
+\begin{proposition}\label{prop:bias}
+If $0<c<1$ and $c^2<1-1/(2q)$, there is a constant $D_q$ such that
+for every sufficiently large integer $N$ there exists
+$P(z)=\sum_{j=0}^{2N}g_jz^j$ with $g_j\in\{-1,2q-1\}$ satisfying
+\begin{equation}\label{eq:bias}
+ 2c\sqrt{qN}\le |P(z)|\le D_q\sqrt N\qquad (|z|=1).
+\end{equation}
+The constant may also depend on $c$.
+\end{proposition}
+
+\begin{proof}
+For any small $\epsilon>0$, apply Proposition~\ref{prop:frac} and multiply
+the $u_i$ by $b/(1+b\delta)$. Since $b\ge1$ the new coefficients $f_i$
+belong to $[-1,B]$. For sufficiently small $\delta$ and all large $m$,
+\[
+ (b-\epsilon)\sqrt m\le|P_f(z)|\le(b+1)\sqrt m,\qquad
+ P_f(z)=\sum_{i<m}f_i z^i,\quad |z|=1 .
+\]
+By Parseval and evaluation at one,
+\begin{equation}\label{eq:defect}
+ \sum_{i<m}(1+f_i)(B-f_i)
+ \le [B-(b-\epsilon)^2]m+(B-1)(b+1)\sqrt m .
+\end{equation}
+Thus almost all coefficients must be close to one endpoint or the other.
+
+Put $p_i=\min(f_i+1,B-f_i)/(2q)$. Let $d_i=1$ when $-1$ is nearer
+and $d_i=-1$ otherwise, resolving ties arbitrarily. Then $0\le p_i\le1/2$,
+$p_i\le(1+f_i)(B-f_i)$ since the larger distance is at least $q$, and
+the two possible values of $f_i+2q d_i(y_i-p_i)$ for a bit $y_i$ are
+exactly the endpoints. Use the count row and the real and imaginary
+parts of $d_i w^i$ on all $256m$th roots $w$ as the $R=512m+1$ tests.
+
+Fix $0<r\le1/4$. Choose $\epsilon$ small and then $m$ large enough
+that $\sum p_i\le r^2m$ by \eqref{eq:defect}.
+First round $x_i=\min(1,p_i/r)$ to bits $v_i$ by
+Lemma~\ref{lem:discrepancy}. The count row gives
+$\sum v_i\le rm+O(\sqrt m)\le2rm$.
+The numbers $u_i'=p_i+r(v_i-x_i)$ lie in $[0,1]$. For $p_i<r$ they are
+$r v_i$, and for $p_i\ge r$ they are $p_i$ or $p_i-r$.
+Thus at most $3rm$ of them are nonzero. This change costs $O(r\sqrt m)$
+in each row. Now round only these nonzero entries to bits $y_i$,
+retaining zeros elsewhere. By the same lemma and monotonicity of
+$s\log(4R/s)$ this costs $O(\sqrt{rm\log(4/r)})$ per row, with zero
+cost if the support is empty.
+
+To extend control from the mesh, a polynomial $Q$ of degree at most $l\ge1$
+with circle maximum $S$ satisfies $|Q'(z)|\le e l S$ for $|z|\le1$.
+Indeed the maximum principle applied to $Q$ and its reversal gives
+$|Q(w)|\le S\max(1,|w|^l)$. Apply Cauchy's estimate at radius $1/l$.
+For $l=m$ every circle point is within $\pi/(256m)$ of a mesh point,
+so the circle maximum is at most twice the mesh maximum.
+Consequently the uniform cost of changing $f_i$ to
+$g_i=f_i+2q d_i(y_i-p_i)$ is
+\[
+ O_q\big((r+\sqrt{r\log(4/r)})\sqrt m\big).
+\]
+This can be made smaller than any prescribed positive multiple of
+$\sqrt m$ by choosing $r$ first. With $m=2N+1$ we have
+$\sqrt2\,b>2c\sqrt q$, leaving room for both errors. This proves
+\eqref{eq:bias}.
+\end{proof}
+
+\section{Exact length at linear degree}\label{sec:count}
+
+This section proves Theorem~\ref{th:main}. Write $x$ for the target
+constant, choose $x<c<1$ and fix an integer $q$ such that
+$c^2<1-1/(2q)$. Use Proposition~\ref{prop:bias} with these parameters.
+All angles in this section are in radians. A direct shift from
+$\{-1,2q-1\}$ to $\{0,1\}$ would add a Dirichlet kernel whose interaction
+with $P$ could destroy the lower bound. We taper this kernel and protect
+its transition region by an imaginary correction.
+
+\subsection{The scales}
+Given $n$, put $k=\lfloor(qn)^{1/48}\rfloor$. Choose a large integer $K$
+independent of $n$, to be fixed in terms of $x,c,q$. Use
+\begin{equation}\label{eq:scales}
+ \begin{aligned}
+ W&=k^{42}, & M&=K^2 k^{48}, & h&=K^2 k^{16},\\
+ d&=(K k^{48})^{-1}, & r&=(K^2 k^4)^{-1}, &
+ T&=2\pi h/M=2\pi/k^{32},\\
+ N&=qn-W-2k^{44}.&&&&
+ \end{aligned}
+\end{equation}
+Thus $qn\sim k^{48}$, $N\sim qn$, $N+2W<M$ eventually for $K\ge2$,
+$rM=k^{44}$ and $Md=K$. We use $O_{q,c}$ for bounds independent of $K$,
+and take $n$ sufficiently large after fixing $K$.
+
+Take $P$ of length $2N+1$ from \eqref{eq:bias} and set
+\[
+ G(t)=(1/2-4r)e^{-\ii Nt}P(e^{\ii t}),\qquad A=C_{q,c}k^{24},
+\]
+where the constant is large enough that $\norm{P}\le A$.
+Then $\norm{G}\le A/2$. By the derivative estimate from the preceding
+section, $\norm{G'}=O(AN)$ and the variation over distance $d$ is
+$O_{q,c}(k^{24}/K)$. The positive core bound is
+\begin{equation}\label{eq:core}
+ |G(t)|/q\ \ge\ (1-8r)c\sqrt{N/q}=(c-o(1))\sqrt n .
+\end{equation}
+
+\subsection{The coefficients and their total}
+For integers $j\ge0$ write
+\[
+ D_j(t)=\sum_{|v|\le j}e^{\ii vt},\qquad
+ K_M(t)=\frac1M\left|\sum_{j=0}^{M-1}e^{\ii jt}\right|^2
+       =\sum_v w_v e^{\ii vt},\qquad
+ w_v=(1-|v|/M)_+.
+\]
+Use the even real background
+\[
+ H(t)=\frac{D_{N+W}(t)D_W(t)}{2(2W+1)},\qquad
+ \lambda=\frac{qn-N-W-1/2-G(0)}{M},\qquad B_0=H+\lambda K_M.
+\]
+Convolution gives coefficients $1/2$ on $[-N,N]$ for $H$,
+in $[0,1/2]$ everywhere, and zero beyond $[-N-2W,N+2W]$.
+In particular $H(0)=N+W+1/2$. Since $G(0)$ is real and at most
+$A/2$ in modulus, $r\le\lambda\le3r$ eventually.
+
+Let $\theta_j=2\pi j/M$ and set
+\[
+ R_0(t)=\frac1M\sum_{j=0}^{h-1}K_M(t-\theta_j),\qquad
+ Y(t)=R_0(t)-R_0(-t).
+\]
+Choose $U=3A$ if $\Imag G(T)\ge0$ and $U=-3A$ otherwise. Define the
+Laurent polynomial
+\begin{equation}\label{eq:mass-correct}
+ F(t)=\frac{B_0(t)+G(t)+\ii UY(t)}q=\sum_{v=-M}^{M}p_v e^{\ii vt}.
+\end{equation}
+Since $Y(0)=0$ we have $\sum p_v=F(0)=n$ exactly.
+The coefficient of $\ii UY$ at $v$ is
+$-2U w_v\,\Imag(\sum_{j<h}e^{-\ii v\theta_j})/M$.
+This is real and bounded in modulus by $6Ah w_v/M\le r w_v/2$
+eventually, since $Ah/M=O_{q,c}(k^{-8})$ and $K$ is fixed.
+Thus $\lambda K_M+\ii UY$ has coefficients in $[0,4r]$.
+
+Inside $[-N,N]$ the coefficients of $H+G$ are exactly $4r$ or
+$q-4r(2q-1)$. Adding the correction and dividing by $q$ gives numbers
+in $[0,1]$ within $8r$ of an endpoint. Outside the core $G$ vanishes
+coefficientwise, and $(1/2+4r)/q\le1$ eventually. Beyond the taper
+$p_v\le4r/q$. Hence
+\begin{equation}\label{eq:var}
+ 0\le p_v\le1,\qquad
+ V:=\sum_v p_v(1-p_v)\le(2M+1)8r+4W=O(k^{44}).
+\end{equation}
+
+\subsection{The four angular regions}
+On $0\le t\le d$ we have $B_0(t)\ge N/4$ for large $K$ and then
+large $n$. Indeed $(N+2W)d\le 2/K$ eventually, so each cosine in
+$H$ is at least $1/2$, and $\lambda K_M\ge0$.
+On $T-d\le t\le\pi$ the geometric sum bound
+$|\sum_{j=0}^{l-1} e^{\ii jt}|\le\pi/t$ gives
+\[
+ |B_0(t)|\le \frac{\pi^2}{2(2W+1)t^2}
+                   +\frac{\lambda\pi^2}{Mt^2}=O(k^{22}).
+\]
+
+The $M$ nonnegative translates $K_M(t-\theta_j)/M$, $0\le j<M$,
+sum to one by finite orthogonality. Those a circular distance at least
+$d$ from $t$ have total at most $O(1/K)$.
+Indeed at distance $s>0$ the mass is at most $\pi^2/(M^2s^2)$ and
+each annulus $jd\le s<(j+1)d$ contains at most $2+Md/\pi$ grid points.
+Sum over $j\ge1$ and use $Md=K$. On the interval $[d,T-d]$ all grid
+points of distance less than $d$ belong to the initial block
+$0\le j<h$ and none to its reflection. On $[T+d,\pi]$ neither block
+has such a point. On $[T-d,T+d]$ the reflected block is still distant.
+Thus uniformly on the respective intervals,
+\[
+ Y(t)=1+O(1/K),\qquad |Y(t)|=O(1/K),\qquad Y(t)\ge -C/K.
+\]
+
+We compare $|qF|$ with $|G|$. On $[0,d]$ the real part is at least
+$N/4-A/2\ge |G|$. On $[d,T-d]$ the absolute imaginary part is at
+least $3A(1-O(1/K))-A/2\ge |G|$ for large $K$.
+On $[T+d,\pi]$ the triangle inequality loses at most
+$O(k^{22})+O(A/K)$.
+
+For the remaining transition interval $|t-T|\le d$, put
+$\sigma=\operatorname{sgn}U$. Both $\sigma\Imag G(t)$ and
+$\sigma UY(t)$ are bounded below by $-O_{q,c}(k^{24}/K)$,
+the first by the derivative estimate and the sign choice at $T$,
+the second by the kernel tail. If $a,b\ge-L$ then
+$|a+b|\ge |a|-L$ for $a\ge0$ and also for $a<0$, when $|a|\le L$.
+Thus the absolute imaginary coordinate loses at most $O_{q,c}(k^{24}/K)$.
+The real coordinate loses at most $|B_0|$ in absolute value.
+Taking Euclidean norms and using the real coefficients for reflection,
+we conclude from \eqref{eq:core} that
+\begin{equation}\label{eq:beforebits}
+ \min_t |F(t)|\ \ge\
+ \big(c-O_{q,c}(1/K)-o_{K,q,c}(1)\big)\sqrt n .
+\end{equation}
+The first error is a fixed loss. We choose $K$ large enough to make
+it less than $(c-x)/3$ before increasing $n$.
+
+\subsection{Rounding with the exact count}
+Shift the indices by $M$, multiplying $F(t)$ by $e^{\ii Mt}$.
+Independently round each $p_v$ to a bit of that mean. In each real
+or imaginary coordinate at a given point the error is a sum of independent
+centered variables bounded by one, of total variance at most $V$.
+For $s=k^{-23}$ and fixed $\alpha>0$ either one-sided tail at
+$\alpha k^{24}$ has probability at most
+\[
+ \exp(s^2 V-s\alpha k^{24})=\exp\big(O(k^{-2})-\alpha k\big).
+\]
+This follows from $e^u\le1+u+u^2$ on $[-1,1]$ applied to each exponential
+moment and Markov's inequality. A union bound over both coordinates,
+both signs and $k^{192}$ equally spaced points tends to zero.
+Choose an outcome satisfying all tests, including the point $1$.
+There the error in the count is at most $\alpha k^{24}$. If there are
+too many ones, change the excess ones to zeros. If there are too few,
+change enough zeros to ones. This is possible
+since $0\le n\le2M+1$. The additional cost at any point is at most
+$\alpha k^{24}$, so the total grid loss is at most $3\alpha k^{24}$.
+
+The final polynomial has angular derivative bounded by $2Mn$.
+Its minimum on the circle is therefore at least the minimum on the
+grid minus $2\pi Mn/k^{192}=o(\sqrt n)$. Since
+$k^{24}\le\sqrt{qn}$, choose $\alpha>0$ with
+$3\alpha\sqrt q<(c-x)/3$, and then take $n$ large in
+\eqref{eq:beforebits}. The result has minimum at least $x\sqrt n$,
+exactly $n$ terms and degree at most $2M\le2K^2 qn$.
+This proves Theorem~\ref{th:main}, including its limit assertion by
+the mean-square upper bound.\hfill$\square$
+
+\section{Five terms}\label{sec:five}
+
+Here we prove Theorem~\ref{th:five} independently of the asymptotic
+construction. Work with signed integer exponents and write
+$W(t)=\exp(\pi\ii t)$, so that phases in this section are modulo two.
+Call a tuple \emph{bad} if the sum has modulus strictly greater than
+one whenever two terms are opposite. Translation of all frequencies,
+negation and division by a common nonzero integer preserve badness,
+by multiplication by a unit or reparameterization of the circle.
+
+\subsection{Three remaining terms}
+For unit complex numbers $A,B,C$, expansion gives
+\[
+ |A+B+C|^2-1=\Real\big((1+A/B)(1+B/C)(1+C/A)\big).
+\]
+Choose $r,s,t\in[-1,1]$ representing the directed differences,
+so the three quotients are $W(r),W(s),W(t)$.
+Their sum of phases belongs to $\{-2,0,2\}$. The right side equals
+\[
+ 8\cos(\pi r/2)\cos(\pi s/2)\cos(\pi t/2)\Real W((r+s+t)/2).
+\]
+All three cosines are nonnegative. Modulus greater than one therefore
+forces $r+s+t=0$. Even at the boundary, a sum of phases
+$\pm2$ certifies modulus at most one.
+
+\begin{lemma}\label{lem:seven}
+Let $n>1$ be odd. Write $s(u)$ for the unique centered integer representative
+of $u\in\Z/n\Z$. Suppose nonzero $x,y,z$ have sum zero in this ring,
+and the only $t$ with $tx=ty=tz=0$ is zero. If
+\begin{equation}\label{eq:balanced}
+ s(kx)+s(ky)+s(kz)=0\qquad(k\in\Z/n\Z),
+\end{equation}
+then $n=7$.
+\end{lemma}
+
+\begin{proof}
+First, for every nonzero $u$, the maximum $M$ of $s(ku)$ is positive
+by symmetry and satisfies $3M\ge n$. Otherwise doubling a maximizer
+when $4M<n$, or multiplying by $-2$ when $4M>n$, would give the larger
+centered value $2M$ or $n-2M$, respectively. Equality $4M=n$ is excluded
+by oddness.
+
+If $tx=0$ and $ty\ne0$, choose $a,b$ with $U=s(ax)\ge n/3$ and
+$V=s(bty)\ge n/3$. Maximize $W_0=s((a+ct)y)$ over $c$.
+Equation~\eqref{eq:balanced} gives $U+W_0<n/2$. Replacing $c$ by $c-2b$
+adds $n-2V\in(0,n/3]$ to $W_0$ without leaving the centered interval,
+a contradiction. Thus $tx=0$ forces $ty=tz=0$, so $t=0$.
+Multiplication by $x$ is bijective. The same holds for $y,z$.
+
+Take $2Ax=2By=2Cz=1$ in the ring and put
+$D_Af(k)=f(k+A)-f(k-A)$. Since $Ax=-(n-1)/2$ modulo $n$,
+\[
+ D_A[s(kx)]=1-n\ind_{\{0\}}(k)=:P(k).
+\]
+For $kx\ne0$ exactly one shifted value wraps and the difference is
+one. At zero it is $1-n$. The difference operators commute, so applying
+all three to \eqref{eq:balanced} gives
+\[
+ D_AD_BP+D_AD_CP+D_BD_CP=0.
+\]
+At $k=A+B$, the first summand is negative. Indeed in
+\[
+ P(k+A+B)-P(k+A-B)-P(k-A+B)+P(k-A-B)
+\]
+the last argument is zero, while $2A,2B$ are nonzero.
+A positive contribution from the other two summands requires
+$A+B=\pm(A-C)$ or $A+B=\pm(B-C)$. The possibilities $A=-C$ and
+$B=-C$ would force one original residue to vanish. Therefore
+$C=2A+B$ or $C=A+2B$. Interchange $A,B$ to assume $C=2A+B$.
+At $A+C$ the same reasoning gives $B=2A+C$ or $B=A+2C$.
+The first implies $4A=0$, impossible, and the second gives
+$B=-5A$, $C=-3A$. Multiplying $x+y+z=0$ by $30A$ now gives
+$15-3-5=7=0$ modulo $n$, without division by three or five. Hence $n=7$.
+\end{proof}
+
+\subsection{Reducing all possible exponents}
+Suppose a bad tuple exists. Translate one frequency to zero and divide
+by two while all are even. This stops because a nonzero frequency
+decreases in absolute value. A parity split of two and three gives a
+witness at $-1$. Otherwise translate the singleton parity to zero.
+The four remaining frequencies are odd. Negating and permuting if
+necessary, write the tuple as
+\[
+ (0,a,b,c,d),\qquad a>0,\qquad -a\le b<c<d<a .
+\]
+In particular $b=-a$ is allowed.
+
+Choose one odd frequency $u$ and call the other three $p,q,r$.
+Suppose they are distinct modulo $|u|$. Set
+\[
+ g=\gcd(|u|,p-q,q-r),\qquad n=|u|/g,\qquad
+ (x,y,z)=\frac1g(p-q,q-r,r-p).
+\]
+Modulo $n$ these differences are nonzero, have sum zero and have
+trivial common annihilator by B\'ezout's identity. At phase
+$1+2k/|u|$ the term of frequency $u$ cancels the constant.
+The remaining terms acquire the same extra minus sign, so their
+centered phase differences are $2s(kx)/n,2s(ky)/n,2s(kz)/n$.
+Badness forces \eqref{eq:balanced} for every $k$, whence $n=7$.
+
+Apply this first at $u=a$. Every positive difference between $b,c,d$
+is even and less than $2a$, so it cannot be a multiple of the odd number
+$a$. Therefore $a=7g$ and
+\[
+ c=b+gi,\qquad d=b+gj,\qquad i,j\in\{2,4,6,8,10,12\},\quad i<j .
+\]
+Here $g$ is positive and odd. Divide all frequencies by $\gcd(b,g)$
+and reuse the letters for the quotients. The offsets are unchanged and
+$b,c,d$ are each coprime to the new $g$.
+
+For $u\in\{b,c,d\}$ write the other three odd frequencies as
+$7g,u+gx,u+gy$. Define the divisibility test
+\begin{equation}\label{eq:divtest}
+ \begin{aligned}
+ \mathcal D(u,x,y)\quad\Longleftrightarrow\quad&
+ u\mid 7-x\quad\text{or}\quad u\mid 7-y\quad\text{or}\quad u\mid x-y\\
+ &\text{or}\quad\big(u\mid7(7-x)\ \text{and}\ u\mid7(7-y)\big).
+ \end{aligned}
+\end{equation}
+If two residues coincide modulo $|u|$, one of the first three conditions
+holds by coprimality with $g$. Otherwise the preceding application of
+Lemma~\ref{lem:seven} gives that $|u|/7$ divides all differences, yielding
+the last condition. In particular
+\begin{equation}\label{eq:three}
+ \mathcal D(b,i,j),\qquad\mathcal D(c,-i,j-i),\qquad\mathcal D(d,-j,i-j)
+\end{equation}
+must all hold. Here $x,y$ are even and distinct with
+$|x|,|y|,|x-y|\le12$. In the first three tests the divisor divides a
+nonzero number of absolute value at most $19$. In the last it divides
+$7(x-y)$ of absolute value at most $84$. Thus all three odd frequencies
+have absolute value at most $83$.
+
+\subsection{An exact finite certificate}
+The following loops specify the entire enumeration. The test
+$\mathcal D$ is precisely \eqref{eq:divtest}. Dropping the coprimality
+condition can only enlarge the list.
+\begin{quote}\small
+For each of the $15$ pairs $i<j$ in $\{2,4,6,8,10,12\}$, take each
+odd $b,d\in[-83,83]$ passing the first and third tests in
+\eqref{eq:three}. Set $g=\lfloor(d-b)/j\rfloor$ and $c=b+gi$.
+Keep $(7g,b,c,d)$ exactly when $d=b+gj$, $g$ is positive and odd,
+$-7g\le b$, $d<7g$ and $\mathcal D(c,-i,j-i)$ holds.
+\end{quote}
+The loops yield the 23 rows of Table~\ref{tab:cases}. The division is
+exact on every necessary candidate. The enumeration is checked by
+integer evaluation in Lean, and \lean{verification/five/check.py} independently
+prints the list.
+
+In each row use $z=W(2j_0/q_0)$ and cancel the two powers in the indicated
+pair. The difference of their exponents times $2j_0$ is congruent to
+$q_0$ modulo $2q_0$. Retain the other three exponents in their order
+in $(0,a,b,c,d)$. The last column gives representatives of $2j_0$ times
+their cyclic differences modulo $2q_0$, each in $[-q_0,q_0]$.
+Their sum is $\pm2q_0$, proving the desired inequality by the three-term
+identity.
+
+For instance, take row two. The pair $-5,3$ cancels at $W(2/16)$.
+The remaining triple $(0,7,-7)$ gives $-14,-4,-14$, with sum $-32$.
+This contradicts badness in every row. Returning to the original tuple,
+two opposite powers give $z^{a_i-a_j}=-1$ after ordering the pair, hence
+$z^{2(a_i-a_j)}=1$.
+
+\begin{table}[tp]
+\caption{The 23 cancellation witnesses. The exponent zero is implicit.}\label{tab:cases}
+\centering\small
+\renewcommand{\arraystretch}{0.96}
+\begin{tabular}{@{}rrrrccr@{}}
+\toprule
+$a$&$b$&$c$&$d$&$2j_0/q_0$&Canceled pair&Centered numerators\\
+\midrule
+$7$ & $-7$ & $-5$ & $-3$ & $6/14$ & $(0, 7)$ & $(-12, -12, -4)$ \\
+$7$ & $-7$ & $-5$ & $3$ & $2/16$ & $(-5, 3)$ & $(-14, -4, -14)$ \\
+$7$ & $-7$ & $-3$ & $-1$ & $2/4$ & $(7, -7)$ & $(-2, -4, -2)$ \\
+$7$ & $-7$ & $-3$ & $1$ & $2/14$ & $(0, 7)$ & $(-8, -8, -12)$ \\
+$7$ & $-7$ & $-3$ & $5$ & $2/16$ & $(-3, 5)$ & $(-14, -4, -14)$ \\
+$7$ & $-7$ & $-1$ & $1$ & $2/14$ & $(0, 7)$ & $(-12, -4, -12)$ \\
+$7$ & $-7$ & $-1$ & $3$ & $2/14$ & $(0, 7)$ & $(-12, -8, -8)$ \\
+$7$ & $-7$ & $1$ & $3$ & $2/4$ & $(7, -7)$ & $(-2, -4, -2)$ \\
+$7$ & $-7$ & $3$ & $5$ & $6/14$ & $(0, 7)$ & $(-4, -12, -12)$ \\
+$7$ & $-5$ & $-3$ & $-1$ & $6/14$ & $(0, 7)$ & $(-12, -12, -4)$ \\
+$7$ & $-5$ & $-3$ & $1$ & $2/4$ & $(7, -3)$ & $(2, 4, 2)$ \\
+$7$ & $-5$ & $-3$ & $3$ & $2/14$ & $(0, 7)$ & $(-4, -12, -12)$ \\
+$7$ & $-5$ & $-3$ & $5$ & $2/4$ & $(7, -3)$ & $(2, 4, 2)$ \\
+$7$ & $-3$ & $-1$ & $1$ & $6/14$ & $(0, 7)$ & $(-12, -12, -4)$ \\
+$7$ & $-3$ & $-1$ & $5$ & $2/14$ & $(0, 7)$ & $(-4, -12, -12)$ \\
+$7$ & $-3$ & $1$ & $3$ & $2/4$ & $(7, -3)$ & $(-2, -4, -2)$ \\
+$7$ & $-3$ & $1$ & $5$ & $2/14$ & $(0, 7)$ & $(-8, -8, -12)$ \\
+$7$ & $-1$ & $1$ & $3$ & $6/14$ & $(0, 7)$ & $(-12, -12, -4)$ \\
+\midrule
+$21$ & $-7$ & $-1$ & $11$ & $2/4$ & $(21, -1)$ & $(-2, -4, -2)$ \\
+$21$ & $-5$ & $1$ & $7$ & $6/42$ & $(0, 21)$ & $(-36, -36, -12)$ \\
+$21$ & $-5$ & $1$ & $13$ & $2/8$ & $(21, 1)$ & $(-6, -4, -6)$ \\
+$21$ & $-3$ & $3$ & $9$ & $6/42$ & $(0, 21)$ & $(-36, -36, -12)$ \\
+$21$ & $-1$ & $5$ & $11$ & $6/42$ & $(0, 21)$ & $(-36, -36, -12)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Sharpness}
+Put $P_*(z)=1+z+z^2+z^6+z^9$ and $x=\Real z$ on $|z|=1$.
+Grouping differences of exponents gives
+\[
+ |P_*(z)|^2=5+2\left(2T_1(x)+T_2(x)+T_3(x)+\cdots+T_9(x)\right),
+\]
+where $T_j(x)=\Real(z^j)$, $T_0=1$, $T_1=x$ and
+$T_{j+1}=2xT_j-T_{j-1}$. The recurrence gives
+\begin{align*}
+ |P_*(z)|^2-1&=4(x+1)Q(x),\\
+ Q(x)&=128x^8-64x^7-192x^6+80x^5+88x^4-28x^3-12x^2+2x+1 .
+\end{align*}
+Direct expansion gives the sum of squares
+\begin{align*}
+ 24Q(x)={}&6(2+2x-16x^2-4x^3+19x^4)^2\\
+ &+6(2x+x^2-2x^3-2x^4)^2\\
+ &+3(2x-11x^2-4x^3+15x^4)^2\\
+ &+(6x-7x^2-12x^3+13x^4)^2+38(x^2-x^4)^2 .
+\end{align*}
+A zero forces $x^2=x^4$, so $x\in\{-1,0,1\}$. The first square is
+positive at all three points. Thus $Q$ is strictly positive on $\R$,
+and equality in $|P_*(z)|\ge1$ holds exactly at $z=-1$.
+Together with Proposition~\ref{prop:attain} and the cancellation result
+this proves Theorem~\ref{th:five}.\hfill$\square$
+
+\clearpage
+\section{Formal verification}\label{sec:formal}
+
+The accompanying Lean~4 project separates the statements in
+\lean{Challenge.lean} from their proofs in \lean{Solution.lean}.
+The former imports only Mathlib and states the conclusions with ordinary
+finite sets, complex powers, infima and limits. Each theorem in the
+namespace \lean{NewmanMinima} is also checked against its corresponding
+proposition in the statement file. The following entries give a route
+into the proof.
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Conclusion & Declarations in \lean{Solution.lean}\\
+\midrule
+Theorem~\ref{th:main} & \lean{linear\_degree}, \lean{newman\_limit}, \lean{exact\_length}\\
+Corollary~\ref{th:degree} & \lean{degree\_criterion}, \lean{finite\_obstruction}\\
+Optimal constant & \lean{optimal\_constant}\\
+Proposition~\ref{prop:attain} & \lean{same\_maximum}, \lean{real\_frequency\_limit}\\
+Theorem~\ref{th:five} & \lean{five\_witness}, \lean{five\_example}, \lean{five\_maximum}, \lean{five\_real}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Quantifiers}
+In \lean{linear\_degree} the filter \lean{atTop} on the natural numbers
+expresses eventual validity. In mathematical notation the order is
+\begin{align*}
+ &\forall x\in\R,\ x<1\ \Longrightarrow\
+   \exists C,n_0\in\N\ \ \forall n\ge n_0\
+   \exists S\subseteq\{0,\ldots,Cn\}\\
+ &\hspace{35mm} |S|=n\quad\text{and}\quad
+   \forall z\in\mathbb C,\ |z|=1\ \Longrightarrow\ |P_S(z)|\ge x\sqrt n .
+\end{align*}
+In particular $C$ is chosen before the length and the support is
+chosen before the circle point. The formal statement also allows $x\le0$.
+In \lean{same\_maximum}, one real number is a greatest element of
+both sets of attained inner values. The two sets are defined using
+the infimum on the complex unit circle and the infimum over a real
+parameter respectively.
+
+\subsection*{Proof organization}
+The finite construction ends at \lean{Allocation.lean} and
+\lean{Waves.lean}. The analytic input in that construction is proved
+by \lean{ArcStationary.lean}, the joining and projection modules,
+and \lean{ArcClose.lean}. In particular the implication with the
+hypothesis \lean{ArcBounds} in \lean{Endpoint.lean} is applied to an
+actual proof of that hypothesis in \lean{SharpNewman.lean}.
+The two coefficient transformations meet in \lean{OptimalRatio.lean}
+and \lean{LinearTransfer.lean}.
+
+The formal proof establishes the same conclusions with some differences
+in intermediate arguments. For example, it proves attainment by a
+finite-dimensional reduction, uses a matrix coloring theorem from the
+included formalization of \cite{BBMST}, and implements the final rounding
+by exponential potentials. The cyclic argument and the finite membership
+test are checked in \lean{Five/Cyclic.lean} and \lean{Five/Finite.lean}.
+The positivity identity is in \lean{Five/Extras.lean}.
+The local replay instructions, axiom reports and independent proof
+export checks are in the repository. These checks concern the formal
+statements and proof terms. The exposition and bibliographic comparisons
+remain subject to ordinary mathematical review.
+
+\newpage
+\section*{Acknowledgments}
+I selected the problem and directed the investigation, including the
+questions about the sharp constant and the degree restriction. I used
+OpenAI Codex extensively to develop and check arguments, search the
+literature, draft this manuscript and write and test the Lean proofs.
+The included adaptation of the signed-polynomial formalization credits
+Boris Alexeev and OpenAI Codex, with further provenance in the repository.
+The ideas drawn from \cite{AMM,UL,LM} are described in the introduction.
+No theorem from those preprints is assumed in the proof.
+
+\begin{thebibliography}{99}
+\bibitem{EN}
+E.~H. el Abdalaoui, \doi{10.2478/udt-2020-0003}{A class of Littlewood
+polynomials that are not $L^\alpha$-flat},
+\emph{Unif. Distrib. Theory} \textbf{15} (2020), no.~1, 51--74.
+Appendix with M.~G. Nadkarni. See also
+\href{https://arxiv.org/abs/1606.05852v1}{arXiv:1606.05852v1} (2016).
+
+\bibitem{BBMST}
+P. Balister, B. Bollob\'as, R. Morris, J. Sahasrabudhe and M. Tiba,
+\doi{10.4007/annals.2020.192.3.6}{Flat Littlewood polynomials exist},
+\emph{Ann. of Math.} (2) \textbf{192} (2020), no.~3, 977--1004.
+
+\bibitem{Boyd}
+D.~W. Boyd, \doi{10.1017/CBO9780511721304.010}{Large Newman polynomials},
+in \emph{Diophantine Analysis}, London Math. Soc. Lecture Note Ser.
+\textbf{109}, Cambridge Univ. Press, 1986, 159--170.
+
+\bibitem{CFF}
+D.~M. Campbell, H.~R.~P. Ferguson and R.~W. Forcade,
+\doi{10.1512/iumj.1983.32.32037}{Newman polynomials on $|z|=1$},
+\emph{Indiana Univ. Math. J.} \textbf{32} (1983), no.~4, 517--525.
+
+\bibitem{Goddard}
+B. Goddard, \doi{10.1090/S0002-9939-1992-1101984-4}{Finite exponential
+series and Newman polynomials}, \emph{Proc. Amer. Math. Soc.}
+\textbf{116} (1992), no.~2, 313--320.
+
+\bibitem{HL}
+W.~K. Hayman and E.~F. Lingham, \emph{Research Problems in Function Theory},
+\href{https://arxiv.org/abs/1809.07200}{arXiv:1809.07200} (2018), Problem~7.33.
+
+\bibitem{IV}
+\href{https://paatai.github.io/ai-proofs/bourgain-l1-exponential-sums/bourgain_negative_answer.pdf}{A negative answer to a question of Bourgain on $L^1$ norms of exponential sums},
+AI-generated draft curated by P. Ivanisvili, \emph{Vibe proofs}, no.~36,
+listed November 27, 2026.
+
+\bibitem{Mercer}
+I. Mercer,
+\href{https://math.colgate.edu/~integers/t4/t4.pdf}{Finite searches, Chowla's cosine problem, and large Newman polynomials},
+\emph{Integers} \textbf{19} (2019), Paper A4.
+
+\bibitem{AMM}
+OpenAI, \href{https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Asymptotically-minimal-maxima-of-real-Littlewood-polynomials-September-23-2026}{Asymptotically minimal maxima of real Littlewood polynomials},
+preprint, September 23, 2026.
+
+\bibitem{UL}
+OpenAI, \doi{10.83295/d4hs-beha}{Ultraflat real Littlewood polynomials},
+preprint, October 5, 2026.
+
+\bibitem{LM}
+OpenAI, \href{https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Nearly-minimal-maxima-and-positive-minima-of-Littlewood-polynomials-October-5-2026}{Nearly minimal maxima and positive minima of Littlewood polynomials},
+preprint, October 5, 2026.
+
+\bibitem{Smyth}
+C.~J. Smyth, \doi{10.1512/iumj.1985.34.34010}{Some results on Newman polynomials},
+\emph{Indiana Univ. Math. J.} \textbf{34} (1985), no.~1, 195--200.
+
+\bibitem{Toledo}
+C. Toledo, \href{https://carlostoledo.co/reports/mercer-program.html}{Mercer program},
+online computational report, accessed December 24, 2026.
+
+\bibitem{ZC}
+Y. Zhong and Y. Chen,
+\href{https://github.com/ChenDuan01/newman-polynomials/releases/tag/v1.0.0}{Square-root growth and a strict lower bound for the minimum modulus of Newman polynomials of prescribed length},
+preprint, version 1.0.0, dated December 24, 2026.
+\end{thebibliography}
+\end{document}

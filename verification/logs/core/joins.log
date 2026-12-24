@@ -1,0 +1,27 @@
+Building ArcRegular
+e64e651deb24899987e87e648a388d6824c1d0c6f18bc7a452c1136f520900f3  ArcRegular.lean
+'NewmanGeneral.Osc.smooth.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcRegular
+replaying ArcRegular
+Building ArcSymbol
+29aa97416258d8dcc8f8bce46b9956c954de4c8c7e0032432db120b6f275fe8b  ArcSymbol.lean
+'NewmanGeneral.Osc.Outer.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcSymbol
+replaying ArcSymbol
+Building ArcIBP
+4ac775d585f66fb29864aad98d097da09617f5f454a59a3d04a7ff562c3b09ec  ArcIBP.lean
+'NewmanGeneral.Osc.exterior_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcIBP
+replaying ArcIBP
+Building ArcPath
+6c3d139b7f74456734bf0016716cd93160061b592d8653f1d88488a7e2c635cb  ArcPath.lean
+'NewmanGeneral.Osc.Path.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.Osc.Path.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcPath
+replaying ArcPath
+Building ArcCircle
+736b87c0fb14ed6171751ab0a8ae61d9a128aa7d007a2a27732dde8934b9f881  ArcCircle.lean
+'NewmanGeneral.Osc.folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcCircle
+replaying ArcCircle
+Passed joins.

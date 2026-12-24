@@ -1,0 +1,21 @@
+Building ArcGapPrep
+ef0690a2d7ff09fbf33117e9c3c2c14b7221465ba610db0a42af1e912c825c27  ArcGapPrep.lean
+'NewmanGeneral.Osc.middle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcGapPrep
+replaying ArcGapPrep
+Building ArcGap
+4b9079d6d5ce3028a46b87e64916bee5d7563d17753959aee639499a7b303e5b  ArcGap.lean
+'NewmanGeneral.Osc.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcGap
+replaying ArcGap
+Building ArcChain
+2ecfcb2c049b41f3b7f2c329589370eee94b66dc86b2583b89d2e571d1742219  ArcChain.lean
+'NewmanGeneral.Osc.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcChain
+replaying ArcChain
+Building ArcWhole
+529961b4671b8f4049832d64d9293e6b5e2864a1843c0a5bc955ef2cc10afaf4  ArcWhole.lean
+'NewmanGeneral.Osc.circle_of_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcWhole
+replaying ArcWhole
+Passed assembly.

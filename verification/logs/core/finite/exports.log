@@ -1,0 +1,36 @@
+UTC start 2026-12-24 08:34:23
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+f7f91dfc4f8ecf10dd934a1487e36e211e5ce1330192c98ec7675913e2456303  ../exports.sh
+2dfac6e46b89b8926e3a2a6c867c380ea5ddc27a4bdf5701aea3afe38d043498  ../batch.sh
+9ce4727da71011505c8443a5ab4a079214bcaf547f5f5c8dd2f005c36c2a0fa2  ../../Newman-Constant/audit_export.py
+Exporting ExactLayout
+Proofs present: NewmanGeneral.FiniteWave.allocation, NewmanGeneral.FiniteWave.amplify, NewmanGeneral.FiniteWave.budget_exists, NewmanGeneral.FiniteWave.color_rate, NewmanGeneral.FiniteWave.concentration, NewmanGeneral.FiniteWave.controlled, NewmanGeneral.FiniteWave.copies_uniform, NewmanGeneral.FiniteWave.directions, NewmanGeneral.FiniteWave.discipline, NewmanGeneral.FiniteWave.divisible_scale, NewmanGeneral.FiniteWave.extract, NewmanGeneral.FiniteWave.finite_density, NewmanGeneral.FiniteWave.finite_stage, NewmanGeneral.FiniteWave.flat_inv, NewmanGeneral.FiniteWave.flat_norm, NewmanGeneral.FiniteWave.labeled, NewmanGeneral.FiniteWave.large_chart, NewmanGeneral.FiniteWave.lift_labels, NewmanGeneral.FiniteWave.lifted_room, NewmanGeneral.FiniteWave.phase_sum, NewmanGeneral.FiniteWave.product_good, NewmanGeneral.FiniteWave.proportions, NewmanGeneral.FiniteWave.recombine, NewmanGeneral.FiniteWave.residue_inj, NewmanGeneral.FiniteWave.separate_int, NewmanGeneral.FiniteWave.shared, NewmanGeneral.FiniteWave.small_margins, NewmanGeneral.FiniteWave.survive
+Axiom records: Classical.choice, Quot.sound, propext
+Quotient primitives are separate records.
+Records: 1734445 SHA256: 080e8495a062d9b33a589ea7c7a62eaabe16499be5b625e07a11fbe5efa06966
+con-ron: parse done: 18702 fold records — the file's 18702, 0 built-in prelude records synthesised; store 1604321 expression, 367 level, 111064 name nodes t=26.397s (parse 26.397s)
+con-ron: install 0/18702 inductive Eq t=26.410s
+con-ron: install done: 18702/18702 declarations installed, 18076 checks pending; store 1778371 expression (1778371 persistent), 1007 level, 112190 name nodes t=26.781s (install 0.384s)
+con-ron: check done: 18076/18076 t=29.018s (check 2.237s)
+con-ron: done: parse 26.397s, install 0.384s, check 2.237s, 1 worker t=29.018s
+con-ron: accepted 18702 declarations (--verified)
+Verified ExactLayout
+Exporting Endpoint
+Proofs present: NewmanGeneral.FiniteWave.collapse, NewmanGeneral.FiniteWave.env_limit, NewmanGeneral.FiniteWave.finite_projection, NewmanGeneral.FiniteWave.from_arcs, NewmanGeneral.FiniteWave.join_of_bounds, NewmanGeneral.FiniteWave.real_coeff, NewmanGeneral.FiniteWave.reconstruct, NewmanGeneral.FiniteWave.saddle_eval, NewmanGeneral.FiniteWave.sharp_degree, NewmanGeneral.FiniteWave.sharp_iff, NewmanGeneral.FiniteWave.sharp_limit, NewmanGeneral.FiniteWave.sharp_real, NewmanGeneral.FiniteWave.sharp_supports, NewmanGeneral.FiniteWave.synthesis
+Axiom records: Classical.choice, Quot.sound, propext
+Quotient primitives are separate records.
+Records: 7208893 SHA256: d0e44326f02ab8e36779b3b161695b7c205f371e5e44fcb535691ac63e40c4ab
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: parse done: 53336 fold records — the file's 53336, 0 built-in prelude records synthesised; store 6814023 expression, 2495 level, 339048 name nodes t=68.868s (parse 68.868s)
+con-ron: install 0/53336 inductive Eq t=68.885s
+con-ron: install 25000/53336 theorem Filter.limsup_eq t=69.361s
+con-ron: install 50000/53336 theorem Ideal.isSimpleOrder t=70.027s
+con-ron: install done: 53336/53336 declarations installed, 52320 checks pending; store 7266842 expression (7266842 persistent), 3410 level, 340934 name nodes t=70.109s (install 1.241s)
+con-ron: check 25000/52320 definition Subtype.metricSpace t=73.354s
+con-ron: check 50000/52320 theorem NewmanGeneral.round_parameters t=80.634s
+con-ron: check done: 52320/52320 t=82.066s (check 11.957s)
+con-ron: done: parse 68.868s, install 1.241s, check 11.957s, 1 worker t=82.066s
+con-ron: accepted 53336 declarations (--verified)
+Verified Endpoint
+UTC end 2026-12-24 08:36:14
+Verified both streams.

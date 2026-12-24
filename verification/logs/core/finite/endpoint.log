@@ -1,0 +1,65 @@
+UTC start 2026-12-24 08:31:12
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Batch endpoint
+9682c6e488816ded573d5bab7ae7da280581a9631aa1e0cf5502bd576d9278f8  Endpoint.lean
+Building Endpoint
+def NewmanGeneral.FiniteWave.Allocation : Prop :=
+∀ (I J : Type) [inst : Fintype I] [inst_1 : Fintype J] [Nonempty J] (a : J → I → ℤ) (g : I → ℤ) (b : J → ℕ) (K : ℝ),
+  Seed.Free a →
+    (∀ (i : J), dot (a i) g ≠ 0) →
+      (∀ (i : J), 0 < b i) →
+        0 < K →
+          2 * K * size (fun i => ↑|dot (a i) g|) b < 1 →
+            ∀ (B : ℕ), 0 < B → ∃ L P H Y m, B ∣ L ∧ 0 < L ∧ 0 < P ∧ ↑P * (K * ↑L) < ↑H ∧ Slots a g (modulus b L) P Y m
+def NewmanGeneral.FiniteWave.ArcBounds : Prop :=
+∀ (τ : ℝ),
+  0 < τ →
+    τ ≤ 1 / 4 →
+      ∀ (J : Type) [inst : Fintype J] (H : ℕ),
+        0 < H →
+          ∀ (n : J → ℕ) [inst_1 : ∀ (i : J), NeZero (n i)] (s : J → ℝ) (T : J → Fin H → ℝ)
+            (A : (i : J) → ZMod (n i) → ℂ),
+            Room n (fun i => |s i|) T →
+              (∀ (i : J), s i ≠ 0) →
+                1 - τ ≤ 2 * ∑ i, ↑(n i) * |s i| →
+                  2 * ∑ i, ↑(n i) * |s i| < 1 →
+                    (∀ (i : J) (l : ZMod (n i)), √|s i| ≤ ‖A i l‖ ∧ ‖A i l‖ ≤ (1 + τ) * √|s i|) →
+                      ∃ C,
+                        0 ≤ C ∧
+                          ∀ᶠ (m : ℕ) in atTop,
+                            ∃ F,
+                              (∀ (x : AddCircle 1), F (-x) = (starRingEnd ℂ) (F x)) ∧
+                                (∀ (x : AddCircle 1), 1 ≤ ‖F x‖ ∧ ‖F x‖ ≤ 1 + τ) ∧
+                                  exterior F m C ∧ ∀ k ∈ Finset.range m, localized n s T A F m k τ
+def NewmanGeneral.FiniteWave.localized : {J : Type} →
+  [Fintype J] →
+    {H : ℕ} →
+      (n : J → ℕ) →
+        [∀ (i : J), NeZero (n i)] → (J → ℝ) → (J → Fin H → ℝ) → ((i : J) → ZMod (n i) → ℂ) → UC → ℕ → ℕ → ℝ → Prop :=
+fun {J} [Fintype J] {H} n [∀ (i : J), NeZero (n i)] s T A F m k τ =>
+  ∃ h y G χ u,
+    0 ≤ G ∧
+      G ≤ 1 ∧
+        0 ≤ χ ∧
+          χ ≤ 1 ∧
+            ∑ i, ∑ l, ‖u i l - term n s T A k h y G χ i l‖ ≤ 2 * τ ∧ |realPart F m k - paired n u| ≤ 161 * τ + 320 * √τ
+def NewmanGeneral.FiniteWave.exterior : UC → ℕ → ℝ → Prop :=
+fun F m C => ∀ (k : ℤ), k < 0 ∨ ↑m ≤ k → ‖fourierCoeff (⇑F) k‖ ≤ C / (↑m + |↑k|) ^ 2
+NewmanGeneral.FiniteWave.allocation : Allocation
+NewmanGeneral.FiniteWave.sharp_limit (arc : ArcBounds) : Tendsto (fun n => mu n / √↑n) atTop (𝓝 1)
+NewmanGeneral.FiniteWave.sharp_iff (arc : ArcBounds) (c : ℝ) : (∀ᶠ (n : ℕ) in atTop, c * √↑n ≤ mu n) ↔ c < 1
+NewmanGeneral.FiniteWave.sharp_supports (arc : ArcBounds) (ε : ℝ) (he : 0 < ε) :
+  ∃ N, ∀ (n : ℕ), N ≤ n → ∃ A, A.card = n ∧ ∀ (z : ℂ), ‖z‖ = 1 → (1 - ε) * √↑n ≤ ‖∑ j ∈ A, z ^ j‖
+NewmanGeneral.FiniteWave.sharp_real (arc : ArcBounds) :
+  Tendsto (fun n => sSup {r | ∃ a, Function.Injective a ∧ ⨅ t, ‖∑ j, Complex.exp (Complex.I * ↑(a j) * ↑t)‖ = r} / √↑n)
+    atTop (𝓝 1)
+NewmanGeneral.FiniteWave.sharp_degree (arc : ArcBounds) (D : ℕ → ℕ) :
+  Saturates D ↔ Tendsto (fun n => ↑(D n) / ↑n) atTop atTop
+'NewmanGeneral.FiniteWave.sharp_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.sharp_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.sharp_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.sharp_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Endpoint
+UTC end 2026-12-24 08:34:23
+Batch endpoint passed.

@@ -1,0 +1,61 @@
+UTC start 2026-12-24 08:09:17
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Batch algebra
+33e2e73d4a7d003f71d68be1c3dc0ecb06616357c5322f5b5be6ab592b29d57a  CyclicFlat.lean
+Building CyclicFlat
+'NewmanGeneral.FiniteWave.flat_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.flat_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CyclicFlat
+65d800a4a236295c3e6e9a94b39e3cfb009e90f77409081f69017c23bbfb11e4  Congruences.lean
+Building Congruences
+'NewmanGeneral.FiniteWave.directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.center_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Congruences
+6fcb608d0059a5c72fc40f4ac5ac96d1d1000cb1184cff85d59b3017480d3bb0  Lifts.lean
+Building Lifts
+'NewmanGeneral.FiniteWave.divisible_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.lift_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Lifts
+6e363c3185848e5a7ee5cb0ad1453e868c27d5340a2778e0a70b42af8e25bd5b  Slots.lean
+Building Slots
+'NewmanGeneral.FiniteWave.separate_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Slots
+3293b42429313f697154a6fb2cd034a32bfef2bc23e830093f1e8cdb276fc585  Width.lean
+Building Width
+'NewmanGeneral.FiniteWave.lifted_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Width
+3146ba7f163f3cd6f93357ed428e4c6dcf8c0cf45798a2ce249dd69861c1caf6  Proportions.lean
+Building Proportions
+'NewmanGeneral.FiniteWave.proportions' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Proportions
+d609308283962400cc3d057a195a657d8f10ff7ab31ebea5b554195888b1b6a5  Waves.lean
+Building Waves
+'NewmanGeneral.FiniteWave.phase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.FiniteWave.recombine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Waves
+1f1482d1e54091cca08b98551d7c52c498e33a98af5c5adc93def70e375fecde  Allocation.lean
+Building Allocation
+replaying Allocation
+e4fdde206c6a7f67bf5ac8b92bf8fd408cdcd8628544ef671d85073faa02ec0f  Synthesize.lean
+Building Synthesize
+'NewmanGeneral.FiniteWave.synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Synthesize
+ec2a58ef131cd2858f8eb94b9d5204a2339265fb46d9d7ad94c947c9d6d129f9  Placement.lean
+Building Placement
+'NewmanGeneral.FiniteWave.labeled' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Placement
+31a7720c7057316422233edfe4af1100d2c2e2b3f2e083b87eba1e12e62c66b4  Amplify.lean
+Building Amplify
+'NewmanGeneral.FiniteWave.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Amplify
+4c54a2ac8facbfb9f6548f7674eac670460c7c11a19c39e46f530f8d6169820e  Charts.lean
+Building Charts
+'NewmanGeneral.FiniteWave.large_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Charts
+7e4a4778a7232e61fdb8cdd086b0d59b371bc6d11497f9a6c8b86deef726088a  Average.lean
+Building Average
+'NewmanGeneral.FiniteWave.copies_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Average
+UTC end 2026-12-24 08:16:12
+Batch algebra passed.

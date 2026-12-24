@@ -1,0 +1,36 @@
+{
+  "title": "Newman polynomials with nearly maximal minimum modulus",
+  "creators": [
+    {
+      "name": "Roguski, Grzegorz",
+      "orcid": "0009-0005-8544-3373"
+    }
+  ],
+  "description": "<p>Rudolfer and Hayman asked how large a sum of distinct unit-coefficient exponentials can stay for every real phase. For an n-term Newman polynomial write μ(n) for the largest possible minimum modulus on the unit circle. We prove that μ(n)/√n tends to one through all integer term counts. For every fixed 0 &lt; c &lt; 1, each sufficiently large n admits a polynomial of degree at most C(c)n with minimum at least c√n. Consequently a degree allowance D(n) permits every lower constant below one exactly when D(n)/n tends to infinity.</p>\n<p>The construction combines an asymmetric cosine polynomial, a finite quadratic Fourier expansion and stationary phase on disjoint arcs. Discrepancy rounding and an exact count correction preserve the pointwise lower bound. We also show that the real-frequency and integer maxima agree at every length. A separate cancellation argument proves μ(5) = 1, attained by 1 + z + z² + z⁶ + z⁹.</p>\n<p>The repository contains the paper, its LaTeX source, a standalone Lean 4.35.0 formalization with Mathlib, and reproducible verification scripts. All twelve public results have unconditional proofs. Section 10 explains the formal verification. Grzegorz Roguski directed the research and used OpenAI Codex extensively in developing the arguments, reviewing the literature, preparing the manuscript and formalizing the results.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "v1.0.0",
+  "license": "apache2.0",
+  "language": "eng",
+  "keywords": [
+    "Newman polynomials",
+    "Minimum modulus",
+    "Hayman–Lingham Problem 7.33",
+    "Complex analysis",
+    "Harmonic analysis",
+    "Exponential sums",
+    "Discrepancy theory",
+    "Stationary phase",
+    "Lean 4",
+    "Formal verification"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/gdroguski/newman-minima/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Please cite this project and specify the release or commit you used."
+}

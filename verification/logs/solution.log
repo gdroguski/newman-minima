@@ -1,0 +1,19 @@
+Building Challenge at 2026-12-24 12:08:09 UTC
+c6631bef1b2219b77afc6c20bd31286393aac673bfbcf5ab7de0537177494df6  Challenge.lean
+replaying Challenge
+Building Solution at 2026-12-24 12:08:24 UTC
+97e6b3edbd578d3e13ce71d1412675654affc4d8873592d481adbe78a9f5aaf0  Solution.lean
+'NewmanMinima.linear_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.newman_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.exact_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.degree_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.finite_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.optimal_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.same_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.real_frequency_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.five_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.five_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.five_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanMinima.five_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Solution
+Replay passed.

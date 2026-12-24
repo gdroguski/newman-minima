@@ -1,0 +1,49 @@
+UTC start 2026-12-23 22:35:35
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+721131a8257d241189202a47d0c7e0961dbcc7df39e77e462c0d8a455d7c64f1  DegreeEnd.lean
+72038acb79a2204af818913c9a57ff7b1b0de9949603a2f2dc0c50293ea9ece5  DegreeLimit.lean
+d677d30c1d61ee9b3585f50aaa887090f147527102f363f03f911144b76683e5  DegreeObstruction.lean
+4683e41acfe239b550f979ffdb2e97002c584232df4daa92c68f49b2158f0d3d  LinearScales.lean
+ba05b96572540e3dfd9671522e60cdc167a5aa9aeedc004fc307635655ecc4fa  LinearTransfer.lean
+46c22743e0bc68b25b2fedaaedf6ef09b0a1b7131f710cdc7d53fbe8684fd6e3  replay.sh
+ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  lean-toolchain
+Building DegreeObstruction
+'NewmanGeneral.degree_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.unbounded_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DegreeObstruction
+Building LinearScales
+replaying LinearScales
+Building LinearTransfer
+'NewmanGeneral.linear_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LinearTransfer
+Building DegreeLimit
+'NewmanGeneral.sufficient_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DegreeLimit
+Building DegreeEnd
+def NewmanGeneral.Saturates : (ℕ → ℕ) → Prop :=
+fun D =>
+  ∀ c < 1, ∀ᶠ (n : ℕ) in atTop, ∃ S, S.card = n ∧ (∀ j ∈ S, j ≤ D n) ∧ ∀ (z : ℂ), ‖z‖ = 1 → c * √↑n ≤ ‖∑ j ∈ S, z ^ j‖
+NewmanGeneral.degree_iff (h : OrientedSynthesis) (D : ℕ → ℕ) : Saturates D ↔ Tendsto (fun n => ↑(D n) / ↑n) atTop atTop
+NewmanGeneral.unconditional_linear {x : ℝ} (h : x < √2 / 2 ^ 164) :
+  ∃ C, ∀ᶠ (n : ℕ) in atTop, ∃ S, S.card = n ∧ (∀ i ∈ S, i ≤ C * n) ∧ ∀ (z : ℂ), ‖z‖ = 1 → x * √↑n ≤ ‖∑ j ∈ S, z ^ j‖
+'NewmanGeneral.degree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.unconditional_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DegreeEnd
+Degree modules replayed.
+Proofs present: NewmanGeneral.degree_iff, NewmanGeneral.degree_obstruction, NewmanGeneral.linear_lower, NewmanGeneral.sufficient_density, NewmanGeneral.unbounded_density, NewmanGeneral.unconditional_linear
+Axiom records: Classical.choice, Quot.sound, propext
+Quotient primitives are separate records.
+Records: 10264594 SHA256: c2fc33522369894b4f2c83f2ce26992feb0f00292a3190719ad2af308dc787d5
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: parse done: 64958 fold records — the file's 64958, 0 built-in prelude records synthesised; store 9777273 expression, 3792 level, 418580 name nodes t=87.727s (parse 87.727s)
+con-ron: install 0/64958 inductive Eq t=87.742s
+con-ron: install 25000/64958 theorem Finsupp.embDomain_injective t=88.365s
+con-ron: install 50000/64958 theorem _private.Mathlib.Algebra.Polynomial.Derivative.0.Polynomial.iterate_derivative_prod_X_sub_C._proof_1_14 t=88.940s
+con-ron: install done: 64958/64958 declarations installed, 63865 checks pending; store 10341575 expression (10341575 persistent), 4862 level, 420604 name nodes t=89.527s (install 1.800s)
+con-ron: check 25000/63865 definition _private.Init.Data.Nat.Lemmas.0.Nat.le_mul_self.match_1_1 t=93.425s
+con-ron: check 50000/63865 theorem mul_dvd_mul_right t=101.623s
+con-ron: check done: 63865/63865 t=110.618s (check 21.091s)
+con-ron: done: parse 87.727s, install 1.800s, check 21.091s, 1 worker t=110.618s
+con-ron: accepted 64958 declarations (--verified)
+UTC end 2026-12-23 22:41:32
+Degree replay passed.

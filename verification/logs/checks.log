@@ -1,0 +1,14 @@
+q 1 pairs 350 energy fraction at step 4 0.3740568532492054
+q 2 pairs 652 energy fraction at step 4 0.33088316449044175
+q 3 pairs 652 energy fraction at step 4 0.28670430642526284
+q 7 pairs 652 energy fraction at step 4 0.18554886406576937
+q 26 pairs 652 energy fraction at step 4 0.06822164241861782
+q 2501 pairs 652 energy fraction at step 4 0.0008109800208400298
+x, first integer q granting strict room, strict margin 2q(1-x²)-1
+1/2 1 1/2
+9/10 3 7/50
+99/100 26 87/2500
+999/1000 251 1749/500000
+9999/10000 2501 17499/50000000
+999999/1000000 250001 1749999/500000000000
+Degree identities verified for 16368 nonempty supports with ambient degrees 1 through 12.

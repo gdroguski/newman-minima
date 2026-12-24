@@ -1,0 +1,37 @@
+Building ArcOsc
+b8eec0c12376f59f42e34e4a1b838f03dffceedc319837bcb29084792096b045  ArcOsc.lean
+'NewmanGeneral.Osc.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcOsc
+replaying ArcOsc
+Building ArcFresnel
+4e375611f71a357e984c5e3f0fa30bb21f328be4aa51be31516314d4ce9fb892  ArcFresnel.lean
+'NewmanGeneral.Osc.gt_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewmanGeneral.Osc.normal_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcFresnel
+replaying ArcFresnel
+Building ArcLocal
+c2aa9be7933db1e67d5de81b442e083f0499e4467e4479ec81eb2186e9a91e6c  ArcLocal.lean
+'NewmanGeneral.Osc.phase_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcLocal
+replaying ArcLocal
+Building ArcScale
+8c17ea8b18c5f123ae73cc0c217eb0f245a5e0454ca8006e29fe946c4c158f48  ArcScale.lean
+'NewmanGeneral.Osc.frozen_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcScale
+replaying ArcScale
+Building ArcCenter
+e55ae9ffc18cf06365fa2c9eb96632de027d98f8cff47d8e43153e844cbdbdc2  ArcCenter.lean
+'NewmanGeneral.Osc.near_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcCenter
+replaying ArcCenter
+Building ArcEdge
+0cb43a2278cca0c3805f566bce6ca47f38d722276566c65eeb0f64f2cbf4d250  ArcEdge.lean
+'NewmanGeneral.Osc.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcEdge
+replaying ArcEdge
+Building ArcStationary
+0daa4927ad4ea77b0f2f68b13f52379993ef56de44d0a066e79c209bf6383011  ArcStationary.lean
+'NewmanGeneral.Osc.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recheck ArcStationary
+replaying ArcStationary
+Passed stationary.

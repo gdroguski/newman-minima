@@ -1,0 +1,68 @@
+Building Five.Cyclic at 2026-12-24 12:03:40 UTC
+5dcd2b51e6066c54af5bd3789a2200601a6d41d5a9093c7db51cc5fbe9c11bc7  Five/Cyclic.lean
+'Newman.cyclic_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Cyclic
+Building Five.Geometry at 2026-12-24 12:04:15 UTC
+672e8d65660d241bc40f7fbe2f5311013f424b71edd78d250b8e2cebebbdc93a  Five/Geometry.lean
+'Newman.Bad.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Geometry
+Building Five.Reduction at 2026-12-24 12:04:45 UTC
+b40db3dd4e0e6f080fd0fe82b8e670ea35fdd1f53ca739efd333d3b5be31e5ef  Five/Reduction.lean
+'Newman.Bad.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.Bad.allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Reduction
+Building Five.Cases at 2026-12-24 12:05:00 UTC
+417894ae0a64214db09706145641232fc97cb63a4f6ba795073204351ba3aec0  Five/Cases.lean
+'Newman.close_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Cases
+Building Five.Finite at 2026-12-24 12:05:17 UTC
+0909a65723ea750b231445227930c18ff394eb40a4c4f6053a56607576f1d10b  Five/Finite.lean
+'Newman.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Finite
+Building Five.Normalized at 2026-12-24 12:05:33 UTC
+315f2f18291e21c4b7bb92fad56e1e390993af2fe5d66bf640dcc679009ab2c5  Five/Normalized.lean
+'Newman.sorted_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Normalized
+Building Five.Integer at 2026-12-24 12:05:48 UTC
+a034710d1fcd3f2c1dba25488048c6981f9fdb1644c7b8032a8c4fefbdd84303  Five/Integer.lean
+'Newman.newman_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.newman_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Integer
+Building Five.Sharp at 2026-12-24 12:06:09 UTC
+c50f37fbd6128c590cc0279d5176e68c0bd341d3f3008f77883208350e317425  Five/Sharp.lean
+'Newman.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Sharp
+Building Five.Transfer at 2026-12-24 12:06:26 UTC
+96d2575d8e1c153056acf1c86e7a90201b28f1234f52cba14ca828bbe926e23a  Five/Transfer.lean
+'Newman.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.real_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Transfer
+Building Five.Newman at 2026-12-24 12:06:41 UTC
+eeb944fe7ae7c2c79f2d56c450eadd94682c293f3d3814f163cdd7b052800a47  Five/Newman.lean
+'Newman.newman_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.minimum_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.example_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.mu_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.equality_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.real_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.hayman_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+Newman.newman_root (a : Fin 5 → ℕ) (ha : Function.Injective a) :
+  ∃ z, ‖z‖ = 1 ∧ ‖∑ j, z ^ a j‖ ≤ 1 ∧ ∃ i j, a j < a i ∧ z ^ (a i - a j) = -1 ∧ z ^ (2 * (a i - a j)) = 1
+Newman.minimum_le_one (a : Fin 5 → ℕ) (ha : Function.Injective a) : ∃ m, IsLeast (Newman.values a) m ∧ m ≤ 1
+Newman.mu_five : IsGreatest {m | ∃ a, Function.Injective a ∧ IsLeast (Newman.values a) m} 1
+Newman.equality_point {z : ℂ} (hz : ‖z‖ = 1) : ‖Newman.examplePoly z‖ = 1 ↔ z = -1
+Newman.transfer {ι : Type} [Fintype ι] [Nonempty ι] {B : ℝ}
+  (h : ∀ (g : ι → ℤ), Function.Injective g → ∃ t, ‖∑ i, Newman.wave (t * ↑(g i))‖ ≤ B) (f : ι → ℝ)
+  (hf : Function.Injective f) : ⨅ t, Newman.level f t ≤ B
+Newman.real_five (f : Fin 5 → ℝ) (hf : Function.Injective f) : ⨅ t, ‖∑ j, Complex.exp (Complex.I * ↑(f j) * ↑t)‖ ≤ 1
+Newman.hayman_five :
+  IsGreatest {m | ∃ f, Function.Injective f ∧ ⨅ t, ‖∑ j, Complex.exp (Complex.I * ↑(f j) * ↑t)‖ = m} 1
+replaying Five.Newman
+Building Five.Extras at 2026-12-24 12:06:57 UTC
+f1997c14431f2ac190cf2812fcf0360bb554d1ff80f71384060ae3293ab46ca6  Five/Extras.lean
+'Newman.octic_positive_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Newman.six_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Five.Extras
+Replay passed.

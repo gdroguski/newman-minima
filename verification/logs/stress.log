@@ -1,0 +1,7 @@
+rows [(1, 0), (0, 1)]  P=29, H=54, p=[7, 9], Q=63, orders=[9, 7], R=[1, 1]
+1728 signed intervals, minimum reserved ratio 1, coverage 23976/25375
+rows [(1, 0), (0, 1), (1, 1)]  P=13, H=13, p=[13, 19, 31], Q=7657, orders=[589, 403, 247], R=[50, 18, 32]
+32214 signed intervals, minimum reserved ratio 1, coverage 742257/1914250
+rows [(-1,)]  P=5, H=14, p=[7], Q=7, orders=[1], R=[0]
+28 signed intervals, minimum reserved ratio 1, coverage 999/1250
+Exact pairwise frequency tables passed for five prime grids.

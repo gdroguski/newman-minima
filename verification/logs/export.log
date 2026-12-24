@@ -1,0 +1,22 @@
+UTC start 2026-12-24 12:09:36
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+bcb5b536f982545a61c3f41eb14a0a9c0838187f15e5086b14f919dcf9e57532  check-export.sh
+91d2af9b695221d9fad5aec8c16310507b8610be2b63509f16ddca181741232f  theorems.txt
+9ce4727da71011505c8443a5ab4a079214bcaf547f5f5c8dd2f005c36c2a0fa2  audit_export.py
+ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  lean-toolchain
+Proofs present: Newman.octic_positive_global, NewmanGeneral.FiniteWave.allocation, NewmanGeneral.FiniteWave.synthesis, NewmanGeneral.Osc.arc_bounds, NewmanGeneral.Seed.biased_seed, NewmanGeneral.colorLaw, NewmanGeneral.linear_lower, NewmanGeneral.wave_bias, NewmanMinima.degree_criterion, NewmanMinima.exact_length, NewmanMinima.finite_obstruction, NewmanMinima.five_example, NewmanMinima.five_maximum, NewmanMinima.five_real, NewmanMinima.five_witness, NewmanMinima.linear_degree, NewmanMinima.newman_limit, NewmanMinima.optimal_constant, NewmanMinima.real_frequency_limit, NewmanMinima.same_maximum
+Axiom records: Classical.choice, Quot.sound, propext
+Quotient primitives are separate records.
+Records: 8480532 SHA256: d2bd1f55eedc27e4b005b9f7fad984788a2c363bfe239420c2765a6001c1ecdb
+con-ron: parse done: 56759 fold records — the file's 56759, 0 built-in prelude records synthesised; store 8061579 expression, 2565 level, 359638 name nodes t=38.938s (parse 38.938s)
+con-ron: install 0/56759 inductive Eq t=38.953s
+con-ron: install 25000/56759 def DenseRange t=39.456s
+con-ron: install 50000/56759 theorem finRotate_last' t=40.115s
+con-ron: install done: 56759/56759 declarations installed, 55714 checks pending; store 8538520 expression (8538520 persistent), 3543 level, 361580 name nodes t=40.277s (install 1.339s)
+con-ron: check 25000/55714 definition instAddMonoidUniformOnFun t=43.756s
+con-ron: check 50000/55714 theorem AddSubgroup.vaddCommClass_right t=51.462s
+con-ron: check done: 55714/55714 t=56.558s (check 16.281s)
+con-ron: done: parse 38.938s, install 1.339s, check 16.281s, 1 worker t=56.558s
+con-ron: accepted 56759 declarations (--verified)
+UTC end 2026-12-24 12:10:32
+Final proof export passed.
