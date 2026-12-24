@@ -1,10 +1,12 @@
 # Newman polynomials with nearly maximal minimum modulus
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25601626-007ec6)](https://doi.org/10.5281/zenodo.25601626) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Lean](https://img.shields.io/badge/Lean-4.35.0-355070)](lean-standalone/Solution.lean)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25601626-007ec6)](https://doi.org/10.5281/zenodo.25601626) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Lean](https://img.shields.io/badge/Lean-4.35.0-355070)](lean-standalone/Solution.lean) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51590961409)
 
 **Grzegorz Roguski** · [ORCID 0009-0005-8544-3373](https://orcid.org/0009-0005-8544-3373) · [Email](mailto:g.d.roguski@gmail.com)
 
 [Read the paper](paper/newman_minima.pdf) · [Release v1.0.0](https://github.com/gdroguski/newman-minima/releases/tag/v1.0.0) · [Zenodo PDF edition](https://doi.org/10.5281/zenodo.25601684) · [LaTeX](paper/newman_minima.tex) · [Challenge](lean-standalone/Challenge.lean) · [Lean proofs](lean-standalone/Solution.lean) · [Verification](verification/README.md)
+
+**Lean 4 verification** · [Palomar mechanical check passed](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51590961409) · [12 declarations at `df30db2`](https://github.com/gdroguski/newman-minima/tree/df30db290ac14000775de8dc1b3bef7385546f6f/lean-standalone) · [Repository checks](https://github.com/gdroguski/newman-minima/actions/runs/51590455239)
 
 **Preprint · December 24, 2026.** The main conclusion is $\mu(n)/\sqrt n\to1$ through all integer term counts. There is also an exact characterization of the admissible degree budgets and a separate proof that $\mu(5)=1$.
 
@@ -52,6 +54,7 @@ The [v1.0.0 preprint](https://doi.org/10.5281/zenodo.25601684) describes the pro
 | Lean 4.35.0 and Mathlib `56a0058` | [Pinned dependencies](lean-standalone/lake-manifest.json) |
 | Module conversion and match to the archived v1.0.0 proofs | [Source audit](verification/logs/audit.log) |
 | Only `propext`, `Classical.choice` and `Quot.sound` for all 12 results | [Axiom reports](verification/logs/module-solution.log) |
+| Palomar mechanical check of all 12 results at [`df30db2`](https://github.com/gdroguski/newman-minima/commit/df30db290ac14000775de8dc1b3bef7385546f6f), including Lean, con-ron and NanoDa | [Verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51590961409) · [Report summary](verification/palomar.json) |
 | Local Comparator, Lean kernel, NanoDa and `con-ron --verified` on the twelve public results | [Local comparison](verification/logs/comparison.log) · [Scope](verification/README.md) |
 | Earlier v1.0.0 export of 20 selected proofs and their dependencies | [Release export](verification/logs/export.log) |
 | All 23 manuscript witnesses checked against exact arithmetic | [Witness data](verification/logs/five.log) |

@@ -2,6 +2,12 @@
 
 [Public statements](../lean-standalone/Challenge.lean) · [Proofs](../lean-standalone/Solution.lean) · [Axiom lists](logs/module-solution.log) · [Local Comparator](logs/comparison.log) · [PDF checks](logs/pdf.log)
 
+## Palomar mechanical verification
+
+[Palomar's public workflow](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51590961409) checked [commit `df30db2`](https://github.com/gdroguski/newman-minima/commit/df30db290ac14000775de8dc1b3bef7385546f6f) on December 24, 2026. The mechanical report records `pass`, zero errors and zero warnings. Comparator checked all twelve targets. The Lean kernel, con-ron and NanoDa accepted the solution. This is a technical check of the specified commit. It establishes neither research priority nor peer review.
+
+[palomar.json](palomar.json) is a local extract of the public mechanical report with the input digests, the exact declarations and the original report SHA-256. The submission commit introduces module-system support after [the v1.0.0 release](https://github.com/gdroguski/newman-minima/tree/v1.0.0). The portable source audit links these two snapshots.
+
 ## Current module-system edition
 
 The [independent Challenge](../lean-standalone/Challenge.lean) is a statement file for [Comparator](../lean-standalone/comparator.json). It contains twelve deliberate placeholders, one per question. [Solution](../lean-standalone/Solution.lean) does not import it. Solution and its transitive project imports have no proof holes. The original proposition checks remain in [Statements](../lean-standalone/Statements.lean) and Solution.

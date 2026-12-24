@@ -1,0 +1,72 @@
+{
+  "description": "Extract from the public Palomar mechanical report. Refer to the workflow for the original report.",
+  "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51590961409",
+  "report_sha256": "693d54a533a126d7d2db7a448687a92198020077daaa170951fd4c05dfc1e0db",
+  "checked_at": "2026-12-24T13:10:38Z",
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "source": {
+    "repository": "gdroguski/newman-minima",
+    "commit": "df30db290ac14000775de8dc1b3bef7385546f6f",
+    "project_path": "lean-standalone"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "source_requirements": {
+    "files_checked": 135,
+    "header_parser": "lean --deps-json",
+    "maximum_lines": 10000,
+    "module_required": true,
+    "schema_version": 1
+  },
+  "challenge": {
+    "module": "Challenge",
+    "path": "lean-standalone/Challenge.lean",
+    "sha256": "efdf0391e476c00aa9b685594aa321f33942e77a01ed202e2438233ed038bc24",
+    "lines": 104,
+    "direct_imports": [
+      "Mathlib.Analysis.SpecialFunctions.Complex.Arg"
+    ]
+  },
+  "solution": {
+    "module": "Solution",
+    "path": "lean-standalone/Solution.lean",
+    "sha256": "eb336ea83428eb512e6fea54d1ea4e67c8a2d535ab3590e440043d20710d8f68"
+  },
+  "comparator": {
+    "challenge_module": "Challenge",
+    "definition_names": [],
+    "path": "lean-standalone/comparator.json",
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "sha256": "b95ad62acbc5d67e4b0c10929df9d872cb7784aa44a1fcded6dd9f28a481b985",
+    "solution_module": "Solution",
+    "theorem_names": [
+      "NewmanMinima.linear_degree",
+      "NewmanMinima.newman_limit",
+      "NewmanMinima.exact_length",
+      "NewmanMinima.degree_criterion",
+      "NewmanMinima.finite_obstruction",
+      "NewmanMinima.optimal_constant",
+      "NewmanMinima.same_maximum",
+      "NewmanMinima.real_frequency_limit",
+      "NewmanMinima.five_witness",
+      "NewmanMinima.five_maximum",
+      "NewmanMinima.five_real",
+      "NewmanMinima.five_example"
+    ]
+  },
+  "kernel_attempts": [
+    {
+      "name": "con-ron",
+      "status": "accepted"
+    },
+    {
+      "name": "nanoda",
+      "status": "accepted"
+    }
+  ]
+}
