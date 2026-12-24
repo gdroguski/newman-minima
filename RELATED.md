@@ -18,6 +18,18 @@
 
 The review found no earlier proof of the sharp **minimum** limit through all term counts, sufficiency for every superlinear degree allowance, or the universal upper bound one at length five. A negative search result cannot establish precedence. The dates of local verification runs document development only.
 
+### The Finite Degree Inequality
+
+The declaration [`NewmanMinima.finite_obstruction`](lean-standalone/Solution.lean#L63-L70) formalizes an estimate from [Zhong and Chen, proof of Corollary 3.1, p. 5](https://raw.githubusercontent.com/ChenDuan01/newman-polynomials/4688154e4088ac07c3680a85bced13330aa54e02/Newman-EN.pdf#page=5). The inequality itself is unconditional. Their corollary separately discusses conditional limits. Their fixed-constant lower bound in Theorem 1.1 is background for the sharp asymptotic.
+
+For an $n$-term polynomial of degree at most $d\ge 1$, summing over the $(d+1)$st roots gives $(d+1)n$. The value at one contributes $n^2$. The remaining $d$ terms contribute at least $d\,m(Q)^2$. Hence
+
+$$
+m(Q)^2\le \frac{n(d+1-n)}{d}.
+$$
+
+If $m(Q)\ge c\sqrt n$ with $c\ge 0$, cancellation of $n>0$ yields $n-1\le d(1-c^2)$. The same conclusion holds when $d=0$ because then $n=1$. The formal proof in [`DegreeObstruction.lean`](lean-standalone/DegreeObstruction.lean) handles the degree bound directly.
+
 ## Method and Software
 
 The method was influenced by [Asymptotically minimal maxima of real Littlewood polynomials](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Asymptotically-minimal-maxima-of-real-Littlewood-polynomials-September-23-2026), [Ultraflat real Littlewood polynomials](https://doi.org/10.83295/d4hs-beha) and [Nearly minimal maxima and positive minima of Littlewood polynomials](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Nearly-minimal-maxima-and-positive-minima-of-Littlewood-polynomials-October-5-2026). In particular, coordinated phase derivatives, reflection, curvature profiles near endpoints, gap filling and signed site placement have antecedents there.

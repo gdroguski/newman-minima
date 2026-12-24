@@ -1,10 +1,10 @@
-# Newman Polynomials with Nearly Maximal Minimum Modulus
+# Newman Polynomials with Nearly Maximal Minimum Modulus
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25601626-007ec6)](https://doi.org/10.5281/zenodo.25601626) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51590961409)
 
 **Author** · Grzegorz Roguski ([ORCID `0009-0005-8544-3373`](https://orcid.org/0009-0005-8544-3373) · [`g.d.roguski@gmail.com`](mailto:g.d.roguski@gmail.com))\
 **Paper** · [`paper/newman_minima.pdf`](paper/newman_minima.pdf) ([LaTeX source](paper/newman_minima.tex)) · [Release v1.0.0](https://github.com/gdroguski/newman-minima/releases/tag/v1.0.0) · [Zenodo PDF edition](https://doi.org/10.5281/zenodo.25601684)\
-**Lean 4 Formalization** · [`lean-standalone/`](lean-standalone/) (Mathlib v4.35.0) · [Palomar verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51590961409) · [What Lean checks](#what-lean-checks) · [Reproduce the checks](#reproducing-the-verification)
+**Lean 4 Formalization** · [`lean-standalone/`](lean-standalone/) (Mathlib v4.35.0) · [Palomar run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51590961409) · [Proof scope](#what-lean-checks) · [Reproduce](#reproducing-the-verification)
 
 ---
 
@@ -46,7 +46,9 @@ The five-term example $1+z+z^2+z^6+z^9$ has minimum one only at $z=-1$. The uppe
 
 ### Related Work
 
-[Zhong and Chen](https://github.com/ChenDuan01/newman-polynomials/releases/tag/v1.0.0) give a fixed positive square-root lower constant and record the finite obstruction $n-1\le d(1-c^2)$ for degree $d$. A [draft curated by Paata Ivanisvili](https://paatai.github.io/ai-proofs/bourgain-l1-exponential-sums/bourgain_negative_answer.pdf) gives the sharp average-modulus asymptotic and the same asymmetric cosine recursion after rescaling. The result here controls the **minimum** for every fixed $c<1$. See [Related Work and Scope](RELATED.md) for the five-term literature, the sources of the construction and the limits of the priority assessment.
+[Zhong and Chen, Theorem 1.1](https://github.com/ChenDuan01/newman-polynomials/releases/tag/v1.0.0) give a fixed positive square-root lower constant. Our Lean theorem [`finite_obstruction`](lean-standalone/Solution.lean#L63-L70) formalizes the unconditional degree inequality in their [proof of Corollary 3.1, p. 5](https://raw.githubusercontent.com/ChenDuan01/newman-polynomials/4688154e4088ac07c3680a85bced13330aa54e02/Newman-EN.pdf#page=5). In our notation this gives $n-1\le d(1-c^2)$ when the degree is at most $d$ and the minimum is at least $c\sqrt n$ with $c\ge0$. This is the necessary direction of the degree criterion. The construction above proves sufficiency.
+
+A [draft curated by Paata Ivanisvili](https://paatai.github.io/ai-proofs/bourgain-l1-exponential-sums/bourgain_negative_answer.pdf) gives the sharp average-modulus asymptotic and the same asymmetric cosine recursion after rescaling. The result here controls the **minimum** for every fixed $c<1$. See [Related Work and Scope](RELATED.md) for the five-term literature, the sources of the construction and the limits of the priority assessment.
 
 ---
 

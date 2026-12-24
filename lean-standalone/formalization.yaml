@@ -57,8 +57,16 @@ sources:
     authors: ["Yibin Zhong", "Yongjin Chen"]
     type: paper
     id: "https://github.com/ChenDuan01/newman-polynomials/releases/tag/v1.0.0"
-    relationship: background
-    note: "Theorem 1.1 and Corollary 3.1 cover a fixed lower constant and the finite degree obstruction."
+    location: "Proof of Corollary 3.1, p. 5, finite degree inequality"
+    relationship: formalizes
+    note: >-
+      NewmanMinima.finite_obstruction formalizes the unconditional finite estimate
+      in the proof of Corollary 3.1, expressed for an upper bound d on the degree.
+      For d ≥ 1 and n nonzero terms the estimate m(Q)^2 ≤ n(d+1-n)/d implies
+      n-1 ≤ d(1-c^2) whenever m(Q) ≥ c√n and c ≥ 0. The d = 0 case is immediate.
+      Their Theorem 1.1 supplies background for the sharper asymptotic result
+      by giving a fixed positive lower constant. No conditional limit from
+      Corollary 3.1 is assumed.
   - title: "A negative answer to a question of Bourgain on L^1 norms of exponential sums"
     type: paper
     id: "https://paatai.github.io/ai-proofs/bourgain-l1-exponential-sums/bourgain_negative_answer.pdf"
@@ -146,7 +154,7 @@ alignment:
       lean: NewmanMinima.degree_criterion
       module: Solution
       status: proved
-    - source: "Proof of Corollary 1.2, finite obstruction"
+    - source: "Zhong and Chen, proof of Corollary 3.1, p. 5. Also used in the proof of Corollary 1.2 of the companion paper."
       lean: NewmanMinima.finite_obstruction
       module: Solution
       status: proved

@@ -38,6 +38,8 @@ For the sequential build and kernel replay, use `bash verify.sh` after the depen
 
 [Palomar’s mechanical check](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51590961409) passed at [`df30db2`](https://github.com/gdroguski/newman-minima/tree/df30db290ac14000775de8dc1b3bef7385546f6f/lean-standalone). [Section 10](../paper/newman_minima.pdf#page=18) describes the earlier [v1.0.0 snapshot](https://github.com/gdroguski/newman-minima/tree/v1.0.0/lean-standalone). The [module conversion](../verification/module_port.py) preserves its proof bodies. See the [verification record](../verification/README.md) for the exact correspondence.
 
+The [source metadata](formalization.yaml) credits Zhong and Chen for the finite degree inequality formalized in [`finite_obstruction`](Solution.lean#L63-L70). See [the comparison of the two formulations](../RELATED.md#the-finite-degree-inequality).
+
 ## Dependency Map
 
 | Mathematical step | Files to start with |
