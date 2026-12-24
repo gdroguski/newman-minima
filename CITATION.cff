@@ -35,3 +35,18 @@ abstract: >-
   The manuscript and Lean proofs also establish the exact degree criterion,
   the real-frequency version and the sharp five-term maximum.
   The project involved substantial AI assistance as described in the manuscript.
+preferred-citation:
+  type: generic
+  title: "Newman polynomials with nearly maximal minimum modulus"
+  authors:
+    - family-names: Roguski
+      given-names: Grzegorz
+      orcid: "https://orcid.org/0009-0005-8544-3373"
+  year: 2026
+  month: 12
+  version: "v1.0.0 (PDF edition)"
+  doi: "10.5281/zenodo.25601684"
+  url: "https://doi.org/10.5281/zenodo.25601684"
+  publisher:
+    name: Zenodo
+  notes: "Preprint with Lean 4 proof sources and verification transcripts."
